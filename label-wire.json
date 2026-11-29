@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-21T13:10:37.000Z",
+  "generatedAt": "2026-11-29T13:15:00.000Z",
   "labels": [
     {
       "id": "napalm",
@@ -61,9 +61,40 @@
       "id": "tankcrimes",
       "name": "Tankcrimes",
       "url": "http://www.tankcrimes.com"
+    },
+    {
+      "id": "nefarious",
+      "name": "Nefarious Industries",
+      "url": "https://nefariousindustries.com"
     }
   ],
   "entries": [
+    {
+      "kind": "send",
+      "date": "2026-11-24",
+      "label": "napalm",
+      "artist": "MANNTRA",
+      "headline": "Croatian metal band releases third single \"Name The Liar\" featuring In Extremo frontman Michael Rhein, with official music video. New album Wild Hunt out December 25, 2026.",
+      "type": "Single",
+      "releaseDate": "2026-12-25"
+    },
+    {
+      "kind": "send",
+      "date": "2026-11-23",
+      "label": "napalm",
+      "artist": "SEVENDUST",
+      "headline": "Metal icons release the official video for \"One,\" title track of their 15th album, ahead of their first European and UK headline tour in eight years, starting November 25 in Hamburg.",
+      "type": "Video"
+    },
+    {
+      "kind": "send",
+      "date": "2026-11-23",
+      "label": "nefarious",
+      "artist": "BURNING HAMMER",
+      "headline": "Thrash and death metal trio led by ex Havok and Machine Head guitarist Reece Scruggs premieres \"Mimic\" featuring a Jeff Loomis solo. Self-titled debut album out February 12, 2027.",
+      "type": "Album",
+      "releaseDate": "2027-02-12"
+    },
     {
       "kind": "send",
       "date": "2026-11-19",
