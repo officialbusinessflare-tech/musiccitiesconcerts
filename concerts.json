@@ -1,184 +1,6 @@
 {
-  "generatedAt": "2026-11-28T07:01:42.302Z",
+  "generatedAt": "2026-11-29T07:01:07.026Z",
   "entries": [
-    {
-      "id": "86bcmjudt",
-      "name": "Edge of Paradise + Dominum + The Night Flight Orchestra @ Hellraiser — Leipzig, Germany — Nov 28 2026",
-      "date": "2026-11-28",
-      "venue": "Hellraiser",
-      "city": "Leipzig",
-      "country": "Germany",
-      "bands": [
-        "Edge of Paradise",
-        "Dominum",
-        "The Night Flight Orchestra"
-      ],
-      "description": "Night Is Calling Tour 2026: Dominum + The Night Flight Orchestra + Edge of Paradise, Leipzig.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bcmjudt",
-      "buckets": [
-        "japanese-metal"
-      ]
-    },
-    {
-      "id": "86bc05hj1",
-      "name": "Xentrix + Nervosa @ Downstairs at The Dome — London, UK — Nov 28 2026",
-      "date": "2026-11-28",
-      "venue": "Downstairs at The Dome",
-      "city": "London",
-      "state": "UK",
-      "bands": [
-        "Xentrix",
-        "Nervosa"
-      ],
-      "description": "The Cross-Atlantic Carnage Tour: UK thrash veterans Xentrix with Brazilian thrashers Nervosa at Downstairs at The Dome. Nervosa also hit Florida in February 2027 (Tampa, Orlando, Miami).",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bc05hj1",
-      "buckets": [
-        "interesting-elsewhere"
-      ]
-    },
-    {
-      "id": "86bbwe8uh",
-      "name": "Broken By The Scream @ CLUB CITTA' (MIXED HELL 2026 Second) — Kawasaki, Japan — Nov 28 2026",
-      "date": "2026-11-28",
-      "venue": "CLUB CITTA' (MIXED HELL 2026 Second)",
-      "city": "Kawasaki",
-      "country": "Japan",
-      "bands": [
-        "Broken By The Scream"
-      ],
-      "description": "Broken By The Scream on MIXED HELL 2026 Second at CLUB CITTA' Kawasaki, a week before they fly to Stockholm for Lunar Fest.",
-      "ticketUrl": "https://concerts.hypebot.com/artist/b/15463804-broken-by-the-scream",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bbwe8uh",
-      "buckets": [
-        "japanese-metal"
-      ]
-    },
-    {
-      "id": "86bbp402g",
-      "name": "DONEFOR + We're Wolves @ Bay Street Yard (Festival of Misfit Toys) — Fort Myers, FL — Nov 28, 2026",
-      "date": "2026-11-28",
-      "venue": "Bay Street Yard (Festival of Misfit Toys)",
-      "city": "Fort Myers",
-      "state": "FL",
-      "bands": [
-        "DONEFOR",
-        "We're Wolves"
-      ],
-      "description": "2nd Annual Festival of Misfit Toys at Bay Street Yard, Fort Myers. Free, all-ages rock festival + toy drive, noon–10pm (DJ DELIA after, 10pm–1:30am). Nine Florida acts: DONEFOR, We're Wolves, ALYK, Discord Theory, Dirty Rivals, Twin Rova, Bargain Bin Heroes, Create Control, 180x…",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bbp402g",
-      "buckets": [
-        "key-festivals"
-      ]
-    },
-    {
-      "id": "86b93vh4a",
-      "name": "Fear Factory — Two Nights, Two Albums (Demanufacture + Obsolete) — The Whisky, LA",
-      "date": "2026-11-28",
-      "venue": "Two Nights",
-      "city": "Two Albums (Demanufacture + Obsolete) — The Whisky",
-      "state": "LA",
-      "bands": [
-        "Fear Factory"
-      ],
-      "description": "Fear Factory / Darkest Hour — Two Nights, Two Albums at The Whisky, Los Angeles\\n\\nSaturday Nov 28: Performing Demanufacture in its entirety\\nSunday Nov 29: Performing Obsolete in its entirety\\n\\nSupport acts include Brutality, Sjera, Pathology, Voices of Ruin\\n\\nFound on…",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86b93vh4a",
-      "buckets": [
-        "interesting-elsewhere"
-      ]
-    },
-    {
-      "id": "86bd5hkr3",
-      "name": "Miss May I + Born of Osiris @ Come and Take It Live — Austin, TX — Nov 28 2026",
-      "date": "2026-11-28",
-      "venue": "Come and Take It Live",
-      "city": "Austin",
-      "state": "TX",
-      "bands": [
-        "Miss May I",
-        "Born of Osiris"
-      ],
-      "description": "Miss May I and Born of Osiris — The Perpetual Iron Tour. All ages, show 6 PM.",
-      "ticketUrl": "https://comeandtakeitproductions.com/",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd5hkr3",
-      "buckets": [
-        "interesting-elsewhere"
-      ]
-    },
-    {
-      "id": "86bb9w5m5",
-      "name": "ZILQY @ OSAKA MUSE — Osaka, Japan — Nov 28 2026",
-      "date": "2026-11-28",
-      "venue": "OSAKA MUSE",
-      "city": "Osaka",
-      "country": "Japan",
-      "bands": [
-        "ZILQY"
-      ],
-      "description": "ZILQY — Birth of Riot tour. OSAKA MUSE in Osaka, Japan. Show date: Nov 28 2026.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bb9w5m5",
-      "buckets": [
-        "japanese-metal"
-      ]
-    },
-    {
-      "id": "86bb9w56v",
-      "name": "HANABIE. @ Rensa — Sendai, Japan — Nov 28 2026",
-      "date": "2026-11-28",
-      "venue": "Rensa",
-      "city": "Sendai",
-      "country": "Japan",
-      "bands": [
-        "HANABIE."
-      ],
-      "description": "HANABIE. — Japan 2MAN Tour 2026. Rensa in Sendai, Japan. Show date: Nov 28 2026.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bb9w56v",
-      "buckets": [
-        "japanese-metal"
-      ]
-    },
-    {
-      "id": "86bb9w4gn",
-      "name": "BABYMETAL @ Espaco Unimed — Sao Paulo, Brazil — Nov 28 2026",
-      "date": "2026-11-28",
-      "venue": "Espaco Unimed",
-      "city": "Sao Paulo",
-      "country": "Brazil",
-      "bands": [
-        "BABYMETAL"
-      ],
-      "description": "BABYMETAL — Latin American leg opener. Espaco Unimed in Sao Paulo, Brazil. Show date: Nov 28 2026.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bb9w4gn",
-      "buckets": [
-        "japanese-metal"
-      ]
-    },
     {
       "id": "86bbu78h8",
       "name": "Silverstein + Story of the Year + Stand Atlantic @ Jannus Live — St. Petersburg, FL — Nov 29 2026",
@@ -4352,6 +4174,28 @@
       ]
     },
     {
+      "id": "86bd7e1rd",
+      "name": "Haywire + Gvllow + Dark Thoughts @ Skatepark of Tampa — Tampa, FL — Feb 26 2027",
+      "date": "2027-02-26",
+      "venue": "Skatepark of Tampa",
+      "city": "Tampa",
+      "state": "FL",
+      "bands": [
+        "Haywire",
+        "Gvllow",
+        "Dark Thoughts"
+      ],
+      "description": "Haywire bring their North American run to the Skatepark of Tampa, with Gvllow and Philadelphia punks Dark Thoughts on the bill. First of three Florida nights for the tour.",
+      "ticketUrl": "https://lambgoat.com/news/55510/haywire-announce-north-american-tour-with-gvllow-dark-thoughts-beton-arme/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7e1rd",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bd4yf56",
       "name": "📀 League of Distortion — Sick Of Bullshit — RELEASE — Feb 26 2027",
       "date": "2027-02-26",
@@ -4383,6 +4227,28 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bd325hu",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "86bd7e1re",
+      "name": "Haywire + Gvllow + Dark Thoughts @ Revolution Live — Fort Lauderdale, FL — Feb 27 2027",
+      "date": "2027-02-27",
+      "venue": "Revolution Live",
+      "city": "Fort Lauderdale",
+      "state": "FL",
+      "bands": [
+        "Haywire",
+        "Gvllow",
+        "Dark Thoughts"
+      ],
+      "description": "Haywire roll into Revolution Live in Fort Lauderdale with Gvllow and Dark Thoughts supporting. The South Florida stop on their North American tour.",
+      "ticketUrl": "https://lambgoat.com/news/55510/haywire-announce-north-american-tour-with-gvllow-dark-thoughts-beton-arme/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7e1re",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -4449,6 +4315,28 @@
       "clickupUrl": "https://app.clickup.com/t/86bckgk6c",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "86bd7e1rf",
+      "name": "Haywire + Gvllow + Dark Thoughts @ Handlebar — Pensacola, FL — Mar 1 2027",
+      "date": "2027-03-01",
+      "venue": "Handlebar",
+      "city": "Pensacola",
+      "state": "FL",
+      "bands": [
+        "Haywire",
+        "Gvllow",
+        "Dark Thoughts"
+      ],
+      "description": "Haywire close out their Florida swing at the Handlebar in Pensacola, with Gvllow and Dark Thoughts along for the ride.",
+      "ticketUrl": "https://lambgoat.com/news/55510/haywire-announce-north-american-tour-with-gvllow-dark-thoughts-beton-arme/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7e1rf",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
