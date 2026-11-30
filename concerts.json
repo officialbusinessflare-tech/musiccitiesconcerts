@@ -1,66 +1,6 @@
 {
-  "generatedAt": "2026-11-29T07:01:23.373Z",
+  "generatedAt": "2026-11-30T07:01:06.070Z",
   "entries": [
-    {
-      "id": "86bbu78h8",
-      "name": "Silverstein + Story of the Year + Stand Atlantic @ Jannus Live — St. Petersburg, FL — Nov 29 2026",
-      "date": "2026-11-29",
-      "venue": "Jannus Live",
-      "city": "St. Petersburg",
-      "state": "FL",
-      "bands": [
-        "Silverstein",
-        "Story of the Year",
-        "Stand Atlantic"
-      ],
-      "description": "Three-band post-hardcore package.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bbu78h8",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bd5hkr6",
-      "name": "As I Lay Dying @ Come and Take It Live — Austin, TX — Nov 29 2026",
-      "date": "2026-11-29",
-      "venue": "Come and Take It Live",
-      "city": "Austin",
-      "state": "TX",
-      "bands": [
-        "As I Lay Dying"
-      ],
-      "description": "As I Lay Dying — the final dates celebrating 20 years of 'Shadows Are Security'. All ages, show 6:30 PM. (Corpus Christi stop at House of Rock on Nov 27.)",
-      "ticketUrl": "https://comeandtakeitproductions.com/",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd5hkr6",
-      "buckets": [
-        "interesting-elsewhere"
-      ]
-    },
-    {
-      "id": "86bb9w57m",
-      "name": "HANABIE. @ the five morioka — Morioka, Japan — Nov 29 2026",
-      "date": "2026-11-29",
-      "venue": "the five morioka",
-      "city": "Morioka",
-      "country": "Japan",
-      "bands": [
-        "HANABIE."
-      ],
-      "description": "HANABIE. — Japan 2MAN Tour 2026. the five morioka in Morioka, Japan. Show date: Nov 29 2026.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bb9w57m",
-      "buckets": [
-        "japanese-metal"
-      ]
-    },
     {
       "id": "86bcmjufw",
       "name": "Edge of Paradise + Dominum + The Night Flight Orchestra @ Barba Negra — Budapest, Hungary — Dec 1 2026",
