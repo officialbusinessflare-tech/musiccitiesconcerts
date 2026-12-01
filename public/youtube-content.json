@@ -1,13 +1,47 @@
 {
-  "fetchedAt": "2026-11-30T07:01:49.792Z",
+  "fetchedAt": "2026-12-01T07:01:23.971Z",
   "channels": {
     "tmc": {
       "handle": "@themusiccitiespodcast",
       "channelId": "UCAvi7dTuTLh9RWp55ikyglg",
       "title": "The Music Cities ",
       "subscriberCount": 156000,
-      "videoCount": 354,
+      "videoCount": 357,
       "recentLongform": [
+        {
+          "id": "beQovKRFiek",
+          "title": "BRIDEAR: Every Member Wrote BORN AGAIN | BORN AGAINを超えて",
+          "publishedAt": "2026-12-01T00:12:29Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/beQovKRFiek/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/beQovKRFiek/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/beQovKRFiek/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/beQovKRFiek/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/beQovKRFiek/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "duration": "PT2M20S",
+          "durationSeconds": 140
+        },
         {
           "id": "vtK5WR_Ic4U",
           "title": "Sally Interview: RE:RAIGN, Lonesome Blue and Tokyo’s Guitar Scene | インタビュー：『RE:RAIGN』、東京のギターシーン",
@@ -425,116 +459,82 @@
           },
           "duration": "PT15M9S",
           "durationSeconds": 909
-        },
+        }
+      ],
+      "recentShorts": [
         {
-          "id": "PDDez-zqUfs",
-          "title": "Sally Explains RE:RAIGN",
-          "publishedAt": "2026-11-21T13:35:09Z",
+          "id": "Whb3ptrDkkM",
+          "title": "Bridear at Shinjuku Antiknock",
+          "publishedAt": "2026-12-01T05:13:03Z",
           "thumbnails": {
             "default": {
-              "url": "https://i.ytimg.com/vi/PDDez-zqUfs/default.jpg",
+              "url": "https://i.ytimg.com/vi/Whb3ptrDkkM/default.jpg",
               "width": 120,
               "height": 90
             },
             "medium": {
-              "url": "https://i.ytimg.com/vi/PDDez-zqUfs/mqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/Whb3ptrDkkM/mqdefault.jpg",
               "width": 320,
               "height": 180
             },
             "high": {
-              "url": "https://i.ytimg.com/vi/PDDez-zqUfs/hqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/Whb3ptrDkkM/hqdefault.jpg",
               "width": 480,
               "height": 360
             },
             "standard": {
-              "url": "https://i.ytimg.com/vi/PDDez-zqUfs/sddefault.jpg",
+              "url": "https://i.ytimg.com/vi/Whb3ptrDkkM/sddefault.jpg",
               "width": 640,
               "height": 480
             },
             "maxres": {
-              "url": "https://i.ytimg.com/vi/PDDez-zqUfs/maxresdefault.jpg",
+              "url": "https://i.ytimg.com/vi/Whb3ptrDkkM/maxresdefault.jpg",
               "width": 1280,
               "height": 720
             }
           },
-          "duration": "PT1M53S",
-          "durationSeconds": 113
+          "duration": "PT38S",
+          "durationSeconds": 38
         },
         {
-          "id": "_OG-QDJRYd4",
-          "title": "Himari Tsukishiro: Strength for Tomorrow Title (JA): 明日を生きる力",
-          "publishedAt": "2026-11-21T11:35:22Z",
+          "id": "gSxwI1WPq4E",
+          "title": "Himari Tsukishiro: Recording with Fredrik Was Scary | 最後は「Epic!」",
+          "publishedAt": "2026-11-30T12:04:29Z",
           "thumbnails": {
             "default": {
-              "url": "https://i.ytimg.com/vi/_OG-QDJRYd4/default.jpg",
+              "url": "https://i.ytimg.com/vi/gSxwI1WPq4E/default.jpg",
               "width": 120,
               "height": 90
             },
             "medium": {
-              "url": "https://i.ytimg.com/vi/_OG-QDJRYd4/mqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/gSxwI1WPq4E/mqdefault.jpg",
               "width": 320,
               "height": 180
             },
             "high": {
-              "url": "https://i.ytimg.com/vi/_OG-QDJRYd4/hqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/gSxwI1WPq4E/hqdefault.jpg",
               "width": 480,
               "height": 360
             },
             "standard": {
-              "url": "https://i.ytimg.com/vi/_OG-QDJRYd4/sddefault.jpg",
+              "url": "https://i.ytimg.com/vi/gSxwI1WPq4E/sddefault.jpg",
               "width": 640,
               "height": 480
             },
             "maxres": {
-              "url": "https://i.ytimg.com/vi/_OG-QDJRYd4/maxresdefault.jpg",
-              "width": 1280,
-              "height": 720
-            }
-          },
-          "duration": "PT1M20S",
-          "durationSeconds": 80
-        },
-        {
-          "id": "EICmxGungRU",
-          "title": "HAGANE's Nagi: Steal It, in a Good Way",
-          "publishedAt": "2026-11-21T09:34:38Z",
-          "thumbnails": {
-            "default": {
-              "url": "https://i.ytimg.com/vi/EICmxGungRU/default.jpg",
-              "width": 120,
-              "height": 90
-            },
-            "medium": {
-              "url": "https://i.ytimg.com/vi/EICmxGungRU/mqdefault.jpg",
-              "width": 320,
-              "height": 180
-            },
-            "high": {
-              "url": "https://i.ytimg.com/vi/EICmxGungRU/hqdefault.jpg",
-              "width": 480,
-              "height": 360
-            },
-            "standard": {
-              "url": "https://i.ytimg.com/vi/EICmxGungRU/sddefault.jpg",
-              "width": 640,
-              "height": 480
-            },
-            "maxres": {
-              "url": "https://i.ytimg.com/vi/EICmxGungRU/maxresdefault.jpg",
+              "url": "https://i.ytimg.com/vi/gSxwI1WPq4E/maxresdefault.jpg",
               "width": 1280,
               "height": 720
             },
             "qhd": {
-              "url": "https://i.ytimg.com/vi/EICmxGungRU/qhddefault.jpg",
+              "url": "https://i.ytimg.com/vi/gSxwI1WPq4E/qhddefault.jpg",
               "width": 2560,
               "height": 1440
             }
           },
-          "duration": "PT1M31S",
-          "durationSeconds": 91
-        }
-      ],
-      "recentShorts": [
+          "duration": "PT58S",
+          "durationSeconds": 58
+        },
         {
           "id": "aaCkmh5tJ3E",
           "title": "Sally: Taught by My Father, a Late Bloomer | 遅咲きのギタリスト",
