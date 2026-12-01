@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T13:15:00.000Z",
+  "generatedAt": "2026-12-01T14:00:00.000Z",
   "labels": [
     {
       "id": "napalm",
@@ -66,9 +66,45 @@
       "id": "nefarious",
       "name": "Nefarious Industries",
       "url": "https://nefariousindustries.com"
+    },
+    {
+      "id": "reptilian",
+      "name": "Reptilian Records"
+    },
+    {
+      "id": "hpgd",
+      "name": "Horror Pain Gore Death Productions"
+    },
+    {
+      "id": "sonymusicjapan",
+      "name": "Sony Music Japan"
     }
   ],
   "entries": [
+    {
+      "kind": "send",
+      "date": "2026-12-01",
+      "label": "napalm",
+      "artist": "KRISIUN",
+      "headline": "Brazilian death metal legends sign a worldwide deal with Napalm Records and are writing their thirteenth album, with European festival dates set for summer 2027.",
+      "type": "Album"
+    },
+    {
+      "kind": "send",
+      "date": "2026-11-30",
+      "label": "reptilian",
+      "artist": "SALVATION",
+      "headline": "Chicago noise rock crew premieres the official video for \"Quotas\" from fifth album The Haunted, out now.",
+      "type": "Video"
+    },
+    {
+      "kind": "send",
+      "date": "2026-11-30",
+      "label": "hpgd",
+      "artist": "STRICKEN",
+      "headline": "Second album From Dark Dimensions An Unspeakable Presence Awakens is out now, with a visualizer for \"From Nothing To Nothing.\"",
+      "type": "Album"
+    },
     {
       "kind": "send",
       "date": "2026-11-24",
@@ -539,6 +575,15 @@
       "label": "crimson",
       "artist": "HAGANE",
       "headline": "Third full-length Through the Night, followed by a nationwide album tour into February 2027.",
+      "type": "Album",
+      "releaseDate": "2026-12-02"
+    },
+    {
+      "kind": "pick",
+      "date": "2026-12-02",
+      "label": "sonymusicjapan",
+      "artist": "HANABIE.",
+      "headline": "Harajuku core quartet returns with third full-length UMAMI, eleven tracks including the anime themes \"Life Is Short, O Brave Girl\" and \"Tasty Survivor.\"",
       "type": "Album",
       "releaseDate": "2026-12-02"
     },
