@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T07:01:33.850Z",
+  "generatedAt": "2026-12-01T07:01:07.894Z",
   "entries": [
     {
       "id": "86bcmjufw",
@@ -153,6 +153,24 @@
       "isRelease": true,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bbuyjw9",
+      "buckets": [
+        "japanese-metal",
+        "album-releases"
+      ]
+    },
+    {
+      "id": "86bd7mkxb",
+      "name": "📀 HANABIE. — UMAMI — RELEASE — Dec 2 2026",
+      "date": "2026-12-02",
+      "venue": "UMAMI — RELEASE",
+      "bands": [
+        "HANABIE."
+      ],
+      "description": "Third full length album from Harajuku core quartet HANABIE. Eleven tracks, seven new songs plus four previously released, including anime themes 'Life Is Short, O Brave Girl', 'Karu Garu Everyday!!', 'Bari Bari Buddy' and 'Tasty Survivor'. Limited edition adds a Blu-ray of the…",
+      "priority": "normal",
+      "isRelease": true,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkxb",
       "buckets": [
         "japanese-metal",
         "album-releases"
@@ -500,6 +518,26 @@
       ]
     },
     {
+      "id": "86bd7mkmx",
+      "name": "Agent Orange + Shark In The Water + Chemical Control @ Whisky a Go Go — West Hollywood, CA — Dec 4 2026",
+      "date": "2026-12-04",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Agent Orange",
+        "Shark In The Water",
+        "Chemical Control"
+      ],
+      "description": "Agent Orange with Shark In The Water, Chemical Control, Forty Two, Joone, Something Outrageous, Global Policy and Dispikable.",
+      "ticketUrl": "https://www.ticketweb.com/event/agent-orange-shark-in-the-whisky-a-go-go-tickets/14206934",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkmx",
+      "buckets": []
+    },
+    {
       "id": "86bd5hkrb",
       "name": "Eyes Set To Kill @ Come and Take It Live — Austin, TX — Dec 4 2026",
       "date": "2026-12-04",
@@ -659,6 +697,68 @@
       "buckets": []
     },
     {
+      "id": "86bd7mkx5",
+      "name": "Alligator Alley 5: No Truth + 22 Grief @ Alligator Alley Rest Area — Fort Lauderdale, FL — Dec 5 2026",
+      "date": "2026-12-05",
+      "venue": "Alligator Alley Rest Area",
+      "city": "Fort Lauderdale",
+      "state": "FL",
+      "bands": [
+        "Alligator Alley 5: No Truth",
+        "22 Grief"
+      ],
+      "description": "Alligator Alley 5: All But One and Brainwashed Booking throw a free all ages hardcore show and food drive at the first rest stop along I 75 (Alligator Alley). No Truth, 22 Grief, Discernment, Dime, Implosive Disgorgence, Exit Life, Yet Still We Pray, Deepslate, You're a Star…",
+      "ticketUrl": "https://www.instagram.com/allbutone.sfl/p/DgIjFJxHQhA/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkx5",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "86bd7mkx2",
+      "name": "Longpig + MRSA + Mutilated Savior @ Propaganda — Lake Worth, FL — Dec 5 2026",
+      "date": "2026-12-05",
+      "venue": "Propaganda",
+      "city": "Lake Worth",
+      "state": "FL",
+      "bands": [
+        "Longpig",
+        "MRSA",
+        "Mutilated Savior"
+      ],
+      "description": "Death metal night in Lake Worth: Longpig with the mighty MRSA and Mutilated Savior.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkx2",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "86bd7mkvt",
+      "name": "ATXMP Showcase 2026: Know Suffer @ Come and Take It Live — Austin, TX — Dec 5 2026",
+      "date": "2026-12-05",
+      "venue": "Come and Take It Live",
+      "city": "Austin",
+      "state": "TX",
+      "bands": [
+        "ATXMP Showcase 2026: Know Suffer"
+      ],
+      "description": "ATXMP Showcase 2026, featuring Know Suffer and more. Show 5PM.",
+      "ticketUrl": "https://www.etix.com/ticket/p/38606378/atxmp-showcase-2026-featuring-know-suffer-and-more-austin-come-and-take-it-live?partner_id=100",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkvt",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "86bcmjurq",
       "name": "Edge of Paradise + Dominum + The Night Flight Orchestra @ De Casino — Sint-Niklaas, Belgium — Dec 6 2026",
       "date": "2026-12-06",
@@ -677,6 +777,26 @@
       "clickupUrl": "https://app.clickup.com/t/86bcmjurq",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "86bd7mkvv",
+      "name": "Babe Haven @ Come and Take It Live — Austin, TX — Dec 6 2026",
+      "date": "2026-12-06",
+      "venue": "Come and Take It Live",
+      "city": "Austin",
+      "state": "TX",
+      "bands": [
+        "Babe Haven"
+      ],
+      "description": "Babe Haven. Show 7PM.",
+      "ticketUrl": "https://www.etix.com/ticket/p/31885984/babe-haven-austin-come-and-take-it-live?partner_id=100",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkvv",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -716,6 +836,26 @@
       "buckets": [
         "florida-metal-scene"
       ]
+    },
+    {
+      "id": "86bd7mkn5",
+      "name": "With A Vengeance + Nathan James + Alibis @ Whisky a Go Go — West Hollywood, CA — Dec 7 2026",
+      "date": "2026-12-07",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "With A Vengeance",
+        "Nathan James",
+        "Alibis"
+      ],
+      "description": "With A Vengeance with Nathan James, Alibis and Dark Horse Prophet.",
+      "ticketUrl": "https://www.ticketweb.com/event/with-a-vengeance-nathan-whisky-a-go-go-tickets/14454454",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkn5",
+      "buckets": []
     },
     {
       "id": "86bb9w4j1",
@@ -895,6 +1035,28 @@
       "clickupUrl": "https://app.clickup.com/t/86bd4yf4n",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "86bd7mkvx",
+      "name": "Cartel + Emily Wolfe + Nolo @ Come and Take It Live — Austin, TX — Dec 9 2026",
+      "date": "2026-12-09",
+      "venue": "Come and Take It Live",
+      "city": "Austin",
+      "state": "TX",
+      "bands": [
+        "Cartel",
+        "Emily Wolfe",
+        "Nolo"
+      ],
+      "description": "Sober Sessions: Cartel with Emily Wolfe and Nolo. Show 6PM.",
+      "ticketUrl": "https://www.etix.com/ticket/p/34763601/sober-sessions-featuring-cartelemily-wolfe-and-nolo-austin-come-and-take-it-live?partner_id=100",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkvx",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -1102,6 +1264,71 @@
       ]
     },
     {
+      "id": "86bd7mkmq",
+      "name": "Peace Cult + Iliad + Tongue Tied @ Las Rosas — Miami, FL — Dec 11 2026",
+      "date": "2026-12-11",
+      "venue": "Las Rosas",
+      "city": "Miami",
+      "state": "FL",
+      "bands": [
+        "Peace Cult",
+        "Iliad",
+        "Tongue Tied"
+      ],
+      "description": "Peace Cult with Iliad and Tongue Tied.",
+      "ticketUrl": "https://songkick.com/venues/3511824-las-rosas",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkmq",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "86bd7mkmm",
+      "name": "Pretty Pity + No One Road + Moonstone @ Conduit — Winter Park (Orlando), FL — Dec 11 2026",
+      "date": "2026-12-11",
+      "venue": "Conduit",
+      "city": "Winter Park (Orlando)",
+      "state": "FL",
+      "bands": [
+        "Pretty Pity",
+        "No One Road",
+        "Moonstone"
+      ],
+      "description": "Pretty Pity with No One Road, Moonstone, Almost Mine and Zozingbo. 7PM.",
+      "ticketUrl": "https://www.ticketweb.com/event/pretty-pity-hometown-holiday-show-conduit-tickets/14348564",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkmm",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "86bd7mkmg",
+      "name": "Holiday Hellfest 2026: Vain Rachell + Fleshweld @ Brass Mug — Tampa, FL — Dec 11 2026",
+      "date": "2026-12-11",
+      "venue": "Brass Mug",
+      "city": "Tampa",
+      "state": "FL",
+      "bands": [
+        "Fleshweld"
+      ],
+      "description": "Holiday Hellfest 2026: Vain Rachell with Fleshweld and Vibes Farm.",
+      "ticketUrl": "https://www.songkick.com/venues/89103-brass-mug/calendar",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkmg",
+      "buckets": [
+        "florida-metal-scene",
+        "key-festivals"
+      ]
+    },
+    {
       "id": "86bd5hkqh",
       "name": "Orgy + Silos @ Whisky a Go Go — West Hollywood, CA — Dec 11 2026",
       "date": "2026-12-11",
@@ -1282,6 +1509,28 @@
       ]
     },
     {
+      "id": "86bd7mkx3",
+      "name": "D.R.I. + Authors of Fate + Swamp Tooth @ Brass Mug — Tampa, FL — Dec 12 2026",
+      "date": "2026-12-12",
+      "venue": "Brass Mug",
+      "city": "Tampa",
+      "state": "FL",
+      "bands": [
+        "D.R.I.",
+        "Authors of Fate",
+        "Swamp Tooth"
+      ],
+      "description": "Crossover thrash legends D.R.I. take over the Brass Mug the night before their Conduit stop, with Authors of Fate, Swamp Tooth, Skull Crunch, Common Bond and more. Doors 5 PM. Presales $20.",
+      "ticketUrl": "https://brassmug.ticketbud.com",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkx3",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bd5hkre",
       "name": "Kingdom of Giants @ Come and Take It Live — Austin, TX — Dec 12 2026",
       "date": "2026-12-12",
@@ -1438,6 +1687,28 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bd5hkrg",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "86bd7mkn9",
+      "name": "Oof Tatata + Blaze Francisco + Shark in the Water @ Whisky a Go Go — West Hollywood, CA — Dec 14 2026",
+      "date": "2026-12-14",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Oof Tatata",
+        "Blaze Francisco",
+        "Shark in the Water"
+      ],
+      "description": "Oof Tatata, featuring Jason Momoa, with Blaze Francisco, Shark in the Water and Tom Ciurczak.",
+      "ticketUrl": "https://www.ticketweb.com/event/oof-tatata-featuring-jason-momoa-whisky-a-go-go-tickets/14427224",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkn9",
       "buckets": [
         "interesting-elsewhere"
       ]
@@ -1689,6 +1960,46 @@
       "buckets": [
         "florida-metal-scene"
       ]
+    },
+    {
+      "id": "86bd7mkvy",
+      "name": "Silent Civilian @ Come and Take It Live — Austin, TX — Dec 17 2026",
+      "date": "2026-12-17",
+      "venue": "Come and Take It Live",
+      "city": "Austin",
+      "state": "TX",
+      "bands": [
+        "Silent Civilian"
+      ],
+      "description": "Silent Civilian: Rebirth of the Temple 20th anniversary. Show 7PM.",
+      "ticketUrl": "https://www.etix.com/ticket/p/32601432/silent-civilianrebirth-of-the-temple20th-anniversary-austin-come-and-take-it-live?partner_id=100",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkvy",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "86bd7mknb",
+      "name": "Gene Loves Jezebel + Blue Grave + Roy Maclean @ Whisky a Go Go — West Hollywood, CA — Dec 17 2026",
+      "date": "2026-12-17",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Gene Loves Jezebel",
+        "Blue Grave",
+        "Roy Maclean"
+      ],
+      "description": "Gene Loves Jezebel with Blue Grave, Roy Maclean, Jake Song, Total Dysfunction and Regina Zernay & The High Rollers.",
+      "ticketUrl": "https://www.ticketweb.com/event/gene-loves-jezebel-blue-grave-whisky-a-go-go-tickets/14202244",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mknb",
+      "buckets": []
     },
     {
       "id": "86bcr2qhw",
@@ -2309,6 +2620,24 @@
       ]
     },
     {
+      "id": "86bd7mknc",
+      "name": "Robby Krieger @ Whisky a Go Go — West Hollywood, CA — Jan 2 2027",
+      "date": "2027-01-02",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Robby Krieger"
+      ],
+      "description": "Robby Krieger of The Doors.",
+      "ticketUrl": "https://www.ticketweb.com/event/robby-krieger-of-the-doors-whisky-a-go-go-tickets/14321244",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mknc",
+      "buckets": []
+    },
+    {
       "id": "86bbu78n7",
       "name": "Bachman-Turner Overdrive @ Hard Rock Live — Orlando, FL — Jan 7 2027",
       "date": "2027-01-07",
@@ -2729,6 +3058,26 @@
       ]
     },
     {
+      "id": "86bd7mkmr",
+      "name": "Big D and the Kids Table @ Las Rosas — Miami, FL — Jan 15 2027",
+      "date": "2027-01-15",
+      "venue": "Las Rosas",
+      "city": "Miami",
+      "state": "FL",
+      "bands": [
+        "Big D and the Kids Table"
+      ],
+      "description": "Big D and the Kids Table.",
+      "ticketUrl": "https://songkick.com/venues/3511824-las-rosas",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkmr",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bcj3br0",
       "name": "Quiet Riot @ Cotee River Bike Fest — New Port Richey, FL — Jan 16 2027",
       "date": "2027-01-16",
@@ -2806,6 +3155,28 @@
       "clickupUrl": "https://app.clickup.com/t/86bd6v4nd",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "86bd7mkvz",
+      "name": "The Koffin Kats + Hans Gruber & The Die Hards @ Come and Take It Live — Austin, TX — Jan 16 2027",
+      "date": "2027-01-16",
+      "venue": "Come and Take It Live",
+      "city": "Austin",
+      "state": "TX",
+      "bands": [
+        "The Koffin Kats",
+        "Hans Gruber",
+        "The Die Hards"
+      ],
+      "description": "The Koffin Kats with Hans Gruber & The Die Hards. Show 6PM.",
+      "ticketUrl": "https://www.etix.com/ticket/p/88500105/the-koffin-kats-austin-come-and-take-it-live?partner_id=100",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkvz",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -2948,6 +3319,26 @@
       ]
     },
     {
+      "id": "86bd7mkw1",
+      "name": "Scotty Austin @ Come and Take It Live — Austin, TX — Jan 20 2027",
+      "date": "2027-01-20",
+      "venue": "Come and Take It Live",
+      "city": "Austin",
+      "state": "TX",
+      "bands": [
+        "Scotty Austin"
+      ],
+      "description": "Scotty Austin, former singer of Saving Abel. Show 6PM.",
+      "ticketUrl": "https://www.etix.com/ticket/p/76184963/scotty-austin-former-singer-of-saving-abel-austin-come-and-take-it-live?partner_id=100",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkw1",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "86bd7a4hu",
       "name": "Smile Empty Soul + Makes My Blood Dance @ Brass Mug — Tampa, FL — Jan 22 2027",
       "date": "2027-01-22",
@@ -3008,6 +3399,27 @@
       ]
     },
     {
+      "id": "86bd7mkmd",
+      "name": "Adjust The Sails + Thoughts on Bowling @ Churchill's Pub — Miami, FL — Jan 22 2027",
+      "date": "2027-01-22",
+      "venue": "Churchill's Pub",
+      "city": "Miami",
+      "state": "FL",
+      "bands": [
+        "Adjust The Sails",
+        "Thoughts on Bowling"
+      ],
+      "description": "Adjust The Sails with Thoughts on Bowling. 7PM.",
+      "ticketUrl": "https://www.ticketweb.com/venue/churchill-s-pub-miami-fl/780174",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkmd",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bd7a4j4",
       "name": "Flying Raccoon Suit + Fuákata @ Kill Your Idol — Miami Beach, FL — Jan 23 2027",
       "date": "2027-01-23",
@@ -3048,6 +3460,26 @@
       ]
     },
     {
+      "id": "86bd7mkng",
+      "name": "Black Flag @ Whisky a Go Go — West Hollywood, CA — Jan 23 2027",
+      "date": "2027-01-23",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Black Flag"
+      ],
+      "description": "Black Flag.",
+      "ticketUrl": "https://www.ticketweb.com/event/black-flag-whisky-a-go-go-tickets/14264894",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkng",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "86bbz59vy",
       "name": "HAGANE @ Kobe Harbor Studio — Kobe, Japan — Jan 24 2027",
       "date": "2027-01-24",
@@ -3065,6 +3497,28 @@
       "clickupUrl": "https://app.clickup.com/t/86bbz59vy",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "86bd7mkwx",
+      "name": "Big Ass Truck I.E. + Pintglass + Tempers Fray @ Downstairs at The Dome — London, UK — Jan 24 2027",
+      "date": "2027-01-24",
+      "venue": "Downstairs at The Dome",
+      "city": "London",
+      "state": "UK",
+      "bands": [
+        "Big Ass Truck I.E.",
+        "Pintglass",
+        "Tempers Fray"
+      ],
+      "description": "Big Ass Truck I.E. with Pintglass, Tempers Fray and Xile.",
+      "ticketUrl": "https://songkick.com/venues/4536674-downstairs-at-the-dome/calendar",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkwx",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -3200,6 +3654,28 @@
       ]
     },
     {
+      "id": "86bd7mknh",
+      "name": "Marty Friedman + Roland Grant + Ennea @ Whisky a Go Go — West Hollywood, CA — Jan 29 2027",
+      "date": "2027-01-29",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Marty Friedman",
+        "Roland Grant",
+        "Ennea"
+      ],
+      "description": "Marty Friedman with Roland Grant, Ennea, Hellbourne, Andy Addams, Ympossibles and Sin Eater.",
+      "ticketUrl": "https://www.ticketweb.com/event/marty-friedman-roland-grant-whisky-a-go-go-tickets/14354404",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mknh",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "86bbz59wr",
       "name": "HAGANE @ Okayama YEBISU YA PRO — Okayama, Japan — Jan 30 2027",
       "date": "2027-01-30",
@@ -3276,6 +3752,28 @@
       "clickupUrl": "https://app.clickup.com/t/86bbu7949",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "86bd7mknj",
+      "name": "Odin + London + American Jetset @ Whisky a Go Go — West Hollywood, CA — Jan 30 2027",
+      "date": "2027-01-30",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Odin",
+        "London",
+        "American Jetset"
+      ],
+      "description": "Odin with London, American Jetset, Mead Knight, Surge, Rollins Bradford, SHOWMEGOD and Lost Legacy.",
+      "ticketUrl": "https://www.ticketweb.com/event/odin-london-american-jetset-mead-whisky-a-go-go-tickets/14854253",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mknj",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -3401,6 +3899,26 @@
       ]
     },
     {
+      "id": "86bd7mkw2",
+      "name": "Youth Fountain @ Come and Take It Live — Austin, TX — Feb 2 2027",
+      "date": "2027-02-02",
+      "venue": "Come and Take It Live",
+      "city": "Austin",
+      "state": "TX",
+      "bands": [
+        "Youth Fountain"
+      ],
+      "description": "Youth Fountain. Show 7PM.",
+      "ticketUrl": "https://www.etix.com/ticket/p/92124919/youth-fountain-austin-come-and-take-it-live?partner_id=100",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkw2",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "86bd79g6c",
       "name": "Caskets + Nerv + Point North @ The Beacham — Orlando, FL — Feb 3 2027",
       "date": "2027-02-03",
@@ -3440,6 +3958,28 @@
       "clickupUrl": "https://app.clickup.com/t/86bbvpdw9",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "86bd7mkw4",
+      "name": "Wolves In the Throne Room + Spirit Possession + Stygian Bough @ Come and Take It Live — Austin, TX — Feb 3 2027",
+      "date": "2027-02-03",
+      "venue": "Come and Take It Live",
+      "city": "Austin",
+      "state": "TX",
+      "bands": [
+        "Wolves In the Throne Room",
+        "Spirit Possession",
+        "Stygian Bough"
+      ],
+      "description": "Wolves In the Throne Room with Spirit Possession and Stygian Bough. Show 6:30PM.",
+      "ticketUrl": "https://www.etix.com/ticket/p/39621408/wolves-in-the-throne-room-austin-come-and-take-it-live?partner_id=100",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkw4",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -3484,6 +4024,26 @@
       ]
     },
     {
+      "id": "86bd7mknm",
+      "name": "Heal The Hurt + Cultist + Small Voice @ Whisky a Go Go — West Hollywood, CA — Feb 4 2027",
+      "date": "2027-02-04",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Heal The Hurt",
+        "Cultist",
+        "Small Voice"
+      ],
+      "description": "Heal The Hurt with Cultist, Small Voice, Threat Level Midnight, Floodlit and Classic Disaster.",
+      "ticketUrl": "https://www.ticketweb.com/event/heal-the-hurt-cultist-whisky-a-go-go-tickets/14298714",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mknm",
+      "buckets": []
+    },
+    {
       "id": "86bbwe8wz",
       "name": "The Warning @ Estadio GNP Seguros — Mexico City, Mexico — Feb 5 2027",
       "date": "2027-02-05",
@@ -3520,6 +4080,26 @@
         "interesting-elsewhere",
         "album-releases"
       ]
+    },
+    {
+      "id": "86bd7mknn",
+      "name": "Starz + Crymwav + Mark Shirman and The Doubleshot Band @ Whisky a Go Go — West Hollywood, CA — Feb 5 2027",
+      "date": "2027-02-05",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Starz",
+        "Crymwav",
+        "Mark Shirman and The Doubleshot Band"
+      ],
+      "description": "Starz with Crymwav, Mark Shirman and The Doubleshot Band, After Euphoria and O.C. Brothers.",
+      "ticketUrl": "https://www.ticketweb.com/event/starz-crymwav-mark-shirman-and-whisky-a-go-go-tickets/14352524",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mknn",
+      "buckets": []
     },
     {
       "id": "86bd5hkrr",
@@ -3575,6 +4155,50 @@
       "clickupUrl": "https://app.clickup.com/t/86bbeb6gk",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "86bd7mkwz",
+      "name": "Prince Daddy & The Hyena + Gaffa Tape Sandy + Jetski @ Downstairs at The Dome — London, UK — Feb 6 2027",
+      "date": "2027-02-06",
+      "venue": "Downstairs at The Dome",
+      "city": "London",
+      "state": "UK",
+      "bands": [
+        "Prince Daddy",
+        "The Hyena",
+        "Gaffa Tape Sandy",
+        "Jetski"
+      ],
+      "description": "Prince Daddy & The Hyena with Gaffa Tape Sandy and Jetski. Show 7PM.",
+      "ticketUrl": "https://www.ents24.com/london-events/downstairs-at-the-dome/prince-daddy-and-the-hyena/7553707",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkwz",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "86bd7mkw8",
+      "name": "Nervosa + Embryonic Autopsy @ Come and Take It Live — Austin, TX — Feb 6 2027",
+      "date": "2027-02-06",
+      "venue": "Come and Take It Live",
+      "city": "Austin",
+      "state": "TX",
+      "bands": [
+        "Nervosa",
+        "Embryonic Autopsy"
+      ],
+      "description": "Nervosa with Embryonic Autopsy. Show 6PM.",
+      "ticketUrl": "https://www.etix.com/ticket/p/58519272/nervosa-austin-austin-come-and-take-it-live?partner_id=100",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkw8",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -3717,6 +4341,28 @@
       ]
     },
     {
+      "id": "86bd7mkwa",
+      "name": "Opal In Sky + Cyborg Octopus + Fervence @ Come and Take It Live — Austin, TX — Feb 11 2027",
+      "date": "2027-02-11",
+      "venue": "Come and Take It Live",
+      "city": "Austin",
+      "state": "TX",
+      "bands": [
+        "Opal In Sky",
+        "Cyborg Octopus",
+        "Fervence"
+      ],
+      "description": "Opal In Sky with Cyborg Octopus and Fervence. Show 7PM.",
+      "ticketUrl": "https://www.etix.com/ticket/p/43491074/opal-in-sky-austin-come-and-take-it-live?partner_id=100",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkwa",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "86bd2zpu1",
       "name": "Beast In Black + Gloryhammer @ The Orpheum — Tampa, FL — Feb 13 2027",
       "date": "2027-02-12",
@@ -3775,6 +4421,26 @@
       "buckets": [
         "florida-metal-scene"
       ]
+    },
+    {
+      "id": "86bd7mknp",
+      "name": "The Queers + Guttermouth + The Gringoz @ Whisky a Go Go — West Hollywood, CA — Feb 12 2027",
+      "date": "2027-02-12",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "The Queers",
+        "Guttermouth",
+        "The Gringoz"
+      ],
+      "description": "The Queers with Guttermouth, The Gringoz, Curbside Anthem, The Fox River Breakouts, Stoned Saint, Morgan Emslie and Few Days Off.",
+      "ticketUrl": "https://www.ticketweb.com/event/the-queers-guttermouth-the-gringoz-whisky-a-go-go-tickets/14265514",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mknp",
+      "buckets": []
     },
     {
       "id": "86bd2zpu4",
@@ -3955,6 +4621,67 @@
       ]
     },
     {
+      "id": "86bd7mkwd",
+      "name": "Beast In Black + Gloryhammer @ Come and Take It Live — Austin, TX — Feb 17 2027",
+      "date": "2027-02-17",
+      "venue": "Come and Take It Live",
+      "city": "Austin",
+      "state": "TX",
+      "bands": [
+        "Beast In Black",
+        "Gloryhammer"
+      ],
+      "description": "Beast In Black with Gloryhammer, North American Tour 2027. Show 7PM.",
+      "ticketUrl": "https://www.etix.com/ticket/p/75189680/beast-in-blacknorth-american-tour-2027-austin-come-and-take-it-live?partner_id=100",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkwd",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "86bd7mknt",
+      "name": "Angry Samoans + Radolescents + Naked Aggression @ Whisky a Go Go — West Hollywood, CA — Feb 18 2027",
+      "date": "2027-02-18",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Angry Samoans",
+        "Radolescents",
+        "Naked Aggression"
+      ],
+      "description": "Angry Samoans with Radolescents, Naked Aggression, Hunki Dori and The Victor Charlies.",
+      "ticketUrl": "https://www.ticketweb.com/event/angry-samoans-radolescents-original-members-whisky-a-go-go-tickets/14441924",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mknt",
+      "buckets": []
+    },
+    {
+      "id": "86bd7k9xn",
+      "name": "Beyond Creation + Decrepit Birth + Vulvodynia @ Whisky a Go Go — West Hollywood, CA — Feb 19 2027",
+      "date": "2027-02-19",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Beyond Creation",
+        "Decrepit Birth",
+        "Vulvodynia"
+      ],
+      "description": "Beyond Creation bring The Aura in full to the Sunset Strip for the album's 15th anniversary, with Decrepit Birth and Vulvodynia in support. First time the Montreal band has played the record start to finish in the US.",
+      "ticketUrl": "https://www.stormblastmag.com/post/beyond-creation-announce-2027-north-american-tour-celebrating-15-years-of-the-aura",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7k9xn",
+      "buckets": []
+    },
+    {
       "id": "86bbz5a14",
       "name": "HAGANE @ Zepp DiverCity (TOKYO) — Tokyo, Japan — Feb 19 2027",
       "date": "2027-02-19",
@@ -3972,6 +4699,26 @@
       "clickupUrl": "https://app.clickup.com/t/86bbz5a14",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "86bd7mkwj",
+      "name": "Capstan @ Come and Take It Live — Austin, TX — Feb 19 2027",
+      "date": "2027-02-19",
+      "venue": "Come and Take It Live",
+      "city": "Austin",
+      "state": "TX",
+      "bands": [
+        "Capstan"
+      ],
+      "description": "Capstan. Show 7PM.",
+      "ticketUrl": "https://www.etix.com/ticket/p/55907107/capstan-austin-come-and-take-it-live?partner_id=100",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkwj",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -4075,6 +4822,89 @@
       ]
     },
     {
+      "id": "86bd7mkwk",
+      "name": "Escape the Fate @ Come and Take It Live — Austin, TX — Feb 21 2027",
+      "date": "2027-02-21",
+      "venue": "Come and Take It Live",
+      "city": "Austin",
+      "state": "TX",
+      "bands": [
+        "Escape the Fate"
+      ],
+      "description": "Escape the Fate. Show 5PM. Tickets on sale Dec 4.",
+      "ticketUrl": "https://www.etix.com/ticket/p/46194167/escape-the-fate-austin-come-and-take-it-live?partner_id=100",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkwk",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "86bd7mkwm",
+      "name": "Firewind + Powerglove @ Come and Take It Live — Austin, TX — Feb 23 2027",
+      "date": "2027-02-23",
+      "venue": "Come and Take It Live",
+      "city": "Austin",
+      "state": "TX",
+      "bands": [
+        "Firewind",
+        "Powerglove"
+      ],
+      "description": "Firewind with Powerglove. Show 6PM.",
+      "ticketUrl": "https://www.etix.com/ticket/p/52355808/firewind-and-powerglove-austin-come-and-take-it-live?partner_id=100",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkwm",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "86bd7mkx0",
+      "name": "Scarlet Rebels @ Downstairs at The Dome — London, UK — Feb 24 2027",
+      "date": "2027-02-24",
+      "venue": "Downstairs at The Dome",
+      "city": "London",
+      "state": "UK",
+      "bands": [
+        "Scarlet Rebels"
+      ],
+      "description": "Scarlet Rebels.",
+      "ticketUrl": "https://songkick.com/venues/4536674-downstairs-at-the-dome/calendar",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkx0",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "86bd7k9xk",
+      "name": "Beyond Creation + Decrepit Birth + Vulvodynia @ Come and Take It Live — Austin, TX — Feb 25 2027",
+      "date": "2027-02-25",
+      "venue": "Come and Take It Live",
+      "city": "Austin",
+      "state": "TX",
+      "bands": [
+        "Beyond Creation",
+        "Decrepit Birth",
+        "Vulvodynia"
+      ],
+      "description": "Montreal tech death masters Beyond Creation play The Aura in full for its 15th anniversary, with Decrepit Birth and South African slam crew Vulvodynia on every date. The same package hits Conduit in Orlando three nights later.",
+      "ticketUrl": "https://www.stormblastmag.com/post/beyond-creation-announce-2027-north-american-tour-celebrating-15-years-of-the-aura",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7k9xk",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "86bbpafnj",
       "name": "Yamato The Drummers of Japan @ Lillian S. Wells Hall — Fort Lauderdale, FL — Feb 25 2027",
       "date": "2027-02-25",
@@ -4114,6 +4944,44 @@
       ]
     },
     {
+      "id": "86bd7mkx1",
+      "name": "The Last Internationale @ Downstairs at The Dome — London, UK — Feb 25 2027",
+      "date": "2027-02-25",
+      "venue": "Downstairs at The Dome",
+      "city": "London",
+      "state": "UK",
+      "bands": [
+        "The Last Internationale"
+      ],
+      "description": "The Last Internationale.",
+      "ticketUrl": "https://www.songkick.com/concerts/43269066-last-internationale-at-downstairs-at-the-dome",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkx1",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "86bd7mknw",
+      "name": "Starbenders @ Whisky a Go Go — West Hollywood, CA — Feb 25 2027",
+      "date": "2027-02-25",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Starbenders"
+      ],
+      "description": "Starbenders.",
+      "ticketUrl": "https://www.ticketweb.com/event/starbenders-whisky-a-go-go-tickets/14366504",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mknw",
+      "buckets": []
+    },
+    {
       "id": "86bd7e1rd",
       "name": "Haywire + Gvllow + Dark Thoughts @ Skatepark of Tampa — Tampa, FL — Feb 26 2027",
       "date": "2027-02-26",
@@ -4150,6 +5018,28 @@
       "clickupUrl": "https://app.clickup.com/t/86bd4yf56",
       "buckets": [
         "album-releases"
+      ]
+    },
+    {
+      "id": "86bd7mkmt",
+      "name": "The March Violets + Dusty Gannon and the Agonal Gasps + Obsidian @ Las Rosas — Miami, FL — Feb 26 2027",
+      "date": "2027-02-26",
+      "venue": "Las Rosas",
+      "city": "Miami",
+      "state": "FL",
+      "bands": [
+        "The March Violets",
+        "Dusty Gannon and the Agonal Gasps",
+        "Obsidian"
+      ],
+      "description": "The March Violets with Dusty Gannon and the Agonal Gasps and Obsidian.",
+      "ticketUrl": "https://songkick.com/venues/3511824-las-rosas",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkmt",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -4216,6 +5106,26 @@
       ]
     },
     {
+      "id": "86bd7mknx",
+      "name": "Wakrat + Speak of the Devil + Neon Veil @ Whisky a Go Go — West Hollywood, CA — Feb 27 2027",
+      "date": "2027-02-27",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Wakrat",
+        "Speak of the Devil",
+        "Neon Veil"
+      ],
+      "description": "Wakrat with Speak of the Devil, Neon Veil and Hip Hop Mecanix.",
+      "ticketUrl": "https://www.ticketweb.com/event/wakrat-speak-of-the-devil-whisky-a-go-go-tickets/14343304",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mknx",
+      "buckets": []
+    },
+    {
       "id": "86bd79g6d",
       "name": "Beyond Creation + Decrepit Birth + Vulvodynia @ Conduit — Winter Park (Orlando), FL — Feb 28 2027",
       "date": "2027-02-28",
@@ -4280,6 +5190,26 @@
       ]
     },
     {
+      "id": "86bd7mkwp",
+      "name": "Starbenders @ Come and Take It Live — Austin, TX — Mar 1 2027",
+      "date": "2027-03-01",
+      "venue": "Come and Take It Live",
+      "city": "Austin",
+      "state": "TX",
+      "bands": [
+        "Starbenders"
+      ],
+      "description": "Starbenders. Show 7PM.",
+      "ticketUrl": "https://www.etix.com/ticket/p/62452046/starbenders-austin-come-and-take-it-live?partner_id=100",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkwp",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "86bd74jb6",
       "name": "Reverend Horton Heat @ Terminal D, Port of Miami, Miami, FL, Mar 05 2027",
       "date": "2027-03-05",
@@ -4318,6 +5248,27 @@
       "clickupUrl": "https://app.clickup.com/t/86bc4ytwj",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "86bd7mknz",
+      "name": "As I Lay Dying + Immortal Disfigurement @ Whisky a Go Go — West Hollywood, CA — Mar 5 2027",
+      "date": "2027-03-05",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "As I Lay Dying",
+        "Immortal Disfigurement"
+      ],
+      "description": "As I Lay Dying with Immortal Disfigurement.",
+      "ticketUrl": "https://www.ticketweb.com/event/as-i-lay-dying-immortal-whisky-a-go-go-tickets/14312464",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mknz",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -4513,6 +5464,25 @@
       ]
     },
     {
+      "id": "86bd7mkp1",
+      "name": "Thor + Bringer of Doom @ Whisky a Go Go — West Hollywood, CA — Mar 11 2027",
+      "date": "2027-03-11",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Thor",
+        "Bringer of Doom"
+      ],
+      "description": "Thor with Bringer of Doom.",
+      "ticketUrl": "https://www.ticketweb.com/event/thor-bringer-of-doom-whisky-a-go-go-tickets/14289714",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkp1",
+      "buckets": []
+    },
+    {
       "id": "86bd4yf9j",
       "name": "Týr + Dynazty + Dominum + Edge of Paradise @ Salle Montaigne — Quebec City, QC — Mar 11 2027",
       "date": "2027-03-11",
@@ -4572,6 +5542,28 @@
       "clickupUrl": "https://app.clickup.com/t/86bbqbpde",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "86bd7mkp2",
+      "name": "Leatherwolf + Prima Donna Rising + Rolling Blackout @ Whisky a Go Go — West Hollywood, CA — Mar 12 2027",
+      "date": "2027-03-12",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Leatherwolf",
+        "Prima Donna Rising",
+        "Rolling Blackout"
+      ],
+      "description": "Leatherwolf with Prima Donna Rising, Rolling Blackout and Elijah Spencer.",
+      "ticketUrl": "https://www.whiskyagogo.com/calendar/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkp2",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -4650,6 +5642,46 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bd4yf41",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "86bd7mkp6",
+      "name": "Merauder + Luicidal + She Hates Me Not @ Whisky a Go Go — West Hollywood, CA — Mar 13 2027",
+      "date": "2027-03-13",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Merauder",
+        "Luicidal",
+        "She Hates Me Not"
+      ],
+      "description": "Merauder with Luicidal and She Hates Me Not.",
+      "ticketUrl": "https://www.ticketweb.com/event/merauder-luicidal-she-hates-whisky-a-go-go-tickets/14291774",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkp6",
+      "buckets": []
+    },
+    {
+      "id": "86bd7mkmk",
+      "name": "Primer 55 @ Brass Mug — Tampa, FL — Mar 13 2027",
+      "date": "2027-03-13",
+      "venue": "Brass Mug",
+      "city": "Tampa",
+      "state": "FL",
+      "bands": [
+        "Primer 55"
+      ],
+      "description": "Primer 55.",
+      "ticketUrl": "https://www.songkick.com/venues/89103-brass-mug/calendar",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkmk",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -4841,6 +5873,47 @@
       ]
     },
     {
+      "id": "86bd7mkwr",
+      "name": "Metal Church + Armored Saint @ Come and Take It Live — Austin, TX — Mar 19 2027",
+      "date": "2027-03-19",
+      "venue": "Come and Take It Live",
+      "city": "Austin",
+      "state": "TX",
+      "bands": [
+        "Metal Church",
+        "Armored Saint"
+      ],
+      "description": "Metal Church and Armored Saint: The Metal Saint Tour. Show 7PM.",
+      "ticketUrl": "https://www.etix.com/ticket/p/35751448/metal-church-and-armored-saintthe-metal-saint-tour-austin-come-and-take-it-live?partner_id=100",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkwr",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "86bd7mkp7",
+      "name": "Nervosa + Castrator + Anger Within @ Whisky a Go Go — West Hollywood, CA — Mar 19 2027",
+      "date": "2027-03-19",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Nervosa",
+        "Castrator",
+        "Anger Within"
+      ],
+      "description": "Nervosa with Castrator, Anger Within, Plagues Ov Khaos, Anubis and Kryptic Disease.",
+      "ticketUrl": "https://www.ticketweb.com/event/nervosa-castrator-anger-within-plagues-whisky-a-go-go-tickets/14263054",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkp7",
+      "buckets": []
+    },
+    {
       "id": "86bd4yf9w",
       "name": "Týr + Dynazty + Dominum + Edge of Paradise @ Pyramid Cabaret — Winnipeg, MB — Mar 19 2027",
       "date": "2027-03-19",
@@ -4883,6 +5956,24 @@
       "buckets": [
         "interesting-elsewhere"
       ]
+    },
+    {
+      "id": "86bd7mkx8",
+      "name": "Sally @ Shinjuku MARZ — Tokyo, Japan — Mar 21 2027",
+      "date": "2027-03-21",
+      "venue": "Shinjuku MARZ",
+      "city": "Tokyo",
+      "country": "Japan",
+      "bands": [
+        "Sally"
+      ],
+      "description": "LonesomeBlue guitarist Sally headlines her own night: 2nd Album Release and Birthday One Man Live 'RE:RAIGN' at Shinjuku MARZ. VIP A tickets already sold out.",
+      "ticketUrl": "https://livepocket.jp/e/270321",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkx8",
+      "buckets": []
     },
     {
       "id": "86bd4yf9x",
@@ -5009,6 +6100,26 @@
       ]
     },
     {
+      "id": "86bd7mkp9",
+      "name": "L.A.'s Wasted Youth + D.I. + Weedreaper @ Whisky a Go Go — West Hollywood, CA — Mar 25 2027",
+      "date": "2027-03-25",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "L.A.'s Wasted Youth",
+        "D.I.",
+        "Weedreaper"
+      ],
+      "description": "L.A.'s Wasted Youth with D.I. and Weedreaper.",
+      "ticketUrl": "https://www.ticketweb.com/event/di-las-wasted-youth-weedreaper-whisky-a-go-go-tickets/15056983",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkp9",
+      "buckets": []
+    },
+    {
       "id": "86bd4yfa2",
       "name": "Týr + Dynazty + Dominum + Edge of Paradise @ Hawthorne Theatre — Portland, OR — Mar 25 2027",
       "date": "2027-03-25",
@@ -5070,6 +6181,26 @@
       "buckets": [
         "florida-metal-scene"
       ]
+    },
+    {
+      "id": "86bd7mkvp",
+      "name": "Stephen Pearcy + Hellbourne + The Intemperate Sons @ Whisky a Go Go — West Hollywood, CA — Mar 26 2027",
+      "date": "2027-03-26",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Stephen Pearcy",
+        "Hellbourne",
+        "The Intemperate Sons"
+      ],
+      "description": "Stephen Pearcy of Ratt with Hellbourne and The Intemperate Sons.",
+      "ticketUrl": "https://www.ticketweb.com/event/stephen-pearcy-of-ratt-hellbourne-whisky-a-go-go-tickets/14352274",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkvp",
+      "buckets": []
     },
     {
       "id": "86bd4yfa3",
@@ -5553,6 +6684,26 @@
       ]
     },
     {
+      "id": "86bd7mkwv",
+      "name": "Delta Sleep @ Come and Take It Live — Austin, TX — Apr 9 2027",
+      "date": "2027-04-09",
+      "venue": "Come and Take It Live",
+      "city": "Austin",
+      "state": "TX",
+      "bands": [
+        "Delta Sleep"
+      ],
+      "description": "Delta Sleep. Show 7PM.",
+      "ticketUrl": "https://www.etix.com/ticket/p/86732537/delta-sleep-austin-come-and-take-it-live?partner_id=100",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkwv",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "86bd2zpub",
       "name": "From Ashes To New + Nevertel + Dark Divine + Hollow Pact @ Club L.A. — Destin, FL — Apr 11 2027",
       "date": "2027-04-10",
@@ -5795,6 +6946,26 @@
       "clickupUrl": "https://app.clickup.com/t/86bcke3t3",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "86bd7mkvq",
+      "name": "Gilby Clarke @ Whisky a Go Go — West Hollywood, CA — Apr 16 2027",
+      "date": "2027-04-16",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Gilby Clarke"
+      ],
+      "description": "Gilby Clarke.",
+      "ticketUrl": "https://www.ticketweb.com/event/gilby-clarke-whisky-a-go-go-tickets/14342774",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7mkvq",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
