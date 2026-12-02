@@ -1,123 +1,6 @@
 {
-  "generatedAt": "2026-12-01T07:01:28.129Z",
+  "generatedAt": "2026-12-02T07:01:12.357Z",
   "entries": [
-    {
-      "id": "86bcmjufw",
-      "name": "Edge of Paradise + Dominum + The Night Flight Orchestra @ Barba Negra — Budapest, Hungary — Dec 1 2026",
-      "date": "2026-12-01",
-      "venue": "Barba Negra",
-      "city": "Budapest",
-      "country": "Hungary",
-      "bands": [
-        "Edge of Paradise",
-        "Dominum",
-        "The Night Flight Orchestra"
-      ],
-      "description": "Night Is Calling Tour 2026: Dominum + The Night Flight Orchestra + Edge of Paradise, Budapest.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bcmjufw",
-      "buckets": [
-        "japanese-metal"
-      ]
-    },
-    {
-      "id": "86bc6twb7",
-      "name": "Darkest Hour + Judiciary @ Come and Take It Live — Austin, TX — Dec 1 2026",
-      "date": "2026-12-01",
-      "venue": "Come and Take It Live",
-      "city": "Austin",
-      "state": "TX",
-      "bands": [
-        "Darkest Hour",
-        "Judiciary"
-      ],
-      "description": "Darkest Hour open their December North American headlining run in Austin, touring behind eleventh album Suffer Divine (out Oct 30 on MNRK Heavy). Judiciary support the entire trek.",
-      "ticketUrl": "https://comeandtakeitproductions.com/event/darkest-hour/come-and-take-it-live/",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bc6twb7",
-      "buckets": [
-        "interesting-elsewhere"
-      ]
-    },
-    {
-      "id": "86bc472my",
-      "name": "Unwrapped: An Acoustic Holiday @ St. Augustine Amphitheatre — St. Augustine, FL — Dec 1 2026",
-      "date": "2026-12-01",
-      "venue": "St. Augustine Amphitheatre",
-      "city": "St. Augustine",
-      "state": "FL",
-      "bands": [
-        "Unwrapped: An Acoustic Holiday"
-      ],
-      "description": "A one-night acoustic holiday bill: Brent Smith and Zach Myers of Shinedown, Ice Nine Kills, Zakk Wylde and Dario Lorina of Black Label Society, The Warning, The Funeral Portrait, Tim Montana, and Autumn Kings. 6 PM. Tickets:…",
-      "ticketUrl": "https://www.axs.com/events/1602492/unwrapped-an-acoustic-holiday-tickets",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bc472my",
-      "buckets": []
-    },
-    {
-      "id": "86bbfk5pn",
-      "name": "Blue Öyster Cult @ Florida Theatre — Jacksonville, FL — Dec 1 2026",
-      "date": "2026-12-01",
-      "venue": "Florida Theatre",
-      "city": "Jacksonville",
-      "state": "FL",
-      "bands": [
-        "Blue Öyster Cult"
-      ],
-      "description": "Blue Öyster Cult brings the \"(Don't Fear) The Reaper\" 50th Anniversary run to the Florida Theatre in Jacksonville.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bbfk5pn",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bd43q1x",
-      "name": "1914 @ Downstairs at The Dome — London, UK — Dec 1 2026",
-      "date": "2026-12-01",
-      "venue": "Downstairs at The Dome",
-      "city": "London",
-      "state": "UK",
-      "bands": [
-        "1914"
-      ],
-      "description": "1914 — The War That Never Ends, Winter 2026 Tour",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd43q1x",
-      "buckets": [
-        "interesting-elsewhere"
-      ]
-    },
-    {
-      "id": "86bb9w4gy",
-      "name": "BABYMETAL @ Movistar Arena — Buenos Aires, Argentina — Dec 1 2026",
-      "date": "2026-12-01",
-      "venue": "Movistar Arena",
-      "city": "Buenos Aires",
-      "country": "Argentina",
-      "bands": [
-        "BABYMETAL"
-      ],
-      "description": "BABYMETAL — Latin American leg. Movistar Arena in Buenos Aires, Argentina. Show date: Dec 1 2026.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bb9w4gy",
-      "buckets": [
-        "japanese-metal"
-      ]
-    },
     {
       "id": "86bcmjukf",
       "name": "Edge of Paradise + Dominum + The Night Flight Orchestra @ Szene — Vienna, Austria — Dec 2 2026",
@@ -817,6 +700,28 @@
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bd5hkqf",
       "buckets": []
+    },
+    {
+      "id": "86bd7umv9",
+      "name": "D.R.I. + Authors of Fate + Cursed Body @ Handlebar — Pensacola, FL — Dec 7 2026",
+      "date": "2026-12-07",
+      "venue": "Handlebar",
+      "city": "Pensacola",
+      "state": "FL",
+      "bands": [
+        "D.R.I.",
+        "Authors of Fate",
+        "Cursed Body"
+      ],
+      "description": "Crossover thrash legends D.R.I. open their Florida run in Pensacola, with Authors of Fate and Cursed Body, five nights before the Brass Mug and Conduit stops.",
+      "ticketUrl": "https://www.songkick.com/artists/500467-dri/calendar",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7umv9",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
     },
     {
       "id": "86bd55pra",
@@ -2733,6 +2638,27 @@
       "clickupUrl": "https://app.clickup.com/t/86bd5hkrt",
       "buckets": [
         "album-releases"
+      ]
+    },
+    {
+      "id": "86bd7umvc",
+      "name": "FYA Fest 2027 @ Orlando Warehouse — Orlando, FL — Jan 9-10 2027",
+      "date": "2027-01-09",
+      "venue": "Orlando Warehouse",
+      "city": "Orlando",
+      "country": "FL — Jan 9-10 2027",
+      "bands": [
+        "FYA Fest 2027"
+      ],
+      "description": "FYA XIII, Florida's long running hardcore weekend, returns to the Orlando Warehouse January 9 and 10, 2027. Floorpunch headlines night one; Knocked Loose and Poison the Well lead night two. Also on the bill: Earth Crisis, Ringworm, Harms Way, Arkangel, Angel Du$t, Fiddlehead,…",
+      "ticketUrl": "https://lambgoat.com/news/55659/knocked-loose-and-arkangel-added-to-fya-xiii/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7umvc",
+      "buckets": [
+        "florida-metal-scene",
+        "key-festivals"
       ]
     },
     {
@@ -7794,6 +7720,146 @@
       "clickupUrl": "https://app.clickup.com/t/86bcrmhk0",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "86bd7xdy7",
+      "name": "Sigh @ Hellfest — Clisson, France — Jun 17-20 2027",
+      "date": "2027-06-17",
+      "venue": "Hellfest",
+      "city": "Clisson",
+      "country": "France — Jun 17-20 2027",
+      "bands": [
+        "Sigh"
+      ],
+      "description": "Tokyo avant-garde black metal veterans Sigh return to Hellfest for the 2027 edition in Clisson, France, June 17 to 20, 2027, on the Temple stage (Thursday, June 17, per the festival site). Japanese act.",
+      "ticketUrl": "https://www.hellfest.fr/artiste/sigh",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7xdy7",
+      "buckets": [
+        "key-festivals"
+      ]
+    },
+    {
+      "id": "86bd7xdy4",
+      "name": "MONO @ Hellfest — Clisson, France — Jun 17-20 2027",
+      "date": "2027-06-17",
+      "venue": "Hellfest",
+      "city": "Clisson",
+      "country": "France — Jun 17-20 2027",
+      "bands": [
+        "MONO"
+      ],
+      "description": "Tokyo instrumental post-rock band MONO are on the Hellfest 2027 bill in Clisson, France, June 17 to 20, 2027, on the Abyss stage (Thursday, June 17, per the festival site). Japanese act.",
+      "ticketUrl": "https://www.hellfest.fr/artiste/mono",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7xdy4",
+      "buckets": [
+        "key-festivals"
+      ]
+    },
+    {
+      "id": "86bd7xdxy",
+      "name": "envy @ Hellfest — Clisson, France — Jun 17-20 2027",
+      "date": "2027-06-17",
+      "venue": "Hellfest",
+      "city": "Clisson",
+      "country": "France — Jun 17-20 2027",
+      "bands": [
+        "envy"
+      ],
+      "description": "Tokyo post-hardcore and screamo collective envy are on the Hellfest 2027 bill in Clisson, France, June 17 to 20, 2027, on the Abyss stage (Saturday, June 19, per the festival site). Japanese act.",
+      "ticketUrl": "https://www.hellfest.fr/artiste/envy",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7xdxy",
+      "buckets": [
+        "key-festivals"
+      ]
+    },
+    {
+      "id": "86bd7xdxr",
+      "name": "Boris @ Hellfest — Clisson, France — Jun 17-20 2027",
+      "date": "2027-06-17",
+      "venue": "Hellfest",
+      "city": "Clisson",
+      "country": "France — Jun 17-20 2027",
+      "bands": [
+        "Boris"
+      ],
+      "description": "Tokyo experimental heavy trio Boris are on the Hellfest 2027 bill in Clisson, France, June 17 to 20, 2027, on the Abyss stage (Saturday, June 19, per the festival site). Japanese act; also booked for Graspop the day before.",
+      "ticketUrl": "https://www.hellfest.fr/artiste/boris",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7xdxr",
+      "buckets": [
+        "key-festivals"
+      ]
+    },
+    {
+      "id": "86bd7xdxq",
+      "name": "Agnostic Front @ Hellfest — Clisson, France — Jun 17-20 2027",
+      "date": "2027-06-17",
+      "venue": "Hellfest",
+      "city": "Clisson",
+      "country": "France — Jun 17-20 2027",
+      "bands": [
+        "Agnostic Front"
+      ],
+      "description": "Agnostic Front are on the Hellfest 2027 bill in Clisson, France, June 17 to 20, 2027, on the Warzone stage (Friday, June 18, per the festival site). Watch list band.",
+      "ticketUrl": "https://www.hellfest.fr/artiste/agnostic-front",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7xdxq",
+      "buckets": [
+        "key-festivals"
+      ]
+    },
+    {
+      "id": "86bd7xdxn",
+      "name": "Kreator @ Hellfest — Clisson, France — Jun 17-20 2027",
+      "date": "2027-06-17",
+      "venue": "Hellfest",
+      "city": "Clisson",
+      "country": "France — Jun 17-20 2027",
+      "bands": [
+        "Kreator"
+      ],
+      "description": "Kreator are on the Hellfest 2027 bill in Clisson, France, June 17 to 20, 2027, on the Forge stage (Sunday, June 20, per the festival site). Watch list band.",
+      "ticketUrl": "https://www.hellfest.fr/artiste/kreator",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7xdxn",
+      "buckets": [
+        "key-festivals"
+      ]
+    },
+    {
+      "id": "86bd7xdxj",
+      "name": "Arch Enemy @ Hellfest — Clisson, France — Jun 17-20 2027",
+      "date": "2027-06-17",
+      "venue": "Hellfest",
+      "city": "Clisson",
+      "country": "France — Jun 17-20 2027",
+      "bands": [
+        "Arch Enemy"
+      ],
+      "description": "Arch Enemy are on the Hellfest 2027 bill in Clisson, France, June 17 to 20, 2027, on the Altar stage (Saturday, June 19, per the festival site). 20th anniversary edition, 308 bands across 10 stages. Watch list band.",
+      "ticketUrl": "https://www.hellfest.fr/artiste/arch-enemy",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd7xdxj",
+      "buckets": [
+        "key-festivals"
       ]
     },
     {
