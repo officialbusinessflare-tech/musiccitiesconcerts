@@ -1,13 +1,47 @@
 {
-  "fetchedAt": "2026-12-01T07:01:39.779Z",
+  "fetchedAt": "2026-12-02T07:01:33.852Z",
   "channels": {
     "tmc": {
       "handle": "@themusiccitiespodcast",
       "channelId": "UCAvi7dTuTLh9RWp55ikyglg",
       "title": "The Music Cities ",
-      "subscriberCount": 156000,
-      "videoCount": 357,
+      "subscriberCount": 157000,
+      "videoCount": 359,
       "recentLongform": [
+        {
+          "id": "yRl02bzQ0V0",
+          "title": "Himari Tsukishiro and BRIDEAR: Recording with Fredrik | フレドリックとの録音",
+          "publishedAt": "2026-12-01T12:07:37Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/yRl02bzQ0V0/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/yRl02bzQ0V0/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/yRl02bzQ0V0/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/yRl02bzQ0V0/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/yRl02bzQ0V0/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "duration": "PT2M14S",
+          "durationSeconds": 134
+        },
         {
           "id": "beQovKRFiek",
           "title": "BRIDEAR: Every Member Wrote BORN AGAIN | BORN AGAINを超えて",
@@ -391,77 +425,48 @@
           },
           "duration": "PT2M7S",
           "durationSeconds": 127
-        },
-        {
-          "id": "Q_dILA1HV3U",
-          "title": "HAGANE: Why Tokyo, and Why Social Media | なぜ東京なのか",
-          "publishedAt": "2026-11-23T12:07:50Z",
-          "thumbnails": {
-            "default": {
-              "url": "https://i.ytimg.com/vi/Q_dILA1HV3U/default.jpg",
-              "width": 120,
-              "height": 90
-            },
-            "medium": {
-              "url": "https://i.ytimg.com/vi/Q_dILA1HV3U/mqdefault.jpg",
-              "width": 320,
-              "height": 180
-            },
-            "high": {
-              "url": "https://i.ytimg.com/vi/Q_dILA1HV3U/hqdefault.jpg",
-              "width": 480,
-              "height": 360
-            },
-            "standard": {
-              "url": "https://i.ytimg.com/vi/Q_dILA1HV3U/sddefault.jpg",
-              "width": 640,
-              "height": 480
-            },
-            "maxres": {
-              "url": "https://i.ytimg.com/vi/Q_dILA1HV3U/maxresdefault.jpg",
-              "width": 1280,
-              "height": 720
-            }
-          },
-          "duration": "PT1M44S",
-          "durationSeconds": 104
-        },
-        {
-          "id": "4IHenu6ntYA",
-          "title": "HAGANE: Rebuilt in Tokyo, Written by the Band, Headed for Europe | 東京で再始動、全員で作る音楽、そしてヨーロッパへ",
-          "publishedAt": "2026-11-23T00:00:07Z",
-          "thumbnails": {
-            "default": {
-              "url": "https://i.ytimg.com/vi/4IHenu6ntYA/default.jpg",
-              "width": 120,
-              "height": 90
-            },
-            "medium": {
-              "url": "https://i.ytimg.com/vi/4IHenu6ntYA/mqdefault.jpg",
-              "width": 320,
-              "height": 180
-            },
-            "high": {
-              "url": "https://i.ytimg.com/vi/4IHenu6ntYA/hqdefault.jpg",
-              "width": 480,
-              "height": 360
-            },
-            "standard": {
-              "url": "https://i.ytimg.com/vi/4IHenu6ntYA/sddefault.jpg",
-              "width": 640,
-              "height": 480
-            },
-            "maxres": {
-              "url": "https://i.ytimg.com/vi/4IHenu6ntYA/maxresdefault.jpg",
-              "width": 1280,
-              "height": 720
-            }
-          },
-          "duration": "PT15M9S",
-          "durationSeconds": 909
         }
       ],
       "recentShorts": [
+        {
+          "id": "fmnK-l52TSc",
+          "title": "Sally: Please, Call for Me | 歌謡曲とメタルを世界へ",
+          "publishedAt": "2026-12-02T00:10:57Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/fmnK-l52TSc/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/fmnK-l52TSc/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/fmnK-l52TSc/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/fmnK-l52TSc/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/fmnK-l52TSc/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "qhd": {
+              "url": "https://i.ytimg.com/vi/fmnK-l52TSc/qhddefault.jpg",
+              "width": 2560,
+              "height": 1440
+            }
+          },
+          "duration": "PT1M11S",
+          "durationSeconds": 71
+        },
         {
           "id": "Whb3ptrDkkM",
           "title": "Bridear at Shinjuku Antiknock",
