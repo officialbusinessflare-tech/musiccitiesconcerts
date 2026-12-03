@@ -1,13 +1,47 @@
 {
-  "fetchedAt": "2026-12-02T07:02:08.200Z",
+  "fetchedAt": "2026-12-03T07:01:26.185Z",
   "channels": {
     "tmc": {
       "handle": "@themusiccitiespodcast",
       "channelId": "UCAvi7dTuTLh9RWp55ikyglg",
       "title": "The Music Cities ",
       "subscriberCount": 157000,
-      "videoCount": 359,
+      "videoCount": 366,
       "recentLongform": [
+        {
+          "id": "Jm5otihRr7M",
+          "title": "Sally: Monster Finger Belongs at Wacken | ヴァッケンにふさわしい一曲",
+          "publishedAt": "2026-12-03T00:07:08Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/Jm5otihRr7M/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/Jm5otihRr7M/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/Jm5otihRr7M/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/Jm5otihRr7M/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/Jm5otihRr7M/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "duration": "PT1M26S",
+          "durationSeconds": 86
+        },
         {
           "id": "yRl02bzQ0V0",
           "title": "Himari Tsukishiro and BRIDEAR: Recording with Fredrik | フレドリックとの録音",
@@ -391,43 +425,77 @@
           },
           "duration": "PT1M48S",
           "durationSeconds": 108
-        },
+        }
+      ],
+      "recentShorts": [
         {
-          "id": "R3PdIY0AluI",
-          "title": "BRIDEAR on Recording BORN AGAIN with Fredrik Nordström",
-          "publishedAt": "2026-11-23T17:07:28Z",
+          "id": "S6Tsbw7f0c4",
+          "title": "There's no girls in metal!",
+          "publishedAt": "2026-12-03T05:05:22Z",
           "thumbnails": {
             "default": {
-              "url": "https://i.ytimg.com/vi/R3PdIY0AluI/default.jpg",
+              "url": "https://i.ytimg.com/vi/S6Tsbw7f0c4/default.jpg",
               "width": 120,
               "height": 90
             },
             "medium": {
-              "url": "https://i.ytimg.com/vi/R3PdIY0AluI/mqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/S6Tsbw7f0c4/mqdefault.jpg",
               "width": 320,
               "height": 180
             },
             "high": {
-              "url": "https://i.ytimg.com/vi/R3PdIY0AluI/hqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/S6Tsbw7f0c4/hqdefault.jpg",
               "width": 480,
               "height": 360
             },
             "standard": {
-              "url": "https://i.ytimg.com/vi/R3PdIY0AluI/sddefault.jpg",
+              "url": "https://i.ytimg.com/vi/S6Tsbw7f0c4/sddefault.jpg",
               "width": 640,
               "height": 480
             },
             "maxres": {
-              "url": "https://i.ytimg.com/vi/R3PdIY0AluI/maxresdefault.jpg",
+              "url": "https://i.ytimg.com/vi/S6Tsbw7f0c4/maxresdefault.jpg",
               "width": 1280,
               "height": 720
             }
           },
-          "duration": "PT2M7S",
-          "durationSeconds": 127
-        }
-      ],
-      "recentShorts": [
+          "duration": "PT1M10S",
+          "durationSeconds": 70
+        },
+        {
+          "id": "b3l1KXlesMQ",
+          "title": "HAGANE: From YouTube to the Live Show | YouTubeからライブへ",
+          "publishedAt": "2026-12-02T12:08:37Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/b3l1KXlesMQ/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/b3l1KXlesMQ/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/b3l1KXlesMQ/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/b3l1KXlesMQ/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/b3l1KXlesMQ/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "duration": "PT57S",
+          "durationSeconds": 57
+        },
         {
           "id": "fmnK-l52TSc",
           "title": "Sally: Please, Call for Me | 歌謡曲とメタルを世界へ",
@@ -782,74 +850,6 @@
           },
           "duration": "PT1M",
           "durationSeconds": 60
-        },
-        {
-          "id": "JYJ1Dm42GBI",
-          "title": "HAGANE: \"We're Not a Commercial Band\" | 決して商業バンドではない",
-          "publishedAt": "2026-11-24T12:06:31Z",
-          "thumbnails": {
-            "default": {
-              "url": "https://i.ytimg.com/vi/JYJ1Dm42GBI/default.jpg",
-              "width": 120,
-              "height": 90
-            },
-            "medium": {
-              "url": "https://i.ytimg.com/vi/JYJ1Dm42GBI/mqdefault.jpg",
-              "width": 320,
-              "height": 180
-            },
-            "high": {
-              "url": "https://i.ytimg.com/vi/JYJ1Dm42GBI/hqdefault.jpg",
-              "width": 480,
-              "height": 360
-            },
-            "standard": {
-              "url": "https://i.ytimg.com/vi/JYJ1Dm42GBI/sddefault.jpg",
-              "width": 640,
-              "height": 480
-            },
-            "maxres": {
-              "url": "https://i.ytimg.com/vi/JYJ1Dm42GBI/maxresdefault.jpg",
-              "width": 1280,
-              "height": 720
-            }
-          },
-          "duration": "PT58S",
-          "durationSeconds": 58
-        },
-        {
-          "id": "E4SMtEz6Gvc",
-          "title": "Himari Tsukishiro: The Band That Made Me Love Metal",
-          "publishedAt": "2026-11-24T00:06:37Z",
-          "thumbnails": {
-            "default": {
-              "url": "https://i.ytimg.com/vi/E4SMtEz6Gvc/default.jpg",
-              "width": 120,
-              "height": 90
-            },
-            "medium": {
-              "url": "https://i.ytimg.com/vi/E4SMtEz6Gvc/mqdefault.jpg",
-              "width": 320,
-              "height": 180
-            },
-            "high": {
-              "url": "https://i.ytimg.com/vi/E4SMtEz6Gvc/hqdefault.jpg",
-              "width": 480,
-              "height": 360
-            },
-            "standard": {
-              "url": "https://i.ytimg.com/vi/E4SMtEz6Gvc/sddefault.jpg",
-              "width": 640,
-              "height": 480
-            },
-            "maxres": {
-              "url": "https://i.ytimg.com/vi/E4SMtEz6Gvc/maxresdefault.jpg",
-              "width": 1280,
-              "height": 720
-            }
-          },
-          "duration": "PT56S",
-          "durationSeconds": 56
         }
       ]
     },
