@@ -196,6 +196,13 @@ const lastUpdated = data.generatedAt
     </div>
   </section>
 
+  <section class="launch-bar">
+    <div class="container launch-bar__inner">
+      <span class="launch-bar__tag">Just launched</span>
+      <p class="launch-bar__text">Our <a href="https://the-music-cities-shop.fourthwall.com/" target="_blank" rel="noopener">merch store</a> is open, and <a href="https://www.youtube.com/channel/UCAvi7dTuTLh9RWp55ikyglg/join" target="_blank" rel="noopener">YouTube memberships</a> are now live.</p>
+    </div>
+  </section>
+
   <a class="feat-review" href="/chasing-japan">
     <div class="container feat-review__inner">
       <img class="feat-review__art" src="/japan/poster-square.jpg" alt="The Music Cities Tour Japan 2026 poster" width="480" height="480" loading="eager" />
@@ -269,7 +276,7 @@ const lastUpdated = data.generatedAt
       <h2 class="feat-now__title">Coming soon to the channel</h2>
       <a class="feat-secondary__more" href="/chasing-japan#interviews-coming-soon">See them all →</a>
     </div>
-    <p class="coming-soon__dek">Two interviews from our Japan trip still to come: Zilqy and Tsuki Struck. The rest are rolling out on the channel now.</p>
+    <p class="coming-soon__dek">One interview from our Japan trip still to come: Zilqy. The other five are up on the channel now.</p>
   </div>
 
   {dontMiss.length > 0 ? (
@@ -425,4 +432,10 @@ const lastUpdated = data.generatedAt
   .shirt-travels__img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid #262626; }
   .coming-soon { padding-top: 1.4rem; }
   .coming-soon__dek { color: var(--color-text-muted); margin: 0.2rem 0 0.5rem; line-height: 1.55; max-width: 70ch; }
+  .launch-bar { background: linear-gradient(90deg, rgba(229,9,20,0.16), rgba(229,9,20,0.03)); border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border); padding: 0.7rem 0; }
+  .launch-bar__inner { display: flex; align-items: center; gap: 0.8rem; flex-wrap: wrap; }
+  .launch-bar__tag { font-size: 0.66rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 800; color: #fff; background: #e50914; padding: 0.22rem 0.6rem; border-radius: 999px; white-space: nowrap; }
+  .launch-bar__text { margin: 0; color: var(--color-text); font-size: 0.98rem; }
+  .launch-bar__text a { color: var(--color-accent-hover); font-weight: 700; text-decoration: none; }
+  .launch-bar__text a:hover { text-decoration: underline; }
 </style>
