@@ -1,104 +1,6 @@
 {
-  "generatedAt": "2026-12-02T07:01:49.599Z",
+  "generatedAt": "2026-12-03T07:01:11.721Z",
   "entries": [
-    {
-      "id": "86bcmjukf",
-      "name": "Edge of Paradise + Dominum + The Night Flight Orchestra @ Szene — Vienna, Austria — Dec 2 2026",
-      "date": "2026-12-02",
-      "venue": "Szene",
-      "city": "Vienna",
-      "country": "Austria",
-      "bands": [
-        "Edge of Paradise",
-        "Dominum",
-        "The Night Flight Orchestra"
-      ],
-      "description": "Night Is Calling Tour 2026: Dominum + The Night Flight Orchestra + Edge of Paradise, Vienna.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bcmjukf",
-      "buckets": [
-        "japanese-metal"
-      ]
-    },
-    {
-      "id": "86bbuyjw9",
-      "name": "📀 HAGANE — Through the Night (album) — RELEASE — Dec 2 2026",
-      "date": "2026-12-02",
-      "venue": "Through the Night (album) — RELEASE",
-      "bands": [
-        "HAGANE"
-      ],
-      "description": "HAGANE third full-length \"Through the Night\" — CD release December 2, 2026, following the METAL QUEST EP and \"Amour Chain\" single (July 9). A nationwide Full Album Release Tour runs December 12, 2026 (Saitama) through February 19, 2027, closing at Zepp DiverCity Tokyo.",
-      "ticketUrl": "https://www.hagane-official.com/contents/1105492",
-      "priority": "normal",
-      "isRelease": true,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bbuyjw9",
-      "buckets": [
-        "japanese-metal",
-        "album-releases"
-      ]
-    },
-    {
-      "id": "86bd7mkxb",
-      "name": "📀 HANABIE. — UMAMI — RELEASE — Dec 2 2026",
-      "date": "2026-12-02",
-      "venue": "UMAMI — RELEASE",
-      "bands": [
-        "HANABIE."
-      ],
-      "description": "Third full length album from Harajuku core quartet HANABIE. Eleven tracks, seven new songs plus four previously released, including anime themes 'Life Is Short, O Brave Girl', 'Karu Garu Everyday!!', 'Bari Bari Buddy' and 'Tasty Survivor'. Limited edition adds a Blu-ray of the…",
-      "priority": "normal",
-      "isRelease": true,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd7mkxb",
-      "buckets": [
-        "japanese-metal",
-        "album-releases"
-      ]
-    },
-    {
-      "id": "86bd5hkr8",
-      "name": "D.R.I. @ Come and Take It Live — Austin, TX — Dec 2 2026",
-      "date": "2026-12-02",
-      "venue": "Come and Take It Live",
-      "city": "Austin",
-      "state": "TX",
-      "bands": [
-        "D.R.I."
-      ],
-      "description": "Crossover thrash legends D.R.I. All ages, show 7 PM.",
-      "ticketUrl": "https://comeandtakeitproductions.com/",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd5hkr8",
-      "buckets": [
-        "interesting-elsewhere"
-      ]
-    },
-    {
-      "id": "86bd5hkqa",
-      "name": "The Dread Crew of Oddwood + Ørlendr + Ravenshire @ Whisky a Go Go — West Hollywood, CA — Dec 2 2026",
-      "date": "2026-12-02",
-      "venue": "Whisky a Go Go",
-      "city": "West Hollywood",
-      "state": "CA",
-      "bands": [
-        "The Dread Crew of Oddwood",
-        "Ørlendr",
-        "Ravenshire"
-      ],
-      "description": "Pirate-metal night: The Dread Crew of Oddwood with Ørlendr and Ravenshire. Doors 6 PM.",
-      "ticketUrl": "https://www.whiskyagogo.com/calendar/",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd5hkqa",
-      "buckets": []
-    },
     {
       "id": "86bd3egud",
       "name": "Beartooth + Don Broco + Magnolia Park + Windwaker @ St. Augustine Amphitheatre — St. Augustine, FL — Dec 4 2026",
@@ -275,6 +177,25 @@
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bd3myna",
       "buckets": []
+    },
+    {
+      "id": "86bd8axed",
+      "name": "DragonForce @ Riviera Theatre — Chicago, IL — Dec 4 2026",
+      "date": "2026-12-04",
+      "venue": "Riviera Theatre",
+      "city": "Chicago",
+      "state": "IL",
+      "bands": [
+        "DragonForce"
+      ],
+      "description": "Kevin covering for The Music Cities. Friday Dec 4, 2026, Riviera Theatre, Chicago IL.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd8axed",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
     },
     {
       "id": "86bc05h70",
@@ -4789,6 +4710,27 @@
       ]
     },
     {
+      "id": "86bd86hn6",
+      "name": "Onslaught + Profanatica + Void @ Brass Mug — Tampa, FL — Feb 23 2027",
+      "date": "2027-02-24",
+      "venue": "Brass Mug",
+      "city": "Tampa",
+      "state": "FL",
+      "bands": [
+        "Onslaught",
+        "Profanatica",
+        "Void"
+      ],
+      "description": "British thrash veterans Onslaught bring The Force From Hell tour Part II to Tampa, with Sy Keeler back on vocals. Black metal cult heroes Profanatica are direct support, with Void on the bill. First of three Florida nights, followed by Churchill's in Miami and Conduit in Winter…",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd86hn6",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bd7mkx0",
       "name": "Scarlet Rebels @ Downstairs at The Dome — London, UK — Feb 24 2027",
       "date": "2027-02-24",
@@ -4845,6 +4787,27 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bbpafnj",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "86bd86hny",
+      "name": "Onslaught + Profanatica + Void @ Churchill's Pub — Miami, FL — Feb 24 2027",
+      "date": "2027-02-25",
+      "venue": "Churchill's Pub",
+      "city": "Miami",
+      "state": "FL",
+      "bands": [
+        "Onslaught",
+        "Profanatica",
+        "Void"
+      ],
+      "description": "Onslaught, the Bristol thrash institution, hit Churchill's on The Force From Hell tour Part II with Sy Keeler fronting the band again. Profanatica and Void support. The middle stop of a three night Florida run between Tampa and Winter Park.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd86hny",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -4944,6 +4907,27 @@
       "clickupUrl": "https://app.clickup.com/t/86bd4yf56",
       "buckets": [
         "album-releases"
+      ]
+    },
+    {
+      "id": "86bd86hp8",
+      "name": "Onslaught + Profanatica + Void @ Conduit — Winter Park (Orlando), FL — Feb 25 2027",
+      "date": "2027-02-26",
+      "venue": "Conduit",
+      "city": "Winter Park (Orlando)",
+      "state": "FL",
+      "bands": [
+        "Onslaught",
+        "Profanatica",
+        "Void"
+      ],
+      "description": "The Force From Hell tour Part II closes out in Winter Park: Onslaught with Sy Keeler on vocals, plus Profanatica, Void and Antagonizör. Last night of the run, after Tampa and Miami.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd86hp8",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -5133,6 +5117,23 @@
       "clickupUrl": "https://app.clickup.com/t/86bd7mkwp",
       "buckets": [
         "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "86bd86hpm",
+      "name": "📀 DYNAZTY — Dark Arts — RELEASE — Mar 5 2027",
+      "date": "2027-03-05",
+      "venue": "Dark Arts — RELEASE",
+      "bands": [
+        "DYNAZTY"
+      ],
+      "description": "Swedish melodic metal crew DYNAZTY release Dark Arts on March 5, 2027 via Napalm Records, with the new single \"Red Herring\" out now. The album lands days before their spring North American run with Týr, Dominum and Edge of Paradise.",
+      "priority": "normal",
+      "isRelease": true,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd86hpm",
+      "buckets": [
+        "album-releases"
       ]
     },
     {
@@ -6855,6 +6856,27 @@
       ]
     },
     {
+      "id": "86bd82xcz",
+      "name": "Our Lady Peace + Sponge @ Culture Room — Fort Lauderdale, FL — Apr 16 2027",
+      "date": "2027-04-16",
+      "venue": "Culture Room",
+      "city": "Fort Lauderdale",
+      "state": "FL",
+      "bands": [
+        "Our Lady Peace",
+        "Sponge"
+      ],
+      "description": "Canadian alt rock heavyweights Our Lady Peace bring \"Superman's Dead\" and \"Clumsy\" to Culture Room, with Detroit's Sponge (\"Plowed,\" \"Molly\") as special guests. Doors 7:30pm. Tickets on sale Friday, December 4. Source: Culture Room venue calendar, https://www.cultureroom.net/",
+      "ticketUrl": "https://www.cultureroom.net/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd82xcz",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bcke3t3",
       "name": "HAGANE @ Club Volta — Köln, Germany — Apr 16 2027",
       "date": "2027-04-16",
@@ -6932,6 +6954,23 @@
       "clickupUrl": "https://app.clickup.com/t/86bc4yth7",
       "buckets": [
         "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "86bd86hpw",
+      "name": "📀 Legion of the Damned — Defiant Resurrection — RELEASE — Apr 23 2027",
+      "date": "2027-04-23",
+      "venue": "Defiant Resurrection — RELEASE",
+      "bands": [
+        "Legion of the Damned"
+      ],
+      "description": "Dutch thrash and death metal force Legion of the Damned announce their eighth studio album, Defiant Resurrection, out April 23, 2027 via Napalm Records, led by the single \"Vampyr.\"",
+      "priority": "normal",
+      "isRelease": true,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd86hpw",
+      "buckets": [
+        "album-releases"
       ]
     },
     {
