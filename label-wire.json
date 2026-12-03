@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T14:00:00.000Z",
+  "generatedAt": "2026-12-03T14:00:00.000Z",
   "labels": [
     {
       "id": "napalm",
@@ -571,24 +571,6 @@
     },
     {
       "kind": "pick",
-      "date": "2026-12-02",
-      "label": "crimson",
-      "artist": "HAGANE",
-      "headline": "Third full-length Through the Night, followed by a nationwide album tour into February 2027.",
-      "type": "Album",
-      "releaseDate": "2026-12-02"
-    },
-    {
-      "kind": "pick",
-      "date": "2026-12-02",
-      "label": "sonymusicjapan",
-      "artist": "HANABIE.",
-      "headline": "Harajuku core quartet returns with third full-length UMAMI, eleven tracks including the anime themes \"Life Is Short, O Brave Girl\" and \"Tasty Survivor.\"",
-      "type": "Album",
-      "releaseDate": "2026-12-02"
-    },
-    {
-      "kind": "pick",
       "date": "2027-01-08",
       "label": "napalm",
       "artist": "tAKiDA",
@@ -631,6 +613,24 @@
       "headline": "Self-titled tenth studio album, led by the single \"Neverending Nightmare\" and the first with new vocalist Alissa White-Gluz.",
       "type": "Album",
       "releaseDate": "2027-03-19"
+    },
+    {
+      "kind": "pick",
+      "date": "2027-03-05",
+      "label": "napalm",
+      "artist": "DYNAZTY",
+      "headline": "Swedish melodic metal crew returns with new album Dark Arts, led by the single \"Red Herring,\" days ahead of their spring North American run.",
+      "type": "Album",
+      "releaseDate": "2027-03-05"
+    },
+    {
+      "kind": "pick",
+      "date": "2027-04-23",
+      "label": "napalm",
+      "artist": "LEGION OF THE DAMNED",
+      "headline": "Dutch thrash and death metal force returns with eighth studio album Defiant Resurrection, led by the single \"Vampyr.\"",
+      "type": "Album",
+      "releaseDate": "2027-04-23"
     }
   ]
 }
