@@ -1,13 +1,81 @@
 {
-  "fetchedAt": "2026-12-03T07:01:46.501Z",
+  "fetchedAt": "2026-12-04T07:01:24.674Z",
   "channels": {
     "tmc": {
       "handle": "@themusiccitiespodcast",
       "channelId": "UCAvi7dTuTLh9RWp55ikyglg",
       "title": "The Music Cities ",
       "subscriberCount": 157000,
-      "videoCount": 366,
+      "videoCount": 368,
       "recentLongform": [
+        {
+          "id": "TAtrkussfYo",
+          "title": "Sally: How Musicians Connect in Tokyo | 東京でのつながり方",
+          "publishedAt": "2026-12-04T00:09:05Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/TAtrkussfYo/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/TAtrkussfYo/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/TAtrkussfYo/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/TAtrkussfYo/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/TAtrkussfYo/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "duration": "PT1M22S",
+          "durationSeconds": 82
+        },
+        {
+          "id": "San0MijCz-o",
+          "title": "Zilqy: Their First English Interview | Birth of Riot, Aldious to Now | Zilqy 初の英語インタビュー",
+          "publishedAt": "2026-12-03T12:00:41Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/San0MijCz-o/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/San0MijCz-o/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/San0MijCz-o/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/San0MijCz-o/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/San0MijCz-o/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "duration": "PT20M26S",
+          "durationSeconds": 1226
+        },
         {
           "id": "Jm5otihRr7M",
           "title": "Sally: Monster Finger Belongs at Wacken | ヴァッケンにふさわしい一曲",
@@ -352,79 +420,6 @@
           },
           "duration": "PT24M29S",
           "durationSeconds": 1469
-        },
-        {
-          "id": "dDgY47Rw8IQ",
-          "title": "Sally: What London Taught Her | ロンドンで学んだこと",
-          "publishedAt": "2026-11-24T21:06:43Z",
-          "thumbnails": {
-            "default": {
-              "url": "https://i.ytimg.com/vi/dDgY47Rw8IQ/default.jpg",
-              "width": 120,
-              "height": 90
-            },
-            "medium": {
-              "url": "https://i.ytimg.com/vi/dDgY47Rw8IQ/mqdefault.jpg",
-              "width": 320,
-              "height": 180
-            },
-            "high": {
-              "url": "https://i.ytimg.com/vi/dDgY47Rw8IQ/hqdefault.jpg",
-              "width": 480,
-              "height": 360
-            },
-            "standard": {
-              "url": "https://i.ytimg.com/vi/dDgY47Rw8IQ/sddefault.jpg",
-              "width": 640,
-              "height": 480
-            },
-            "maxres": {
-              "url": "https://i.ytimg.com/vi/dDgY47Rw8IQ/maxresdefault.jpg",
-              "width": 1280,
-              "height": 720
-            },
-            "qhd": {
-              "url": "https://i.ytimg.com/vi/dDgY47Rw8IQ/qhddefault.jpg",
-              "width": 2560,
-              "height": 1440
-            }
-          },
-          "duration": "PT1M59S",
-          "durationSeconds": 119
-        },
-        {
-          "id": "rWtAIORVMIQ",
-          "title": "Mayto.: Heavy Metal Is Art",
-          "publishedAt": "2026-11-24T17:11:09Z",
-          "thumbnails": {
-            "default": {
-              "url": "https://i.ytimg.com/vi/rWtAIORVMIQ/default.jpg",
-              "width": 120,
-              "height": 90
-            },
-            "medium": {
-              "url": "https://i.ytimg.com/vi/rWtAIORVMIQ/mqdefault.jpg",
-              "width": 320,
-              "height": 180
-            },
-            "high": {
-              "url": "https://i.ytimg.com/vi/rWtAIORVMIQ/hqdefault.jpg",
-              "width": 480,
-              "height": 360
-            },
-            "standard": {
-              "url": "https://i.ytimg.com/vi/rWtAIORVMIQ/sddefault.jpg",
-              "width": 640,
-              "height": 480
-            },
-            "maxres": {
-              "url": "https://i.ytimg.com/vi/rWtAIORVMIQ/maxresdefault.jpg",
-              "width": 1280,
-              "height": 720
-            }
-          },
-          "duration": "PT1M48S",
-          "durationSeconds": 108
         }
       ],
       "recentShorts": [
