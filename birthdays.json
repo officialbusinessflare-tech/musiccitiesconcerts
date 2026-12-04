@@ -1,18 +1,6 @@
 {
-  "generatedAt": "2026-12-03T07:01:34.482Z",
+  "generatedAt": "2026-12-04T07:01:11.529Z",
   "entries": [
-    {
-      "id": "86baazexb",
-      "name": "Ozzy Osbourne Birthday Black Sabbath (DECEASED)",
-      "person": "Ozzy Osbourne",
-      "affiliation": "Black Sabbath",
-      "rawDate": "2026-12-03",
-      "month": 12,
-      "day": 3,
-      "description": "RECURRING ANNUAL — December 3 · ⚠️ DECEASED — do NOT send a happy-birthday greeting; commemorative/tribute content only.\n\nFull name: John Michael Osbourne\nStage name: Ozzy Osbourne (\"Prince of Darkness\")\nBand & role: Black Sabbath — lead vocals; solo artist\nCountry of origin: England (UK)\nGreeting language: English\nLast known interaction with Kevin/TMC: None recorded\nSource: Wikipedia (Ozzy Osbourne) — DOB Dec 3, 1948. DECEASED — flagged per Kevin's instruction.",
-      "status": "DECEASED",
-      "clickupUrl": "https://app.clickup.com/t/86baazexb"
-    },
     {
       "id": "86bard4vw",
       "name": "Akane Birthday BAND-MAID",
@@ -583,6 +571,18 @@
       "day": 10,
       "description": "RECURRING ANNUAL — November 10\n\nBand & role: NEMOPHILA — lead vocals\nCountry of origin: Japan\nSource: Kpop Profiles, Jpop Wiki, NEMOPHILA official",
       "clickupUrl": "https://app.clickup.com/t/86bard4tn"
+    },
+    {
+      "id": "86baazexb",
+      "name": "Ozzy Osbourne Birthday Black Sabbath (DECEASED)",
+      "person": "Ozzy Osbourne",
+      "affiliation": "Black Sabbath",
+      "rawDate": "2026-12-03",
+      "month": 12,
+      "day": 3,
+      "description": "RECURRING ANNUAL — December 3 · ⚠️ DECEASED — do NOT send a happy-birthday greeting; commemorative/tribute content only.\n\nFull name: John Michael Osbourne\nStage name: Ozzy Osbourne (\"Prince of Darkness\")\nBand & role: Black Sabbath — lead vocals; solo artist\nCountry of origin: England (UK)\nGreeting language: English\nLast known interaction with Kevin/TMC: None recorded\nSource: Wikipedia (Ozzy Osbourne) — DOB Dec 3, 1948. DECEASED — flagged per Kevin's instruction.",
+      "status": "DECEASED",
+      "clickupUrl": "https://app.clickup.com/t/86baazexb"
     },
     {
       "id": "86bba6j59",
