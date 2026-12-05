@@ -1,227 +1,6 @@
 {
-  "generatedAt": "2026-12-04T07:01:41.768Z",
+  "generatedAt": "2026-12-05T07:01:09.286Z",
   "entries": [
-    {
-      "id": "86bcmjunf",
-      "name": "Edge of Paradise + Dominum + The Night Flight Orchestra @ Z7 — Pratteln, Switzerland — Dec 4 2026",
-      "date": "2026-12-04",
-      "venue": "Z7",
-      "city": "Pratteln",
-      "country": "Switzerland",
-      "bands": [
-        "Edge of Paradise",
-        "Dominum",
-        "The Night Flight Orchestra"
-      ],
-      "description": "Night Is Calling Tour 2026: Dominum + The Night Flight Orchestra + Edge of Paradise, Pratteln.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bcmjunf",
-      "buckets": [
-        "japanese-metal"
-      ]
-    },
-    {
-      "id": "86bd3myna",
-      "name": "Blue Öyster Cult @ Seminole Casino Hotel Immokalee — Immokalee, FL — Dec 4 2026",
-      "date": "2026-12-04",
-      "venue": "Seminole Casino Hotel Immokalee",
-      "city": "Immokalee",
-      "state": "FL",
-      "bands": [
-        "Blue Öyster Cult"
-      ],
-      "description": "The middle night of Blue Öyster Cult's three-show Florida swing: Jacksonville (Dec 1, tracked), Immokalee (Dec 4), Okeechobee (Dec 5, tracked). This Southwest Florida date was missing from the calendar.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd3myna",
-      "buckets": []
-    },
-    {
-      "id": "86bd8axed",
-      "name": "DragonForce @ Riviera Theatre — Chicago, IL — Dec 4 2026",
-      "date": "2026-12-04",
-      "venue": "Riviera Theatre",
-      "city": "Chicago",
-      "state": "IL",
-      "bands": [
-        "DragonForce"
-      ],
-      "description": "Kevin covering for The Music Cities. Friday Dec 4, 2026, Riviera Theatre, Chicago IL.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd8axed",
-      "buckets": [
-        "interesting-elsewhere"
-      ]
-    },
-    {
-      "id": "86bc05h70",
-      "name": "Trivium + In Flames + Orbit Culture + Frozen Soul @ YouTube Theater — Inglewood, CA — Dec 4 2026",
-      "date": "2026-12-04",
-      "venue": "YouTube Theater",
-      "city": "Inglewood",
-      "state": "CA",
-      "bands": [
-        "Trivium",
-        "In Flames",
-        "Orbit Culture",
-        "Frozen Soul"
-      ],
-      "description": "The Crown in the Grave tour hits Los Angeles: Trivium and In Flames co-headline the YouTube Theater in Inglewood with Orbit Culture and Frozen Soul in support. All ages. Same package that plays Jannus Live St. Petersburg on Nov 5.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bc05h70",
-      "buckets": [
-        "interesting-elsewhere"
-      ]
-    },
-    {
-      "id": "86bbxf9qn",
-      "name": "Punks for Paws 2026 + Ramtha @ Pinellas Ale Works — St. Petersburg, FL — Dec 4-5 2026",
-      "date": "2026-12-04",
-      "venue": "Pinellas Ale Works",
-      "city": "St. Petersburg",
-      "country": "FL — Dec 4-5 2026",
-      "bands": [
-        "Punks for Paws 2026",
-        "Ramtha"
-      ],
-      "description": "Event: Punks for Paws — 2-day punk and hardcore rager benefiting Friends of Strays (St. Petersburg)\nVenue: Pinellas Ale Works, 1962 1st Ave S, St. Petersburg, FL\nDates: Friday, December 4 and Saturday, December 5, 2026\nTickets: Friday $10 / Saturday $15 / two-day pass $20",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bbxf9qn",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bbu78hc",
-      "name": "Senses Fail + Koyo + Initiate @ Jannus Live — St. Petersburg, FL — Dec 4 2026",
-      "date": "2026-12-04",
-      "venue": "Jannus Live",
-      "city": "St. Petersburg",
-      "state": "FL",
-      "bands": [
-        "Senses Fail",
-        "Koyo",
-        "Initiate"
-      ],
-      "description": "Senses Fail headlining with Koyo and Initiate.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bbu78hc",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bbth6fe",
-      "name": "Up Next Music Fest 2026 @ Revolution Live — Fort Lauderdale, FL — Dec 4 2026",
-      "date": "2026-12-04",
-      "venue": "Revolution Live",
-      "city": "Fort Lauderdale",
-      "state": "FL",
-      "bands": [
-        "Up Next Music Fest 2026"
-      ],
-      "description": "A full local-talent bill at Revolution Live, assembled by the Stage Mom Podcast.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bbth6fe",
-      "buckets": [
-        "florida-metal-scene",
-        "key-festivals"
-      ]
-    },
-    {
-      "id": "86bbp3tq0",
-      "name": "Broken By The Scream + Bridear @ Slaktkyrkan (Lunar Fest) — Stockholm, Sweden — Dec 4, 2026",
-      "date": "2026-12-04",
-      "venue": "Slaktkyrkan (Lunar Fest)",
-      "city": "Stockholm",
-      "country": "Sweden",
-      "bands": [
-        "Broken By The Scream",
-        "Bridear"
-      ],
-      "description": "CANCELLED for the Japanese bands: Lunar Fest dropped all Japanese acts, including Broken By The Scream and BRIDEAR (per Kevin, Nov 4, 2026).",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bbp3tq0",
-      "buckets": [
-        "japanese-metal",
-        "key-festivals"
-      ]
-    },
-    {
-      "id": "86bd6xt94",
-      "name": "Patriarchy + Period Bomb @ Conduit — Winter Park (Orlando), FL — Dec 3 2026",
-      "date": "2026-12-04",
-      "venue": "Conduit",
-      "city": "Winter Park (Orlando)",
-      "state": "FL",
-      "bands": [
-        "Patriarchy",
-        "Period Bomb"
-      ],
-      "description": "Los Angeles industrial and darkwave project Patriarchy brings its cold, mechanical pulse to Conduit, with noise punk agitators Period Bomb on the bill and more support to be announced.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd6xt94",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bd7mkmx",
-      "name": "Agent Orange + Shark In The Water + Chemical Control @ Whisky a Go Go — West Hollywood, CA — Dec 4 2026",
-      "date": "2026-12-04",
-      "venue": "Whisky a Go Go",
-      "city": "West Hollywood",
-      "state": "CA",
-      "bands": [
-        "Agent Orange",
-        "Shark In The Water",
-        "Chemical Control"
-      ],
-      "description": "Agent Orange with Shark In The Water, Chemical Control, Forty Two, Joone, Something Outrageous, Global Policy and Dispikable.",
-      "ticketUrl": "https://www.ticketweb.com/event/agent-orange-shark-in-the-whisky-a-go-go-tickets/14206934",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd7mkmx",
-      "buckets": []
-    },
-    {
-      "id": "86bd5hkrb",
-      "name": "Eyes Set To Kill @ Come and Take It Live — Austin, TX — Dec 4 2026",
-      "date": "2026-12-04",
-      "venue": "Come and Take It Live",
-      "city": "Austin",
-      "state": "TX",
-      "bands": [
-        "Eyes Set To Kill"
-      ],
-      "description": "Eyes Set To Kill — Guilty Pleasures Tour. All ages, show 6 PM.",
-      "ticketUrl": "https://comeandtakeitproductions.com/",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd5hkrb",
-      "buckets": [
-        "interesting-elsewhere"
-      ]
-    },
     {
       "id": "86bcmjupy",
       "name": "Edge of Paradise + Dominum + The Night Flight Orchestra @ Garage — Saarbrücken, Germany — Dec 5 2026",
@@ -765,6 +544,28 @@
       "clickupUrl": "https://app.clickup.com/t/86bcmjuyu",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "86bd8kbc2",
+      "name": "Major Moment + We're Wolves + Maximum Friction @ Buendia Hub — Miami, FL — Dec 10 2026",
+      "date": "2026-12-10",
+      "venue": "Buendia Hub",
+      "city": "Miami",
+      "state": "FL",
+      "bands": [
+        "Major Moment",
+        "We're Wolves",
+        "Maximum Friction"
+      ],
+      "description": "All ages rock and metal night in Miami: Major Moment headline, with We're Wolves, Maximum Friction, Wastedera and No Contempt. Doors at 7pm.",
+      "ticketUrl": "https://www.instagram.com/antiheroineproductions/reel/DgbN8zpN1HU/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd8kbc2",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -2033,6 +1834,28 @@
       ]
     },
     {
+      "id": "86bd8kbca",
+      "name": "Rolling Quartz + Angel Noise + Alice Syndrome @ Red Point — Seoul, South Korea — Dec 24 2026",
+      "date": "2026-12-24",
+      "venue": "Red Point",
+      "city": "Seoul",
+      "country": "South Korea",
+      "bands": [
+        "Rolling Quartz",
+        "Angel Noise",
+        "Alice Syndrome"
+      ],
+      "description": "Girls Rock Party 2026: Rolling Quartz close out the year on Christmas Eve in Sindang-dong, sharing the bill with Angel Noise and Alice Syndrome. Show at 7:30pm, tickets 55,000 won via NOL Ticket.",
+      "ticketUrl": "https://www.instagram.com/venue_redpoint/reel/DgZ7fsFB7_F/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd8kbca",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "86bbz59r0",
       "name": "HAGANE @ Kanazawa EIGHT HALL — Kanazawa, Japan — Dec 26 2026",
       "date": "2026-12-26",
@@ -2325,6 +2148,28 @@
       "buckets": []
     },
     {
+      "id": "86bd8kbcf",
+      "name": "Dimrays + NOCTURNAL BLOODLUST + VMO @ Shinjuku ANTIKNOCK — Tokyo, Japan — Jan 3 2027",
+      "date": "2027-01-03",
+      "venue": "Shinjuku ANTIKNOCK",
+      "city": "Tokyo",
+      "country": "Japan",
+      "bands": [
+        "Dimrays",
+        "NOCTURNAL BLOODLUST",
+        "VMO"
+      ],
+      "description": "Gekiatsu Vibes vol.3, presented by Dimrays and ANTIKNOCK. Full lineup: Dimrays, VMO, NOCTURNAL BLOODLUST, Hadaka Efuda, GREEN3YED, Stuck in Pain, SUBLIMINALS, Invert Hourglass, NO MERCY POSSE. Open 14:00, start 14:30.",
+      "ticketUrl": "https://livepocket.jp/e/gvibes3",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd8kbcf",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "86bbu78n7",
       "name": "Bachman-Turner Overdrive @ Hard Rock Live — Orlando, FL — Jan 7 2027",
       "date": "2027-01-07",
@@ -2420,6 +2265,29 @@
       "clickupUrl": "https://app.clickup.com/t/86bd5hkrt",
       "buckets": [
         "album-releases"
+      ]
+    },
+    {
+      "id": "86bd8kbc7",
+      "name": "Mind Virus + Born Beneath + Longpig + Arcturian @ Propaganda — Lake Worth, FL — Jan 9 2027",
+      "date": "2027-01-09",
+      "venue": "Propaganda",
+      "city": "Lake Worth",
+      "state": "FL",
+      "bands": [
+        "Mind Virus",
+        "Born Beneath",
+        "Longpig",
+        "Arcturian"
+      ],
+      "description": "South Florida metal to open the year: Mind Virus, Born Beneath, Longpig and Arcturian team up at Propaganda.",
+      "ticketUrl": "https://www.instagram.com/bornbeneath/p/Dgf9sBYv7BR/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd8kbc7",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -2702,6 +2570,26 @@
       "clickupUrl": "https://app.clickup.com/t/86bc1d5v7",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "86bd8kbcm",
+      "name": "Isiliel @ Asayoru Maid Cafe — Los Angeles, CA — Jan 15 2027",
+      "date": "2027-01-15",
+      "venue": "Asayoru Maid Cafe",
+      "city": "Los Angeles",
+      "state": "CA",
+      "bands": [
+        "Isiliel"
+      ],
+      "description": "Isiliel's first international live of 2027: a return to Asayoru Maid Cafe for a special maid event. Starts 5pm.",
+      "ticketUrl": "https://asayorumaidcafe.com/event-details/isiliel-at-asayoru-1-1",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd8kbcm",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -4151,6 +4039,26 @@
       "buckets": []
     },
     {
+      "id": "86bd8kbdm",
+      "name": "ASTERISM @ INSA Fukuoka — Fukuoka, Japan — Feb 13 2027",
+      "date": "2027-02-13",
+      "venue": "INSA Fukuoka",
+      "city": "Fukuoka",
+      "country": "Japan",
+      "bands": [
+        "ASTERISM"
+      ],
+      "description": "ASTERISM Tour 2027 \"What's Your Life!\" opens in Fukuoka. Open 16:30, start 17:00.",
+      "ticketUrl": "https://lnk.to/asterism2027_what_is_your_life",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd8kbdm",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "86bd2zpu4",
       "name": "Beast In Black + Gloryhammer @ Revolution Live — Fort Lauderdale, FL — Feb 14 2027",
       "date": "2027-02-13",
@@ -4430,6 +4338,26 @@
       ]
     },
     {
+      "id": "86bd8kbdu",
+      "name": "ASTERISM @ Live House ANIMA — Osaka, Japan — Feb 20 2027",
+      "date": "2027-02-20",
+      "venue": "Live House ANIMA",
+      "city": "Osaka",
+      "country": "Japan",
+      "bands": [
+        "ASTERISM"
+      ],
+      "description": "ASTERISM Tour 2027 \"What's Your Life!\", Osaka stop. Open 16:30, start 17:00.",
+      "ticketUrl": "https://lnk.to/asterism2027_what_is_your_life",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd8kbdu",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "86bd62fxd",
       "name": "FLOW @ Lillian S. Wells Hall at The Parker — Fort Lauderdale, FL — Feb 20 2027",
       "date": "2027-02-20",
@@ -4507,6 +4435,26 @@
       "clickupUrl": "https://app.clickup.com/t/86bd6xtag",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "86bd8kbe1",
+      "name": "ASTERISM @ ell.FITS ALL — Nagoya, Japan — Feb 21 2027",
+      "date": "2027-02-21",
+      "venue": "ell.FITS ALL",
+      "city": "Nagoya",
+      "country": "Japan",
+      "bands": [
+        "ASTERISM"
+      ],
+      "description": "ASTERISM Tour 2027 \"What's Your Life!\", Aichi stop. Open 16:30, start 17:00.",
+      "ticketUrl": "https://lnk.to/asterism2027_what_is_your_life",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd8kbe1",
+      "buckets": [
+        "japanese-metal"
       ]
     },
     {
@@ -4895,6 +4843,26 @@
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bd7mknx",
       "buckets": []
+    },
+    {
+      "id": "86bd8kbe3",
+      "name": "ASTERISM @ Shibuya CLUB QUATTRO — Tokyo, Japan — Feb 28 2027",
+      "date": "2027-02-28",
+      "venue": "Shibuya CLUB QUATTRO",
+      "city": "Tokyo",
+      "country": "Japan",
+      "bands": [
+        "ASTERISM"
+      ],
+      "description": "ASTERISM Tour 2027 \"What's Your Life!\" wraps in Tokyo. Open 16:00, start 17:00.",
+      "ticketUrl": "https://lnk.to/asterism2027_what_is_your_life",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd8kbe3",
+      "buckets": [
+        "japanese-metal"
+      ]
     },
     {
       "id": "86bd79g6d",
@@ -5827,6 +5795,25 @@
       ]
     },
     {
+      "id": "86bd8kanc",
+      "name": "ZZ Top @ Hard Rock Live — Orlando, FL — Mar 24 2027",
+      "date": "2027-03-24",
+      "venue": "Hard Rock Live",
+      "city": "Orlando",
+      "state": "FL",
+      "bands": [
+        "ZZ Top"
+      ],
+      "description": "The Little Ol' Band From Texas opens the Florida swing of \"The Hot One\" 2027 tour at Hard Rock Live Orlando. Billy Gibbons and company bring \"La Grange,\" \"Tush\" and \"Sharp Dressed Man\" back to Universal Boulevard. Tickets on sale Friday, December 4.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd8kanc",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bd4yfa1",
       "name": "Týr + Dynazty + Dominum + Edge of Paradise @ El Corazon — Seattle, WA — Mar 24 2027",
       "date": "2027-03-24",
@@ -5864,6 +5851,26 @@
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bd4ybg8",
       "buckets": []
+    },
+    {
+      "id": "86bd8kand",
+      "name": "ZZ Top + Blackberry Smoke @ St. Augustine Amphitheatre — St. Augustine, FL — Mar 25 2027",
+      "date": "2027-03-25",
+      "venue": "St. Augustine Amphitheatre",
+      "city": "St. Augustine",
+      "state": "FL",
+      "bands": [
+        "ZZ Top",
+        "Blackberry Smoke"
+      ],
+      "description": "\"The Hot One\" 2027 tour rolls into the Amp, with Atlanta's Blackberry Smoke opening. Second of three Florida nights, between Orlando and Fort Myers. Tickets on sale Friday, December 4.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd8kand",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
     },
     {
       "id": "86bd3myn9",
@@ -5947,6 +5954,23 @@
       "buckets": [
         "florida-metal-scene"
       ]
+    },
+    {
+      "id": "86bd8kanf",
+      "name": "ZZ Top @ Barbara B. Mann Performing Arts Center — Fort Myers, FL — Mar 26 2027",
+      "date": "2027-03-26",
+      "venue": "Barbara B. Mann Performing Arts Center",
+      "city": "Fort Myers",
+      "state": "FL",
+      "bands": [
+        "ZZ Top"
+      ],
+      "description": "ZZ Top close the Florida leg of \"The Hot One\" 2027 tour at Barbara B. Mann on the Southwest Florida coast. Tickets on sale Friday, December 4.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd8kanf",
+      "buckets": []
     },
     {
       "id": "86bd55prr",
@@ -7998,6 +8022,46 @@
       ]
     },
     {
+      "id": "86bd8mkqc",
+      "name": "Accept @ ROCKHARZ — Ballenstedt, Germany — Jul 7-10 2027",
+      "date": "2027-07-07",
+      "venue": "ROCKHARZ",
+      "city": "Ballenstedt",
+      "country": "Germany — Jul 7-10 2027",
+      "bands": [
+        "Accept"
+      ],
+      "description": "Accept are on the ROCKHARZ 2027 bill at Flugplatz Ballenstedt in the Harz, Germany, July 7 to 10, 2027. The festival's official day split places them on Friday, July 9, alongside Alestorm, Grave Digger, Korpiklaani and The Sisters of Mercy. Festival tickets are sold out; day…",
+      "ticketUrl": "https://www.rockharz-festival.com/tagesaufteilung-und-tagestickets-fuer-das-rockharz-2027",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd8mkqc",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "86bd8mkpf",
+      "name": "Arch Enemy @ ROCKHARZ — Ballenstedt, Germany — Jul 7-10 2027",
+      "date": "2027-07-07",
+      "venue": "ROCKHARZ",
+      "city": "Ballenstedt",
+      "country": "Germany — Jul 7-10 2027",
+      "bands": [
+        "Arch Enemy"
+      ],
+      "description": "Arch Enemy are on the ROCKHARZ 2027 bill at Flugplatz Ballenstedt in the Harz, Germany, July 7 to 10, 2027. The festival's official day split places them on Wednesday, July 7 (opening day), alongside Dropkick Murphys, Orbit Culture and Orden Ogan. Festival tickets are sold out;…",
+      "ticketUrl": "https://www.rockharz-festival.com/tagesaufteilung-und-tagestickets-fuer-das-rockharz-2027",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd8mkpf",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "86bd6v4ne",
       "name": "Scorpions @ The O2 — London, UK — Jul 6 2027",
       "date": "2027-07-07",
@@ -8012,6 +8076,26 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bd6v4ne",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "86bd8mkqe",
+      "name": "Agnostic Front @ Brutal Assault — Jaroměř (Josefov Fortress), Czechia — Aug 4-7 2027",
+      "date": "2027-08-04",
+      "venue": "Brutal Assault",
+      "city": "Jaroměř (Josefov Fortress)",
+      "country": "Czechia — Aug 4-7 2027",
+      "bands": [
+        "Agnostic Front"
+      ],
+      "description": "NYHC pioneers Agnostic Front are confirmed for Brutal Assault 2027 at the Josefov Fortress in Jaroměř, Czechia, August 4 to 7, 2027 (warm-up party August 3). Day not yet announced; the festival lists the lineup as 49% confirmed.",
+      "ticketUrl": "https://brutalassault.cz/en/line-up",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd8mkqe",
       "buckets": [
         "interesting-elsewhere"
       ]
