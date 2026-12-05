@@ -1,13 +1,47 @@
 {
-  "fetchedAt": "2026-12-04T07:01:57.371Z",
+  "fetchedAt": "2026-12-05T07:01:31.568Z",
   "channels": {
     "tmc": {
       "handle": "@themusiccitiespodcast",
       "channelId": "UCAvi7dTuTLh9RWp55ikyglg",
       "title": "The Music Cities ",
       "subscriberCount": 157000,
-      "videoCount": 368,
+      "videoCount": 371,
       "recentLongform": [
+        {
+          "id": "fInoG35Mg_I",
+          "title": "The Question I Wish I'd Asked BRIDEAR | BRIDEARに聞きたかった質問",
+          "publishedAt": "2026-12-04T17:00:38Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/fInoG35Mg_I/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/fInoG35Mg_I/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/fInoG35Mg_I/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/fInoG35Mg_I/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/fInoG35Mg_I/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "duration": "PT1M59S",
+          "durationSeconds": 119
+        },
         {
           "id": "TAtrkussfYo",
           "title": "Sally: How Musicians Connect in Tokyo | 東京でのつながり方",
@@ -386,43 +420,77 @@
           },
           "duration": "PT1M44S",
           "durationSeconds": 104
-        },
+        }
+      ],
+      "recentShorts": [
         {
-          "id": "YNb3JxTIw-c",
-          "title": "Isiliel's Himari Tsukishiro: Idol to Metal, Scandinavia, and the Moonbow Legion | アイドルからメタルへ",
-          "publishedAt": "2026-11-25T18:57:00Z",
+          "id": "cnLexDbu9as",
+          "title": "Dragonforce in Chicago",
+          "publishedAt": "2026-12-05T05:25:14Z",
           "thumbnails": {
             "default": {
-              "url": "https://i.ytimg.com/vi/YNb3JxTIw-c/default.jpg",
+              "url": "https://i.ytimg.com/vi/cnLexDbu9as/default.jpg",
               "width": 120,
               "height": 90
             },
             "medium": {
-              "url": "https://i.ytimg.com/vi/YNb3JxTIw-c/mqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/cnLexDbu9as/mqdefault.jpg",
               "width": 320,
               "height": 180
             },
             "high": {
-              "url": "https://i.ytimg.com/vi/YNb3JxTIw-c/hqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/cnLexDbu9as/hqdefault.jpg",
               "width": 480,
               "height": 360
             },
             "standard": {
-              "url": "https://i.ytimg.com/vi/YNb3JxTIw-c/sddefault.jpg",
+              "url": "https://i.ytimg.com/vi/cnLexDbu9as/sddefault.jpg",
               "width": 640,
               "height": 480
             },
             "maxres": {
-              "url": "https://i.ytimg.com/vi/YNb3JxTIw-c/maxresdefault.jpg",
+              "url": "https://i.ytimg.com/vi/cnLexDbu9as/maxresdefault.jpg",
               "width": 1280,
               "height": 720
             }
           },
-          "duration": "PT24M29S",
-          "durationSeconds": 1469
-        }
-      ],
-      "recentShorts": [
+          "duration": "PT23S",
+          "durationSeconds": 23
+        },
+        {
+          "id": "QCaTDcVzKEw",
+          "title": "BRIDEAR: Where We Want to Play Next | 次に目指す場所",
+          "publishedAt": "2026-12-04T12:07:40Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/QCaTDcVzKEw/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/QCaTDcVzKEw/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/QCaTDcVzKEw/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/QCaTDcVzKEw/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/QCaTDcVzKEw/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "duration": "PT50S",
+          "durationSeconds": 50
+        },
         {
           "id": "S6Tsbw7f0c4",
           "title": "There's no girls in metal!",
@@ -772,79 +840,6 @@
           },
           "duration": "PT56S",
           "durationSeconds": 56
-        },
-        {
-          "id": "4zd-H7g7pHA",
-          "title": "BRIDEAR: An Even More Ferocious BRIDEAR | もっと獰猛なBRIDEARへ",
-          "publishedAt": "2026-11-26T00:07:34Z",
-          "thumbnails": {
-            "default": {
-              "url": "https://i.ytimg.com/vi/4zd-H7g7pHA/default.jpg",
-              "width": 120,
-              "height": 90
-            },
-            "medium": {
-              "url": "https://i.ytimg.com/vi/4zd-H7g7pHA/mqdefault.jpg",
-              "width": 320,
-              "height": 180
-            },
-            "high": {
-              "url": "https://i.ytimg.com/vi/4zd-H7g7pHA/hqdefault.jpg",
-              "width": 480,
-              "height": 360
-            },
-            "standard": {
-              "url": "https://i.ytimg.com/vi/4zd-H7g7pHA/sddefault.jpg",
-              "width": 640,
-              "height": 480
-            },
-            "maxres": {
-              "url": "https://i.ytimg.com/vi/4zd-H7g7pHA/maxresdefault.jpg",
-              "width": 1280,
-              "height": 720
-            }
-          },
-          "duration": "PT1M12S",
-          "durationSeconds": 72
-        },
-        {
-          "id": "_kBnal7i3Hs",
-          "title": "Himari Tsukishiro: Past the Language Barrier | 言葉の壁を越えて",
-          "publishedAt": "2026-11-25T12:06:36Z",
-          "thumbnails": {
-            "default": {
-              "url": "https://i.ytimg.com/vi/_kBnal7i3Hs/default.jpg",
-              "width": 120,
-              "height": 90
-            },
-            "medium": {
-              "url": "https://i.ytimg.com/vi/_kBnal7i3Hs/mqdefault.jpg",
-              "width": 320,
-              "height": 180
-            },
-            "high": {
-              "url": "https://i.ytimg.com/vi/_kBnal7i3Hs/hqdefault.jpg",
-              "width": 480,
-              "height": 360
-            },
-            "standard": {
-              "url": "https://i.ytimg.com/vi/_kBnal7i3Hs/sddefault.jpg",
-              "width": 640,
-              "height": 480
-            },
-            "maxres": {
-              "url": "https://i.ytimg.com/vi/_kBnal7i3Hs/maxresdefault.jpg",
-              "width": 1280,
-              "height": 720
-            },
-            "qhd": {
-              "url": "https://i.ytimg.com/vi/_kBnal7i3Hs/qhddefault.jpg",
-              "width": 2560,
-              "height": 1440
-            }
-          },
-          "duration": "PT1M",
-          "durationSeconds": 60
         }
       ]
     },
