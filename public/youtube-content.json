@@ -1,13 +1,47 @@
 {
-  "fetchedAt": "2026-12-05T07:01:56.412Z",
+  "fetchedAt": "2026-12-06T07:01:24.425Z",
   "channels": {
     "tmc": {
       "handle": "@themusiccitiespodcast",
       "channelId": "UCAvi7dTuTLh9RWp55ikyglg",
       "title": "The Music Cities ",
-      "subscriberCount": 157000,
-      "videoCount": 371,
+      "subscriberCount": 158000,
+      "videoCount": 372,
       "recentLongform": [
+        {
+          "id": "bYfT528Cgc0",
+          "title": "Mayto.: Guitar is my Life | Part 2 | Mayto. 自分の音を求めて 後編",
+          "publishedAt": "2026-12-05T16:26:18Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/bYfT528Cgc0/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/bYfT528Cgc0/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/bYfT528Cgc0/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/bYfT528Cgc0/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/bYfT528Cgc0/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "duration": "PT17M53S",
+          "durationSeconds": 1073
+        },
         {
           "id": "fInoG35Mg_I",
           "title": "The Question I Wish I'd Asked BRIDEAR | BRIDEARに聞きたかった質問",
@@ -386,40 +420,6 @@
           },
           "duration": "PT1M46S",
           "durationSeconds": 106
-        },
-        {
-          "id": "HhEWbiy2Tkc",
-          "title": "Sally: Just Stay the Way You Are | そのままのSallyで",
-          "publishedAt": "2026-11-26T12:07:28Z",
-          "thumbnails": {
-            "default": {
-              "url": "https://i.ytimg.com/vi/HhEWbiy2Tkc/default.jpg",
-              "width": 120,
-              "height": 90
-            },
-            "medium": {
-              "url": "https://i.ytimg.com/vi/HhEWbiy2Tkc/mqdefault.jpg",
-              "width": 320,
-              "height": 180
-            },
-            "high": {
-              "url": "https://i.ytimg.com/vi/HhEWbiy2Tkc/hqdefault.jpg",
-              "width": 480,
-              "height": 360
-            },
-            "standard": {
-              "url": "https://i.ytimg.com/vi/HhEWbiy2Tkc/sddefault.jpg",
-              "width": 640,
-              "height": 480
-            },
-            "maxres": {
-              "url": "https://i.ytimg.com/vi/HhEWbiy2Tkc/maxresdefault.jpg",
-              "width": 1280,
-              "height": 720
-            }
-          },
-          "duration": "PT1M44S",
-          "durationSeconds": 104
         }
       ],
       "recentShorts": [
