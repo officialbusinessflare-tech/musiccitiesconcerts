@@ -1,207 +1,6 @@
 {
-  "generatedAt": "2026-12-05T07:01:40.812Z",
+  "generatedAt": "2026-12-06T07:01:09.387Z",
   "entries": [
-    {
-      "id": "86bcmjupy",
-      "name": "Edge of Paradise + Dominum + The Night Flight Orchestra @ Garage — Saarbrücken, Germany — Dec 5 2026",
-      "date": "2026-12-05",
-      "venue": "Garage",
-      "city": "Saarbrücken",
-      "country": "Germany",
-      "bands": [
-        "Edge of Paradise",
-        "Dominum",
-        "The Night Flight Orchestra"
-      ],
-      "description": "Night Is Calling Tour 2026: Dominum + The Night Flight Orchestra + Edge of Paradise, Saarbrücken.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bcmjupy",
-      "buckets": [
-        "japanese-metal"
-      ]
-    },
-    {
-      "id": "86bd7a4fn",
-      "name": "Donzii + Las Nubes + Homicide Jenny @ Churchill's Pub — Miami, FL — Dec 5 2026",
-      "date": "2026-12-05",
-      "venue": "Churchill's Pub",
-      "city": "Miami",
-      "state": "FL",
-      "bands": [
-        "Donzii",
-        "Las Nubes",
-        "Homicide Jenny"
-      ],
-      "description": "Basel Destruction at Churchill's: the loudest night of Art Week. Six bands of post punk, garage punk and dance punk heat. Donzii (Miami by way of LA), Las Nubes, Homicide Jenny, Dogsmiles from Jacksonville, Plastic Letters from Philadelphia and Miami grunge veterans Tereso.…",
-      "ticketUrl": "https://shotgun.live/events/churchill-s-pub-s-basel-destruction",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd7a4fn",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bd43mxm",
-      "name": "The Casualties @ Conduit — Winter Park (Orlando), FL — Dec 6 2026",
-      "date": "2026-12-05",
-      "venue": "Conduit",
-      "city": "Winter Park (Orlando)",
-      "state": "FL",
-      "bands": [
-        "The Casualties"
-      ],
-      "description": "NYC street-punk veterans The Casualties bring the \"People Over Power\" tour to Conduit. Doors 7:00 PM, 18+.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd43mxm",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bbu78hh",
-      "name": "State Champs + Cartel @ Jannus Live — St. Petersburg, FL — Dec 5 2026",
-      "date": "2026-12-05",
-      "venue": "Jannus Live",
-      "city": "St. Petersburg",
-      "state": "FL",
-      "bands": [
-        "State Champs",
-        "Cartel"
-      ],
-      "description": "Pop-punk co-headline.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bbu78hh",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bbth6c6",
-      "name": "Samantha Fish + Cedric Burnside @ Culture Room — Fort Lauderdale, FL — Dec 5 2026",
-      "date": "2026-12-05",
-      "venue": "Culture Room",
-      "city": "Fort Lauderdale",
-      "state": "FL",
-      "bands": [
-        "Samantha Fish",
-        "Cedric Burnside"
-      ],
-      "description": "Shake 'Em On Down Tour 2026. Lineup: Samantha Fish, Cedric Burnside, Daddy Long Legs.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bbth6c6",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bbpafgq",
-      "name": "Beartooth + Don Broco @ War Memorial Auditorium — Fort Lauderdale, FL — Dec 5 2026",
-      "date": "2026-12-05",
-      "venue": "War Memorial Auditorium",
-      "city": "Fort Lauderdale",
-      "state": "FL",
-      "bands": [
-        "Beartooth",
-        "Don Broco"
-      ],
-      "description": "Beartooth, with Don Broco, Magnolia Park and Windwaker. FTL War Memorial Auditorium, Fort Lauderdale FL. Sat Dec 5 2026.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bbpafgq",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bbct3we",
-      "name": "Blue Oyster Cult @ Seminole Brighton Bay Casino — Okeechobee, FL — Dec 5 2026",
-      "date": "2026-12-05",
-      "venue": "Seminole Brighton Bay Casino",
-      "city": "Okeechobee",
-      "state": "FL",
-      "bands": [
-        "Blue Oyster Cult"
-      ],
-      "description": "Band: Blue Öyster Cult — \"Don't Fear the Reaper\" 50th anniversary, On Tour Forever.\nVenue: Event Center, Seminole Brighton Bay Hotel & Casino, Okeechobee, FL\nDate: Saturday, December 5, 2026 — doors 7 PM, show 8 PM\nTickets: Ticketmaster\nPart of a Florida casino pair — BÖC also…",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bbct3we",
-      "buckets": []
-    },
-    {
-      "id": "86bd7mkx5",
-      "name": "Alligator Alley 5: No Truth + 22 Grief @ Alligator Alley Rest Area — Fort Lauderdale, FL — Dec 5 2026",
-      "date": "2026-12-05",
-      "venue": "Alligator Alley Rest Area",
-      "city": "Fort Lauderdale",
-      "state": "FL",
-      "bands": [
-        "Alligator Alley 5: No Truth",
-        "22 Grief"
-      ],
-      "description": "Alligator Alley 5: All But One and Brainwashed Booking throw a free all ages hardcore show and food drive at the first rest stop along I 75 (Alligator Alley). No Truth, 22 Grief, Discernment, Dime, Implosive Disgorgence, Exit Life, Yet Still We Pray, Deepslate, You're a Star…",
-      "ticketUrl": "https://www.instagram.com/allbutone.sfl/p/DgIjFJxHQhA/",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd7mkx5",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bd7mkx2",
-      "name": "Longpig + MRSA + Mutilated Savior @ Propaganda — Lake Worth, FL — Dec 5 2026",
-      "date": "2026-12-05",
-      "venue": "Propaganda",
-      "city": "Lake Worth",
-      "state": "FL",
-      "bands": [
-        "Longpig",
-        "MRSA",
-        "Mutilated Savior"
-      ],
-      "description": "Death metal night in Lake Worth: Longpig with the mighty MRSA and Mutilated Savior.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd7mkx2",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bd7mkvt",
-      "name": "ATXMP Showcase 2026: Know Suffer @ Come and Take It Live — Austin, TX — Dec 5 2026",
-      "date": "2026-12-05",
-      "venue": "Come and Take It Live",
-      "city": "Austin",
-      "state": "TX",
-      "bands": [
-        "ATXMP Showcase 2026: Know Suffer"
-      ],
-      "description": "ATXMP Showcase 2026, featuring Know Suffer and more. Show 5PM.",
-      "ticketUrl": "https://www.etix.com/ticket/p/38606378/atxmp-showcase-2026-featuring-know-suffer-and-more-austin-come-and-take-it-live?partner_id=100",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd7mkvt",
-      "buckets": [
-        "interesting-elsewhere"
-      ]
-    },
     {
       "id": "86bcmjurq",
       "name": "Edge of Paradise + Dominum + The Night Flight Orchestra @ De Casino — Sint-Niklaas, Belgium — Dec 6 2026",
@@ -1773,6 +1572,26 @@
       ]
     },
     {
+      "id": "86bd8qmm5",
+      "name": "Christmas Slammer Toy Drive 2026: Spiritual Chaos + In Decline @ The Orpheum — Tampa, FL — Dec 20 2026",
+      "date": "2026-12-20",
+      "venue": "The Orpheum",
+      "city": "Tampa",
+      "state": "FL",
+      "bands": [
+        "Christmas Slammer Toy Drive 2026: Spiritual Chaos",
+        "In Decline"
+      ],
+      "description": "The second annual Christmas Slammer, a heavy metal toy drive with ten Tampa Bay bands: Spiritual Chaos, Heartbreak For 2, Mezzanine, Broken Beautiful, Trench Rest, Veneficus, Blush, Stop Making Noise, Deliria and In Decline.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd8qmm5",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bd79g6h",
       "name": "Two Piece + 100 Demons @ S.P.O.T. FVC — Tampa, FL — Dec 20 2026",
       "date": "2026-12-20",
@@ -2792,6 +2611,28 @@
       "clickupUrl": "https://app.clickup.com/t/86bb9w5uk",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "86bd8qmm3",
+      "name": "Bleed the Witch + Implosive Disgorgence + Parasite Disciple + Gnarcoossee @ Conduit — Winter Park (Orlando), FL — Jan 17 2027",
+      "date": "2027-01-17",
+      "venue": "Conduit",
+      "city": "Winter Park (Orlando)",
+      "state": "FL",
+      "bands": [
+        "Bleed the Witch",
+        "Implosive Disgorgence",
+        "Parasite Disciple",
+        "Gnarcoossee"
+      ],
+      "description": "Florida death and black metal night in Winter Park: Bleed the Witch, Implosive Disgorgence, Parasite Disciple and Gnarcoossee. Separate ticketed show from the 2AMature EP night on the same date.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd8qmm3",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -5106,6 +4947,28 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bbu78jf",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "86bd8qmm2",
+      "name": "Dayseeker + Fit For A King + Rain City Drive + Colorblind @ Addition Financial Arena — Orlando, FL — Mar 9 2027",
+      "date": "2027-03-09",
+      "venue": "Addition Financial Arena",
+      "city": "Orlando",
+      "state": "FL",
+      "bands": [
+        "Dayseeker",
+        "Fit For A King",
+        "Rain City Drive",
+        "Colorblind"
+      ],
+      "description": "The Creature In The Black Night tour reaches Florida for one night only: Dayseeker headline an arena room in Orlando with Fit For A King, Rain City Drive and Colorblind. The only Florida stop on the spring run.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd8qmm2",
       "buckets": [
         "florida-metal-scene"
       ]
