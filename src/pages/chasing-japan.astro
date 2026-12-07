@@ -11,15 +11,15 @@ import Header from '../components/Header.astro';
 import SceneNav from '../components/SceneNav.astro';
 import Footer from '../components/Footer.astro';
 
-type Card = { img: string; band: string; meta: string };
+type Card = { img: string; band: string; meta: string; href?: string };
 const cards: Card[] = [
-  { img: '/japan/card-himari.png',       band: 'Himari Tsukishiro', meta: 'Isiliel · Tokyo' },
-  { img: '/japan/card-zilqy.png',        band: 'Zilqy',             meta: 'Tokyo · their first English interview' },
-  { img: '/japan/card-bridear.png',      band: 'BRIDEAR',           meta: 'Shinjuku ANTIKNOCK, Tokyo' },
-  { img: '/japan/card-mayto.png',        band: 'Mayto.',            meta: 'Tokyo' },
+  { img: '/japan/card-himari.png',       band: 'Himari Tsukishiro', meta: 'Isiliel · Tokyo', href: 'https://www.youtube.com/watch?v=YNb3JxTIw-c' },
+  { img: '/japan/card-zilqy.png',        band: 'Zilqy',             meta: 'Tokyo · their first English interview', href: 'https://www.youtube.com/watch?v=San0MijCz-o' },
+  { img: '/japan/card-bridear.png',      band: 'BRIDEAR',           meta: 'Shinjuku ANTIKNOCK, Tokyo', href: 'https://www.youtube.com/watch?v=ednFaf8-nVI' },
+  { img: '/japan/card-mayto.png',        band: 'Mayto.',            meta: 'Tokyo', href: 'https://www.youtube.com/watch?v=rWtAIORVMIQ' },
   { img: '/japan/card-tsuki-struck.png', band: 'Tsuki Struck',      meta: 'Tokyo' },
-  { img: '/japan/card-hagane.png',       band: 'HAGANE',            meta: "CLUB CITTA' Kawasaki" },
-  { img: '/japan/card-sally.png',        band: 'Sally',             meta: 'Lonesome_Blue · Tokyo' },
+  { img: '/japan/card-hagane.png',       band: 'HAGANE',            meta: "CLUB CITTA' Kawasaki", href: 'https://www.youtube.com/watch?v=4IHenu6ntYA' },
+  { img: '/japan/card-sally.png',        band: 'Sally',             meta: 'Lonesome_Blue · Tokyo', href: 'https://www.youtube.com/watch?v=vtK5WR_Ic4U' },
 ];
 ---
 
@@ -82,7 +82,7 @@ const cards: Card[] = [
 
       <p>That's the heavy sound we came to chase, and we got to sit down with the best of it.</p>
 
-      <p>Thank you to every artist who gave us their time. The interviews are coming soon.</p>
+      <p>Thank you to every artist who gave us their time. The interviews are live on the channel now.</p>
 
       <p class="cj-signoff" lang="ja">日本の重音を追って。音楽都市。</p>
     </article>
@@ -90,9 +90,9 @@ const cards: Card[] = [
     <section class="cj-interviews" id="interviews-coming-soon">
       <div class="container">
         <header class="cj-interviews__head">
-          <h2 class="cj-interviews__title">Interviews <em>Coming Soon</em></h2>
-          <p class="cj-interviews__sub" lang="ja">インタビュー近日公開</p>
-          <p class="cj-interviews__dek">Seven sit-downs from the trip. Full conversations drop on the channel over the coming weeks.</p>
+          <h2 class="cj-interviews__title">The <em>Interviews</em></h2>
+          <p class="cj-interviews__sub" lang="ja">インタビュー公開中</p>
+          <p class="cj-interviews__dek">Seven sit-downs from the trip. The full conversations are live on the channel now.</p>
         </header>
 
         <a class="cj-promo" href="/japan/interview-promos.jpg" target="_blank" rel="noopener">
@@ -102,11 +102,25 @@ const cards: Card[] = [
         <ul class="cj-grid">
           {cards.map((c) => (
             <li class="cj-card">
-              <img src={c.img} alt={`Thank you ${c.band}`} width="1080" height="1080" loading="lazy" />
-              <div class="cj-card__cap">
-                <span class="cj-card__band">{c.band}</span>
-                <span class="cj-card__meta">{c.meta}</span>
-              </div>
+              {c.href ? (
+                <a class="cj-card__link" href={c.href} target="_blank" rel="noopener">
+                  <img src={c.img} alt={`${c.band} interview`} width="1080" height="1080" loading="lazy" />
+                  <div class="cj-card__cap">
+                    <span class="cj-card__band">{c.band}</span>
+                    <span class="cj-card__meta">{c.meta}</span>
+                    <span class="cj-card__watch">Watch →</span>
+                  </div>
+                </a>
+              ) : (
+                <>
+                  <img src={c.img} alt={`Thank you ${c.band}`} width="1080" height="1080" loading="lazy" />
+                  <div class="cj-card__cap">
+                    <span class="cj-card__band">{c.band}</span>
+                    <span class="cj-card__meta">{c.meta}</span>
+                    <span class="cj-card__meta">Interview soon</span>
+                  </div>
+                </>
+              )}
             </li>
           ))}
         </ul>
@@ -158,6 +172,8 @@ const cards: Card[] = [
   .cj-card__band { font-weight: 700; font-size: 1rem; }
   .cj-card__meta { font-size: 0.8rem; color: var(--color-text-dim); }
 
+  .cj-card__link { display: block; text-decoration: none; color: inherit; }
+  .cj-card__watch { display: block; color: var(--color-accent-hover); font-weight: 700; font-size: 0.8rem; margin-top: 0.25rem; }
   .cj-interviews__foot { text-align: center; margin: 2rem 0 0; }
   .cj-interviews__foot a { color: var(--color-accent-hover); font-weight: 700; text-decoration: none; }
   .cj-interviews__foot a:hover { text-decoration: underline; }
