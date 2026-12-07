@@ -1,66 +1,6 @@
 {
-  "generatedAt": "2026-12-06T07:01:40.243Z",
+  "generatedAt": "2026-12-07T07:01:14.062Z",
   "entries": [
-    {
-      "id": "86bcmjurq",
-      "name": "Edge of Paradise + Dominum + The Night Flight Orchestra @ De Casino — Sint-Niklaas, Belgium — Dec 6 2026",
-      "date": "2026-12-06",
-      "venue": "De Casino",
-      "city": "Sint-Niklaas",
-      "country": "Belgium",
-      "bands": [
-        "Edge of Paradise",
-        "Dominum",
-        "The Night Flight Orchestra"
-      ],
-      "description": "Night Is Calling Tour 2026: Dominum + The Night Flight Orchestra + Edge of Paradise, Sint-Niklaas.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bcmjurq",
-      "buckets": [
-        "japanese-metal"
-      ]
-    },
-    {
-      "id": "86bd7mkvv",
-      "name": "Babe Haven @ Come and Take It Live — Austin, TX — Dec 6 2026",
-      "date": "2026-12-06",
-      "venue": "Come and Take It Live",
-      "city": "Austin",
-      "state": "TX",
-      "bands": [
-        "Babe Haven"
-      ],
-      "description": "Babe Haven. Show 7PM.",
-      "ticketUrl": "https://www.etix.com/ticket/p/31885984/babe-haven-austin-come-and-take-it-live?partner_id=100",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd7mkvv",
-      "buckets": [
-        "interesting-elsewhere"
-      ]
-    },
-    {
-      "id": "86bd5hkqf",
-      "name": "Unloco + Burdens Within @ Whisky a Go Go — West Hollywood, CA — Dec 6 2026",
-      "date": "2026-12-06",
-      "venue": "Whisky a Go Go",
-      "city": "West Hollywood",
-      "state": "CA",
-      "bands": [
-        "Unloco",
-        "Burdens Within"
-      ],
-      "description": "Unloco with Burdens Within. Doors 6 PM.",
-      "ticketUrl": "https://www.whiskyagogo.com/calendar/",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd5hkqf",
-      "buckets": []
-    },
     {
       "id": "86bd7umv9",
       "name": "D.R.I. + Authors of Fate + Cursed Body @ Handlebar — Pensacola, FL — Dec 7 2026",
@@ -5819,6 +5759,28 @@
       ]
     },
     {
+      "id": "86bd8umck",
+      "name": "Extermination Dismemberment + Organectomy + Vomit Forth + Necroticgorebeast @ Conduit — Winter Park (Orlando), FL — Mar 26 2027",
+      "date": "2027-03-26",
+      "venue": "Conduit",
+      "city": "Winter Park (Orlando)",
+      "state": "FL",
+      "bands": [
+        "Extermination Dismemberment",
+        "Organectomy",
+        "Vomit Forth",
+        "Necroticgorebeast"
+      ],
+      "description": "Brutal death and slam night in Winter Park: Belarus slam heavyweights Extermination Dismemberment with New Zealand's Organectomy, Connecticut's Vomit Forth and Canada's Necroticgorebeast.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd8umck",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bd8kanf",
       "name": "ZZ Top @ Barbara B. Mann Performing Arts Center — Fort Myers, FL — Mar 26 2027",
       "date": "2027-03-26",
@@ -6858,6 +6820,26 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bcn8e75",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "86bd8umch",
+      "name": "Seven Spires + Aether Realm @ Conduit — Winter Park (Orlando), FL — May 2 2027",
+      "date": "2027-05-02",
+      "venue": "Conduit",
+      "city": "Winter Park (Orlando)",
+      "state": "FL",
+      "bands": [
+        "Seven Spires",
+        "Aether Realm"
+      ],
+      "description": "The Pale Bones and Bloodshed Tour 2027 reaches Winter Park: Boston symphonic metal outfit Seven Spires co headline with North Carolina melodic death metal band Aether Realm. Lands the same week Welcome to Rockville takes over Daytona.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd8umch",
       "buckets": [
         "florida-metal-scene"
       ]
