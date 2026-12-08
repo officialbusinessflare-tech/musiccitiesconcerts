@@ -1,86 +1,6 @@
 {
-  "generatedAt": "2026-12-07T07:01:30.018Z",
+  "generatedAt": "2026-12-08T07:01:13.728Z",
   "entries": [
-    {
-      "id": "86bd7umv9",
-      "name": "D.R.I. + Authors of Fate + Cursed Body @ Handlebar — Pensacola, FL — Dec 7 2026",
-      "date": "2026-12-07",
-      "venue": "Handlebar",
-      "city": "Pensacola",
-      "state": "FL",
-      "bands": [
-        "D.R.I.",
-        "Authors of Fate",
-        "Cursed Body"
-      ],
-      "description": "Crossover thrash legends D.R.I. open their Florida run in Pensacola, with Authors of Fate and Cursed Body, five nights before the Brass Mug and Conduit stops.",
-      "ticketUrl": "https://www.songkick.com/artists/500467-dri/calendar",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd7umv9",
-      "buckets": [
-        "interesting-elsewhere"
-      ]
-    },
-    {
-      "id": "86bd55pra",
-      "name": "The Casualties @ The Orpheum — Tampa, FL — Dec 8 2026",
-      "date": "2026-12-07",
-      "venue": "The Orpheum",
-      "city": "Tampa",
-      "state": "FL",
-      "bands": [
-        "The Casualties"
-      ],
-      "description": "NYC street-punk veterans The Casualties bring the \"People Over Power\" tour to The Orpheum, two nights after the Conduit stop and a night before Churchill's. Bullshit Detector supports on the Florida run.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd55pra",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bd7mkn5",
-      "name": "With A Vengeance + Nathan James + Alibis @ Whisky a Go Go — West Hollywood, CA — Dec 7 2026",
-      "date": "2026-12-07",
-      "venue": "Whisky a Go Go",
-      "city": "West Hollywood",
-      "state": "CA",
-      "bands": [
-        "With A Vengeance",
-        "Nathan James",
-        "Alibis"
-      ],
-      "description": "With A Vengeance with Nathan James, Alibis and Dark Horse Prophet.",
-      "ticketUrl": "https://www.ticketweb.com/event/with-a-vengeance-nathan-whisky-a-go-go-tickets/14454454",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd7mkn5",
-      "buckets": []
-    },
-    {
-      "id": "86bb9w4j1",
-      "name": "BABYMETAL @ Costa 21 — Lima, Peru — Dec 7 2026",
-      "date": "2026-12-07",
-      "venue": "Costa 21",
-      "city": "Lima",
-      "country": "Peru",
-      "bands": [
-        "BABYMETAL"
-      ],
-      "description": "BABYMETAL — Latin American leg. Costa 21 in Lima, Peru. Show date: Dec 7 2026.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bb9w4j1",
-      "buckets": [
-        "japanese-metal"
-      ]
-    },
     {
       "id": "86bcmjuuu",
       "name": "Edge of Paradise + Dominum + The Night Flight Orchestra @ O2 Ritz — Manchester, UK — Dec 8 2026",
@@ -2716,6 +2636,23 @@
       ]
     },
     {
+      "id": "86bd8y9j4",
+      "name": "Night Ranger @ Seminole Casino Hotel Immokalee — Immokalee, FL — Jan 22 2027",
+      "date": "2027-01-22",
+      "venue": "Seminole Casino Hotel Immokalee",
+      "city": "Immokalee",
+      "state": "FL",
+      "bands": [
+        "Night Ranger"
+      ],
+      "description": "Night Ranger kick off a two week Florida swing in the Seminole Center at Seminole Casino Hotel Immokalee. Twin guitar arena rock from the band behind \"Sister Christian\" and \"Don't Tell Me You Love Me.\"",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd8y9j4",
+      "buckets": []
+    },
+    {
       "id": "86bd7a4hu",
       "name": "Smile Empty Soul + Makes My Blood Dance @ Brass Mug — Tampa, FL — Jan 22 2027",
       "date": "2027-01-22",
@@ -2795,6 +2732,23 @@
       "buckets": [
         "florida-metal-scene"
       ]
+    },
+    {
+      "id": "86bd8y9jh",
+      "name": "Night Ranger @ Seminole Brighton Bay Hotel & Casino — Okeechobee, FL — Jan 23 2027",
+      "date": "2027-01-23",
+      "venue": "Seminole Brighton Bay Hotel & Casino",
+      "city": "Okeechobee",
+      "state": "FL",
+      "bands": [
+        "Night Ranger"
+      ],
+      "description": "Night Ranger play the Seminole Event Center at Seminole Brighton Bay Hotel and Casino the night after Immokalee.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd8y9jh",
+      "buckets": []
     },
     {
       "id": "86bd7a4j4",
@@ -3619,6 +3573,25 @@
       ]
     },
     {
+      "id": "86bd8y9f7",
+      "name": "Knoll @ New World Brewery — Tampa, FL — Feb 9 2027",
+      "date": "2027-02-09",
+      "venue": "New World Brewery",
+      "city": "Tampa",
+      "state": "FL",
+      "bands": [
+        "Knoll"
+      ],
+      "description": "Memphis grind and noise wreckers Knoll open a three night Florida run at New World in Tampa, part of their 2027 North American tour. Support to be announced.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd8y9f7",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bcnzrzq",
       "name": "The Wood Brothers @ Culture Room — Fort Lauderdale, FL — Feb 9 2027",
       "date": "2027-02-09",
@@ -3659,6 +3632,25 @@
       ]
     },
     {
+      "id": "86bd8y9fa",
+      "name": "Knoll @ Lincoln's Beard — Miami, FL — Feb 10 2027",
+      "date": "2027-02-10",
+      "venue": "Lincoln's Beard",
+      "city": "Miami",
+      "state": "FL",
+      "bands": [
+        "Knoll"
+      ],
+      "description": "Knoll bring their crushing grind to Lincoln's Beard in Miami on the middle night of their Florida run, presented by Endoxa and Breakeven Booking. Support to be announced.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd8y9fa",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bbvpdxr",
       "name": "SiM @ De Casino — Sint-Niklaas, Belgium — Feb 10 2027",
       "date": "2027-02-10",
@@ -3676,6 +3668,42 @@
       "clickupUrl": "https://app.clickup.com/t/86bbvpdxr",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "86bd8y9ju",
+      "name": "Night Ranger @ Ponte Vedra Concert Hall — Ponte Vedra Beach, FL — Feb 11 2027",
+      "date": "2027-02-11",
+      "venue": "Ponte Vedra Concert Hall",
+      "city": "Ponte Vedra Beach",
+      "state": "FL",
+      "bands": [
+        "Night Ranger"
+      ],
+      "description": "Night Ranger return to Florida for a three night February leg, starting at Ponte Vedra Concert Hall.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd8y9ju",
+      "buckets": []
+    },
+    {
+      "id": "86bd8y9ff",
+      "name": "Knoll @ Conduit — Winter Park (Orlando), FL — Feb 11 2027",
+      "date": "2027-02-11",
+      "venue": "Conduit",
+      "city": "Winter Park (Orlando)",
+      "state": "FL",
+      "bands": [
+        "Knoll"
+      ],
+      "description": "Knoll close their Florida run at Conduit, two nights before Nervosa hits the same room. Support to be announced.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd8y9ff",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -3737,6 +3765,25 @@
       "clickupUrl": "https://app.clickup.com/t/86bd7mkwa",
       "buckets": [
         "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "86bd8y9k8",
+      "name": "Night Ranger @ Lillian S. Wells Hall at The Parker — Fort Lauderdale, FL — Feb 12 2027",
+      "date": "2027-02-12",
+      "venue": "Lillian S. Wells Hall at The Parker",
+      "city": "Fort Lauderdale",
+      "state": "FL",
+      "bands": [
+        "Night Ranger"
+      ],
+      "description": "Night Ranger at The Parker in Fort Lauderdale, the South Florida stop on their 2027 run.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd8y9k8",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -3818,6 +3865,25 @@
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bd7mknp",
       "buckets": []
+    },
+    {
+      "id": "86bd8y9ke",
+      "name": "Night Ranger @ The Plaza Live — Orlando, FL — Feb 13 2027",
+      "date": "2027-02-13",
+      "venue": "The Plaza Live",
+      "city": "Orlando",
+      "state": "FL",
+      "bands": [
+        "Night Ranger"
+      ],
+      "description": "Night Ranger wrap their Florida February leg at The Plaza Live in Orlando.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd8y9ke",
+      "buckets": [
+        "florida-metal-scene"
+      ]
     },
     {
       "id": "86bd8kbdm",
@@ -7125,6 +7191,45 @@
       ]
     },
     {
+      "id": "86bd8y9ea",
+      "name": "Milwaukee Metal Fest 2027 @ The Rave/Eagles Club — Milwaukee, WI — May 14-16 2027",
+      "date": "2027-05-14",
+      "venue": "The Rave/Eagles Club",
+      "city": "Milwaukee",
+      "country": "WI — May 14-16 2027",
+      "bands": [
+        "Milwaukee Metal Fest 2027"
+      ],
+      "description": "Milwaukee Metal Fest returns to The Rave/Eagles Club for three days, May 14 to 16, 2027, with a pre party at X Ray Arcade on Thursday, May 13. Meshuggah headline Friday, Dying Fetus Saturday and Dethklok Sunday. HANABIE. are on the Saturday bill, and Bloodbath make an exclusive…",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd8y9ea",
+      "buckets": [
+        "key-festivals"
+      ]
+    },
+    {
+      "id": "86bd8y9ec",
+      "name": "HANABIE. @ Milwaukee Metal Fest — Milwaukee, WI — May 15 2027",
+      "date": "2027-05-15",
+      "venue": "Milwaukee Metal Fest",
+      "city": "Milwaukee",
+      "state": "WI",
+      "bands": [
+        "HANABIE."
+      ],
+      "description": "HANABIE. are on the Saturday, May 15 bill at Milwaukee Metal Fest 2027, sharing the day with Dying Fetus, Bloodbath, Overkill, Soulfly and Pig Destroyer. This card tracks the HANABIE. set; the main Milwaukee Metal Fest 2027 card carries the full lineup. It lands one week after…",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd8y9ec",
+      "buckets": [
+        "japanese-metal",
+        "key-festivals"
+      ]
+    },
+    {
       "id": "86bcq5npg",
       "name": "Papa Roach + Ice Nine Kills + Ninth Key @ MidFlorida Credit Union Amphitheatre — Tampa, FL — May 15 2027",
       "date": "2027-05-15",
@@ -7185,6 +7290,25 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bc4ytqn",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "86bd8y9ee",
+      "name": "Mad With Power X @ The Sylvee — Madison, WI — May 21-22 2027",
+      "date": "2027-05-21",
+      "venue": "Power X @ The Sylvee",
+      "city": "Madison",
+      "country": "WI — May 21-22 2027",
+      "bands": [
+        "Mad"
+      ],
+      "description": "The tenth Mad With Power, the arcade, pinball and power metal weekend, takes over The Sylvee in Madison on May 21 and 22, 2027. Unleash the Archers top the poster, with Majestica, Lords of the Riden, Elisa C. Martin, Powerglove, Judicator, Dethlehem, Usyron, Anubis, Imminent…",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd8y9ee",
       "buckets": [
         "interesting-elsewhere"
       ]
