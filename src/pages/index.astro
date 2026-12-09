@@ -234,6 +234,30 @@ const lastUpdated = data.generatedAt
       </div>
     </div>
   </a>
+
+  <a class="feat-review" href="/reviews/dragonforce">
+    <div class="container feat-review__inner">
+      <img class="feat-review__art" src="/assets/reviews/dragonforce/review-01-alissa-rastan.jpg" alt="Alissa White-Gluz on the Rastan cabinet, DragonForce at the Riviera Theatre" width="480" height="480" loading="lazy" />
+      <div class="feat-review__text">
+        <span class="feat-review__eyebrow">New review</span>
+        <h2 class="feat-review__title">DragonForce <em>at the Riviera</em></h2>
+        <p class="feat-review__dek">The Inhuman Rampage 20th Anniversary Tour and Alissa White-Gluz at Chicago’s historic Riviera Theatre in Uptown, December 4, 2026.</p>
+        <span class="feat-review__cta">Read the review →</span>
+      </div>
+    </div>
+  </a>
+
+  <a class="feat-review feat-review--banner" href="https://youtu.be/DT9qu-uaFQg" target="_blank" rel="noopener">
+    <div class="container feat-review__inner">
+      <img class="feat-review__banner" src="/assets/tsuki-struck-my-ghosts-of-tokyo.jpg" alt="Tsuki Struck — My Ghosts of Tokyo, debut single out now" width="1280" height="960" loading="lazy" />
+      <div class="feat-review__text">
+        <span class="feat-review__eyebrow">New single</span>
+        <h2 class="feat-review__title">Tsuki Struck Releases Debut Single <em>My Ghosts of Tokyo</em></h2>
+        <p class="feat-review__dek">Tsuki Struck released their debut original single, &ldquo;My Ghosts of Tokyo,&rdquo; on December 9. The band describes itself as Japanese-rooted international rock: Martina on vocals from the Czech Republic, Sofix on bass from Chile, and guitarists Yuka and Sena and drummer Misaki from Japan. Founder Marco Tricca, a songwriter, guitarist and producer, built the band to carry the energy of modern Japanese rock across borders. We met Marco, Sena and Yuka in Tokyo in November, and Marco brought us to BAND-MAID at the Nippon Budokan that night. Listen on the band’s YouTube channel.</p>
+        <span class="feat-review__cta">Watch on YouTube →</span>
+      </div>
+    </div>
+  </a>
   <div class="container feat-now">
     <div class="feat-now__head">
       <h2 class="feat-now__title">Now on the channel</h2>
@@ -417,6 +441,8 @@ const lastUpdated = data.generatedAt
   .feat-now__title { margin: 0; font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; color: #e50914; font-weight: 700; }
   .feat-now__list { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0.75rem 1.5rem; }
   .feat-now__list .feat-secondary__link { flex: initial; }
+  .feat-review--banner .feat-review__inner { flex-direction: column; align-items: stretch; gap: 1rem; }
+  .feat-review__banner { width: 100%; max-width: 820px; height: auto; border-radius: 10px; border: 1px solid rgba(255,255,255,0.14); display: block; }
   @media (max-width: 600px) { .feat-review__art { width: 88px; height: 88px; } }
   .shirt-travels { padding: 2rem 0 0.5rem; }
   .shirt-travels__img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid #262626; }
