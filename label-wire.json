@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T14:00:00.000Z",
+  "generatedAt": "2026-12-09T14:30:00.000Z",
   "labels": [
     {
       "id": "napalm",
@@ -81,6 +81,23 @@
     }
   ],
   "entries": [
+    {
+      "kind": "send",
+      "date": "2026-12-09",
+      "label": "napalm",
+      "artist": "KORPIKLAANI",
+      "headline": "Finnish folk metal band returns to Napalm Records and announces new album Kaarne, out April 2, 2027.",
+      "type": "Album",
+      "releaseDate": "2027-04-02"
+    },
+    {
+      "kind": "send",
+      "date": "2026-12-08",
+      "label": "napalm",
+      "artist": "OLD MAN'S CHILD",
+      "headline": "Norwegian black metal veterans sign with Napalm Records, with their first album since 2009 in the works and a European co-headline tour with Septicflesh starting October 2027.",
+      "type": "Tour"
+    },
     {
       "kind": "send",
       "date": "2026-12-01",
