@@ -1,0 +1,223 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import SceneNav from '../../components/SceneNav.astro';
+import Footer from '../../components/Footer.astro';
+
+/**
+ * /reviews/re-raign — Sally "RE:RAIGN" review. A No Skip Review.
+ * INTERVIEW = our Tokyo sit-down with Sally.
+ */
+const COVER = '/assets/reviews/sally-reraign.jpg';
+const BADGE = '/assets/reviews/no-skip-badge.png';
+const INTERVIEW = 'vtK5WR_Ic4U'; // our Tokyo interview with Sally
+
+const CANONICAL = 'https://musiccitiesconcerts.com/reviews/re-raign';
+
+const facts = [
+  { k: 'Artist', v: 'Sally' },
+  { k: 'Album', v: 'RE:RAIGN — second solo album' },
+  { k: 'Release', v: 'November 11, 2026 · MARQUEE/AVALON' },
+  { k: 'Editions', v: 'Limited edition with DVD (MIZL-60003), regular edition (MICL-20017)' },
+  { k: 'Length', v: 'Nine tracks, five instrumental' },
+  { k: 'Predecessor', v: 'BURN IT, February 2025' },
+  { k: 'Writing', v: 'All songs by Sally' },
+  { k: 'Arrangement', v: 'Sally (1, 3, 4, 5, 9), Freddy of Serenity In Murder (6), Mao, ex LIGHT BRINGER (2, 7, 8)' },
+  { k: 'Mix and master', v: '仁耶 of Unlucky Morpheus' },
+  { k: 'Lead track', v: 'Last New WORLD, with RAIN on vocals' },
+  { k: 'Release tour', v: 'Two-band bills with Mardelas, January 23 and 24, 2027; with SEX MACHINEGUNS at Shibuya Cyclone, January 30 (Tokyo final)' },
+  { k: 'Verdict', v: 'A No Skip Review' },
+];
+---
+
+<BaseLayout
+  title="Sally — RE:RAIGN: review | The Music Cities"
+  description="A No Skip Review of RE:RAIGN, the second solo album from Japanese guitarist Sally. Nine tracks, five instrumental, built on our Tokyo interview with her."
+  ogImage={COVER}
+  canonical={CANONICAL}
+>
+  <Header />
+  <SceneNav />
+
+  <article class="rev">
+    <section class="rev-hero">
+      <div class="container rev-hero__inner">
+        <div class="rev-hero__art">
+          <img src={COVER} alt="Sally — RE:RAIGN album cover, signed" width="1080" height="1045" fetchpriority="high" />
+        </div>
+        <div class="rev-hero__meta">
+          <p class="rev-hero__eyebrow">No Skip Review</p>
+          <h1 class="rev-hero__title">Sally — <em>RE:RAIGN</em></h1>
+          <p class="rev-hero__sub">MARQUEE/AVALON · November 11, 2026 · nine tracks, five instrumental</p>
+          <p class="rev-hero__dek">A guitar album that answers her last one.</p>
+          <div class="rev-hero__cta">
+            <a class="rev-hero__watch" href="#watch">▶ Watch our Tokyo interview</a>
+            <span class="rev-hero__note">The full written review is below. We sat down with Sally in Tokyo before the record came out.</span>
+          </div>
+        </div>
+        <img class="rev-hero__badge" src={BADGE} alt="The Music Cities — No Skip Review" width="600" height="600" />
+      </div>
+    </section>
+
+    <main class="rev-main">
+      <div class="container rev-grid">
+
+        <div class="rev-body" id="read">
+          <p class="rev-standfirst">MARQUEE/AVALON, November 11, 2026. Nine tracks, five of them instrumental. A guitar album that answers her last one.</p>
+
+          <p>We do not score albums here: no best out of five stars. If we select an album for review, we have already decided that you need to listen to it. I sat down with Sally in Tokyo, and the conversation kept coming back to Tokyo&rsquo;s guitar scene and to how many places she is playing at once. This year she joined Lonesome_Blue, wrote &ldquo;Ideal Blue&rdquo; for their second album, FOURTH DIMENSION, and still made and just released <em>RE:RAIGN</em>, her second solo record.</p>
+
+          <figure class="rev-photo">
+            <img src="/assets/reviews/sally-card.jpg" alt="The Music Cities card Sally signed for us in Tokyo" loading="lazy" />
+            <figcaption>Signed in Tokyo: the Music Cities&trade; card we ask every artist we interview to sign. Our copy of <em>RE:RAIGN</em> is above. Photo: Kevin Crowder, The Music Cities&trade;</figcaption>
+          </figure>
+
+          <h2 class="rev-h2">What RE:RAIGN means</h2>
+
+          <p>She explained the title to me herself. BURN IT, her first album, was about burning your energy on whatever &ldquo;it&rdquo; is for you: a hobby, your work, something you struggle with. But when you burn something, she said, the sparks land on you too and you get hurt. You claw your way through it, and the sweat and tears soak into the wounds like rain, scab over, and leave you stronger. <em>RE:RAIGN</em> folds Reign and Rain together, meaning you take the wheel and rule your own future from here, and the &ldquo;Re&rdquo; marks it as the next chapter of the same story rather than a new one. That is how it plays.</p>
+
+          <h2 class="rev-h2">The tracks</h2>
+
+          <p>&ldquo;Revenge&rdquo; opens at full speed, power metal with swagger in the leads, and it tells you right away this is a shred record that wants you to remember the melodies. &ldquo;DUEL EVE&rdquo; slows down and shows the other side of her playing, delicate lines that are still technical. &ldquo;Solipsism&rdquo; is the one guitar players will most likely argue about, the most purely mind-bending shred on the album with keys and a slow, sad solo to land it. &ldquo;Revenge,&rdquo; &ldquo;DUEL EVE,&rdquo; &ldquo;Solipsism,&rdquo; &ldquo;Justice is&rdquo; and &ldquo;IMPLICATION&rdquo; are the instrumentals, and they carry her voice.</p>
+
+          <p>The other four tracks show who wants to work with her. &ldquo;Last New WORLD,&rdquo; the lead track, puts RAIN on vocals. &ldquo;MONSTER FINGER&rdquo; is my favorite song on the album, and I told her so in Tokyo. Anchang of SEX MACHINEGUNS wrote the lyrics and sings it, and it has the feel of the classic European metal my generation grew up on, something like Accept, but it is an evolution of that sound rather than a copy of it. That is one of the main things driving the discovery of Japanese heavy metal in the West. We were at Wacken Open Air this year, and I told her this is a song that should be played on a Wacken stage. Sally told me she built it from SEX MACHINEGUNS and Metallica, and she agreed about Accept the moment I said it. &ldquo;Lady on Fire&rdquo; with Anju Tachibana is pure eighties heavy metal, and &ldquo;逢いたい&rdquo; with Ai Hasegawa is the reflective one. None of the singers ever take the record away from the guitar, which is the point.</p>
+
+          <h2 class="rev-h2">The listen</h2>
+
+          <p>I picked the album up at Tower Records the day it came out and listened to it the whole way to Nagoya and back. It runs at a very fast pace, but the phrasing is good and the changes of pace never cost it any energy. The other instruments are arranged to support the guitar rather than compete with it, especially the drums. I like the variation between the vocal and instrumental songs, and for anyone who says instrumental albums lose them, this is the one I would hand them. Guitar fans especially should listen to this record. As a guitar player who came up on Vai, Satriani and MacAlpine, what I hear is someone who has the technique and keeps choosing the tune.</p>
+
+          <p>She tours it on two-band bills in January, closing at Shibuya Cyclone with SEX MACHINEGUNS on January 30.</p>
+
+          <h2 class="rev-h2">The call</h2>
+
+          <aside class="rev-verdict">
+            <img class="rev-verdict__badge" src={BADGE} alt="The Music Cities — No Skip Review" width="200" height="200" loading="lazy" />
+            <div class="rev-verdict__body">
+              <p class="rev-verdict__label">No Skip Review</p>
+              <p class="rev-verdict__text">Our mark for an album you can play start to finish without reaching for the skip button. <em>RE:RAIGN</em> holds from &ldquo;Revenge&rdquo; to &ldquo;IMPLICATION.&rdquo;</p>
+            </div>
+          </aside>
+
+          <section class="rev-watch">
+            <h2 class="rev-h2">Watch: our Tokyo interview</h2>
+            <p class="rev-watch__intro">We sat down with Sally in Tokyo and talked RE:RAIGN, RE:RAIGN&rsquo;s title, Lonesome_Blue and the Tokyo guitar scene.</p>
+            {INTERVIEW && (
+              <div class="rev-video" id="watch">
+                <iframe src={`https://www.youtube-nocookie.com/embed/${INTERVIEW}`} title="Sally — our Tokyo interview (The Music Cities)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+              </div>
+            )}
+          </section>
+
+          <p class="rev-sources"><strong>Sources.</strong> The listening read is my own, recorded while going through the record. Release and track detail come from Sally&rsquo;s official news (sally-guitar.com), the MARQUEE/AVALON artist page, the dreamnews press release, BURRN! online and Dead Rhetoric, and from our Tokyo interview with Sally.</p>
+        </div>
+
+        <aside class="rev-side">
+          <div class="rev-card">
+            <h2 class="rev-card__title">The facts</h2>
+            <dl class="rev-facts">
+              {facts.map((f) => (
+                <div><dt>{f.k}</dt><dd>{f.v}</dd></div>
+              ))}
+            </dl>
+          </div>
+
+          <div class="rev-card">
+            <h2 class="rev-card__title">Track listing</h2>
+            <ol class="rev-tracks">
+              <li><span>Revenge</span> <em>Instrumental</em></li>
+              <li><span>Last New WORLD</span> <em>Vocals: RAIN · lead track and music video</em></li>
+              <li><span>Justice is</span> <em>Instrumental</em></li>
+              <li><span>DUEL EVE</span> <em>Instrumental</em></li>
+              <li><span>MONSTER FINGER</span> <em>Vocals and lyrics: Anchang of SEX MACHINEGUNS</em></li>
+              <li><span>Lady on Fire</span> <em>Vocals: Anju Tachibana</em></li>
+              <li><span>Solipsism</span> <em>Instrumental</em></li>
+              <li><span>逢いたい</span> <em>Vocals: Ai Hasegawa (長谷川愛)</em></li>
+              <li><span>IMPLICATION</span> <em>Instrumental · opening theme for 麻雀最強扦2026</em></li>
+            </ol>
+          </div>
+
+          <div class="rev-card">
+            <h2 class="rev-card__title">Sally</h2>
+            <ul class="rev-links">
+              <li><a href="https://sally-guitar.com/" target="_blank" rel="noopener noreferrer">Website — sally-guitar.com</a></li>
+              <li><a href="https://www.youtube.com/watch?v=vtK5WR_Ic4U" target="_blank" rel="noopener noreferrer">Our interview — Tokyo&rsquo;s Guitar Scene</a></li>
+            </ul>
+          </div>
+        </aside>
+
+      </div>
+    </main>
+  </article>
+
+  <Footer />
+
+  <style>
+    .rev-hero { border-bottom: 1px solid #262626; }
+    .rev-hero__inner { display: flex; gap: 1.5rem; align-items: center; flex-wrap: wrap; padding: 2rem 0 1.75rem; }
+    .rev-hero__art { flex: 0 0 auto; }
+    .rev-hero__art img { width: 220px; height: 220px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.14); object-fit: cover; display: block; }
+    .rev-hero__meta { flex: 1 1 320px; min-width: 260px; }
+    .rev-hero__eyebrow { margin: 0 0 0.35rem; color: #e11d2a; font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; }
+    .rev-hero__title { margin: 0 0 0.4rem; font-size: clamp(1.8rem, 5vw, 2.8rem); line-height: 1.05; }
+    .rev-hero__title em { color: #e11d2a; font-style: normal; }
+    .rev-hero__sub { margin: 0 0 0.5rem; color: #c9c5b8; font-weight: 600; }
+    .rev-hero__dek { margin: 0; color: #8a8279; }
+    .rev-hero__cta { margin-top: 0.9rem; display: flex; gap: 0.6rem; flex-wrap: wrap; align-items: center; }
+    .rev-hero__watch { display: inline-block; background: #e11d2a; color: #fff; text-decoration: none; font-weight: 700; font-size: 0.92rem; padding: 0.55rem 1rem; border-radius: 8px; }
+    .rev-hero__watch:hover { background: #c2131f; }
+    .rev-hero__note { color: #8a8279; font-size: 0.82rem; line-height: 1.4; flex: 1 1 220px; min-width: 200px; }
+    .rev-watch__intro { color: #b7b2a9; line-height: 1.6; margin: 0 0 1rem; }
+    html { scroll-behavior: smooth; }
+    #watch { scroll-margin-top: 90px; }
+    .rev-hero__badge { flex: 0 0 auto; width: 104px; height: 104px; object-fit: contain; align-self: flex-start; }
+
+    .rev-grid { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 2rem; padding: 2rem 0 3rem; align-items: start; }
+    .rev-body { min-width: 0; max-width: 44rem; }
+    .rev-body p { line-height: 1.75; color: #d9d4ca; margin: 0 0 1.15rem; font-size: 1.05rem; }
+    .rev-body em { color: #f0ece3; font-style: italic; }
+    .rev-body a { color: #e6e2da; }
+    .rev-body a:hover { color: #fff; }
+    .rev-standfirst { color: #8a8279 !important; font-size: 0.95rem !important; border-bottom: 1px solid #212121; padding-bottom: 1rem; }
+    .rev-h2 { margin: 2.25rem 0 0.85rem; font-size: 1.35rem; line-height: 1.2; }
+    .rev-verdict { display: flex; align-items: center; gap: 1.25rem; background: linear-gradient(135deg, #1a1712, #121212); border: 1px solid #3a2f1c; border-left: 4px solid #c9a24b; border-radius: 12px; padding: 1.25rem 1.5rem; margin: 1.75rem 0; }
+    .rev-verdict__badge { width: 96px; height: 96px; flex: 0 0 auto; }
+    .rev-verdict__label { font-family: inherit; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; color: #e8c877; font-size: 1.05rem; margin: 0 0 0.4rem; }
+    .rev-verdict__text { color: #e3ddd2 !important; line-height: 1.65; margin: 0; font-size: 1.02rem; }
+    .rev-verdict__text strong { color: #f3eddf; }
+    @media (max-width: 620px) { .rev-verdict { flex-direction: column; text-align: center; gap: 0.75rem; } }
+    .rev-sources { color: #8a8279 !important; font-size: 0.88rem !important; border-top: 1px solid #212121; padding-top: 1rem; margin-top: 2rem; }
+
+    .rev-watch { margin-top: 2rem; }
+    .rev-watch__sub { color: #e7e3da; font-size: 1.1rem; margin: 1.5rem 0 0.75rem; }
+    .rev-video { position: relative; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; border: 1px solid #262626; background: #000; margin-bottom: 1rem; }
+    .rev-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+    .rev-side { display: flex; flex-direction: column; gap: 1rem; position: sticky; top: 1rem; }
+    .rev-card { border: 1px solid #262626; border-radius: 12px; padding: 1.1rem 1.2rem; background: #101010; }
+    .rev-card__title { margin: 0 0 0.6rem; font-size: 0.95rem; letter-spacing: 0.06em; text-transform: uppercase; color: #b7b2a9; }
+    .rev-facts > div { padding: 0.55rem 0; border-bottom: 1px solid #212121; }
+    .rev-facts > div:last-child { border-bottom: 0; }
+    .rev-facts dt { font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase; color: #8a8279; margin-bottom: 0.15rem; }
+    .rev-facts dd { margin: 0; color: #e6e2da; font-size: 0.92rem; line-height: 1.5; }
+    .rev-tracks { margin: 0; padding: 0 0 0 1.2rem; }
+    .rev-tracks li { padding: 0.3rem 0; color: #e6e2da; font-size: 0.9rem; border-bottom: 1px solid #1b1b1b; }
+    .rev-tracks li:last-child { border-bottom: 0; }
+    .rev-tracks li span { font-weight: 600; }
+    .rev-tracks li em { display: block; color: #8a8279; font-style: normal; font-size: 0.78rem; margin-top: 0.1rem; }
+    .rev-links { list-style: none; margin: 0; padding: 0; }
+    .rev-links li { padding: 0.3rem 0; color: #e6e2da; font-size: 0.92rem; }
+    .rev-links a { color: #e6e2da; }
+    .rev-links a:hover { color: #fff; }
+
+    .rev-photo { margin: 1.5rem 0; }
+    .rev-photo img { width: 100%; max-width: 420px; height: auto; border-radius: 10px; border: 1px solid #262626; display: block; }
+    .rev-photo figcaption { color: #8a8279; font-size: 0.85rem; margin-top: 0.4rem; }
+
+    @media (max-width: 820px) {
+      .rev-grid { grid-template-columns: 1fr; }
+      .rev-side { position: static; }
+      .rev-hero__art img { width: 150px; height: 150px; }
+      .rev-hero__badge { width: 72px; height: 72px; }
+    }
+  </style>
+</BaseLayout>
