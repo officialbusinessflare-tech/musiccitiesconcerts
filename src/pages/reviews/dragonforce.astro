@@ -1,0 +1,398 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import SceneNav from '../../components/SceneNav.astro';
+import Footer from '../../components/Footer.astro';
+
+/**
+ * /reviews/dragonforce — DragonForce at the Riviera Theatre, Chicago. Concert review.
+ * Text published exactly as written by Kevin Crowder. Gallery data from gallery.json.
+ */
+const SHARE = '/assets/reviews/dragonforce/review-01-alissa-rastan.jpg';
+const CANONICAL = 'https://musiccitiesconcerts.com/reviews/dragonforce';
+const DF = '/assets/reviews/dragonforce';
+
+const gallery = [
+  {
+    "n": "01",
+    "caption": "Alissa White-Gluz and Herman Li",
+    "alt": "Alissa White-Gluz and Herman Li, DragonForce at the Riviera Theatre, Chicago, December 4, 2026",
+    "w": 2000,
+    "h": 1126
+  },
+  {
+    "n": "02",
+    "caption": "Alissa White-Gluz and Herman Li under the dragon",
+    "alt": "Alissa White-Gluz and Herman Li under the dragon, DragonForce at the Riviera Theatre, Chicago, December 4, 2026",
+    "w": 2000,
+    "h": 1126
+  },
+  {
+    "n": "03",
+    "caption": "Herman Li, Alessio Garavello and Alissa White-Gluz",
+    "alt": "Herman Li, Alessio Garavello and Alissa White-Gluz, DragonForce at the Riviera Theatre, Chicago, December 4, 2026",
+    "w": 2000,
+    "h": 1566
+  },
+  {
+    "n": "04",
+    "caption": "Alissa White-Gluz at the front of the stage",
+    "alt": "Alissa White-Gluz at the front of the stage, DragonForce at the Riviera Theatre, Chicago, December 4, 2026",
+    "w": 1229,
+    "h": 2000
+  },
+  {
+    "n": "05",
+    "caption": "Alissa White-Gluz with Alicia Vigil and Herman Li",
+    "alt": "Alissa White-Gluz with Alicia Vigil and Herman Li, DragonForce at the Riviera Theatre, Chicago, December 4, 2026",
+    "w": 2000,
+    "h": 1900
+  },
+  {
+    "n": "06",
+    "caption": "Alissa White-Gluz",
+    "alt": "Alissa White-Gluz, DragonForce at the Riviera Theatre, Chicago, December 4, 2026",
+    "w": 1478,
+    "h": 2000
+  },
+  {
+    "n": "07",
+    "caption": "Alissa White-Gluz on the Rastan cabinet",
+    "alt": "Alissa White-Gluz on the Rastan cabinet, DragonForce at the Riviera Theatre, Chicago, December 4, 2026",
+    "w": 1126,
+    "h": 2000
+  },
+  {
+    "n": "08",
+    "caption": "Alissa White-Gluz",
+    "alt": "Alissa White-Gluz, DragonForce at the Riviera Theatre, Chicago, December 4, 2026",
+    "w": 1999,
+    "h": 2000
+  },
+  {
+    "n": "09",
+    "caption": "Alissa White-Gluz, Alicia Vigil and Herman Li",
+    "alt": "Alissa White-Gluz, Alicia Vigil and Herman Li, DragonForce at the Riviera Theatre, Chicago, December 4, 2026",
+    "w": 2000,
+    "h": 1126
+  },
+  {
+    "n": "10",
+    "caption": "Alissa White-Gluz, Alicia Vigil, Herman Li and Sam Totman",
+    "alt": "Alissa White-Gluz, Alicia Vigil, Herman Li and Sam Totman, DragonForce at the Riviera Theatre, Chicago, December 4, 2026",
+    "w": 2000,
+    "h": 1126
+  },
+  {
+    "n": "11",
+    "caption": "Herman Li",
+    "alt": "Herman Li, DragonForce at the Riviera Theatre, Chicago, December 4, 2026",
+    "w": 1445,
+    "h": 2000
+  },
+  {
+    "n": "12",
+    "caption": "Herman Li and Alessio Garavello",
+    "alt": "Herman Li and Alessio Garavello, DragonForce at the Riviera Theatre, Chicago, December 4, 2026",
+    "w": 2000,
+    "h": 1126
+  },
+  {
+    "n": "13",
+    "caption": "Sam Totman and Herman Li",
+    "alt": "Sam Totman and Herman Li, DragonForce at the Riviera Theatre, Chicago, December 4, 2026",
+    "w": 2000,
+    "h": 1126
+  },
+  {
+    "n": "14",
+    "caption": "Sam Totman",
+    "alt": "Sam Totman, DragonForce at the Riviera Theatre, Chicago, December 4, 2026",
+    "w": 1126,
+    "h": 2000
+  },
+  {
+    "n": "15",
+    "caption": "Billy Wilkins",
+    "alt": "Billy Wilkins, DragonForce at the Riviera Theatre, Chicago, December 4, 2026",
+    "w": 1565,
+    "h": 2000
+  },
+  {
+    "n": "16",
+    "caption": "Alessio Garavello",
+    "alt": "Alessio Garavello, DragonForce at the Riviera Theatre, Chicago, December 4, 2026",
+    "w": 1126,
+    "h": 2000
+  },
+  {
+    "n": "17",
+    "caption": "Alicia Vigil",
+    "alt": "Alicia Vigil, DragonForce at the Riviera Theatre, Chicago, December 4, 2026",
+    "w": 1999,
+    "h": 2000
+  },
+  {
+    "n": "18",
+    "caption": "Alicia Vigil",
+    "alt": "Alicia Vigil, DragonForce at the Riviera Theatre, Chicago, December 4, 2026",
+    "w": 1126,
+    "h": 2000
+  },
+  {
+    "n": "19",
+    "caption": "Herman Li sends his guitar across the stage",
+    "alt": "Herman Li sends his guitar across the stage, DragonForce at the Riviera Theatre, Chicago, December 4, 2026",
+    "w": 2000,
+    "h": 1126
+  },
+  {
+    "n": "20",
+    "caption": "Alissa White-Gluz at the barrier, under the Riviera's plasterwork",
+    "alt": "Alissa White-Gluz at the barrier, under the Riviera's plasterwork, DragonForce at the Riviera Theatre, Chicago, December 4, 2026",
+    "w": 2000,
+    "h": 1948
+  },
+  {
+    "n": "21",
+    "caption": "DragonForce take their bow",
+    "alt": "DragonForce take their bow, DragonForce at the Riviera Theatre, Chicago, December 4, 2026",
+    "w": 2000,
+    "h": 1126
+  },
+  {
+    "n": "22",
+    "caption": "Facing the Riviera crowd at the end of the night",
+    "alt": "Facing the Riviera crowd at the end of the night, DragonForce at the Riviera Theatre, Chicago, December 4, 2026",
+    "w": 2000,
+    "h": 1126
+  }
+];
+---
+
+<BaseLayout
+  title="DragonForce at the Riviera Theatre, Chicago | The Music Cities"
+  description="DragonForce brought the Inhuman Rampage 20th Anniversary Tour and Alissa White-Gluz to Chicago's historic Riviera Theatre in Uptown on December 4, 2026."
+  ogImage={SHARE}
+  canonical={CANONICAL}
+>
+  <Header />
+  <SceneNav />
+
+  <article class="rev">
+    <section class="rev-hero">
+      <div class="container">
+        <p class="rev-hero__eyebrow">Concert Review</p>
+        <h1 class="rev-hero__title">DragonForce at the Riviera Theatre, Chicago</h1>
+        <p class="rev-hero__byline">Kevin Crowder, The Music Cities&trade; &middot; December 9, 2026</p>
+      </div>
+    </section>
+
+    <main class="rev-main">
+      <div class="container rev-wrap">
+        <div class="rev-body">
+          <p>DragonForce brought the Inhuman Rampage 20th Anniversary Tour to the Riviera Theatre in Uptown on Friday, December 4, 2026, with Rhapsody of Fire and Ensiferum opening. It is the band’s first North American run with Alissa White-Gluz out front, and its largest in more than two decades.</p>
+
+          <figure class="rev-photo">
+            <img src={`${DF}/review-01-alissa-rastan.jpg`} alt="Alissa White-Gluz singing from the top of the Rastan arcade cabinet at the Riviera Theatre" width="1932" height="1932" loading="lazy" decoding="async" />
+            <figcaption>Alissa White-Gluz up on the Rastan cabinet. Photo: Kevin Crowder, The Music Cities™</figcaption>
+          </figure>
+          <p>Inhuman Rampage is the 2006 album with “Through the Fire and Flames” on it, the song most people know from Guitar Hero. Twenty years later the band built the whole night around that record, in a 108 year old movie palace originally built for silent films.</p>
+
+          <h2 class="rev-h2">Why the Riviera</h2>
+
+          <figure class="rev-photo">
+            <img src={`${DF}/review-02-riviera-marquee.jpg`} alt="The Riviera Theatre marquee on Broadway in Uptown, Chicago, reading Live Nation Presents DragonForce, Dec 4" width="1932" height="1932" loading="lazy" decoding="async" />
+            <figcaption>The Riviera on show night.</figcaption>
+          </figure>
+          <p>I picked Chicago from this tour because of the room. I like seeing hard rock and heavy metal bands in historic theaters, the way I saw LOVEBITES last year at the Fremont in San Luis Obispo, a 1942 Streamline Moderne movie house by S. Charles Lee that now runs as a concert venue.</p>
+          <p>We connect heavy music not only to people, but to places and scenes, and to the subcultures that make places worth visiting and living in. Cutting my teeth in economic development around Art Deco historic buildings in South Beach, I quickly learned that rooms like these are a big part of the downtown revitalization work we do at BusinessFlare®. A restored theater brings people into a district at night, and they eat, drink, party and park nearby before and after the show. These historic venues also give the band a place with a personality to perform in, and I believe it shows in the performance.</p>
+
+          <h2 class="rev-h2">From the pit</h2>
+          <p>All three bands on this bill share a tone you do not always feel in a metal room. Their music is not dark or depressing, and it doesn’t run on angst or anger, but it still brings the same familiar energy. It has a more positive vibe, from the first Rhapsody of Fire song through the last DragonForce confetti blast. That is not what every metal fan is looking for, but it is much closer to what we often hear in the Japanese and wider Asian scene that we extensively cover than to much of what tours the States.</p>
+          <p>As might be expected, DragonForce built this show around a video game theme. The stage has two giant arcade machines, Kung-Fu Master and Rastan among them, that work as platforms for the players, and they pull the rest of the band into the show rather than leaving it to the guitarists. Add the fog guns, the confetti cannons and the dragons at the end, and there is plenty to take in. None of it felt squeezed into the Riviera; the band made the stage their own.</p>
+
+          <figure class="rev-photo">
+            <img src={`${DF}/review-03-herman-kung-fu-master.jpg`} alt="Herman Li on the Kung-Fu Master cabinet with Alicia Vigil below" width="2000" height="1987" loading="lazy" decoding="async" />
+            <figcaption>Herman Li on the Kung-Fu Master cabinet, Alicia Vigil below.</figcaption>
+          </figure>
+          <p>The crowd was engaged and stayed for the whole show, with plenty of crowd surfing. Alissa White-Gluz and Alessio Garavello split the vocals, but Alissa has more of the presence, and she comes across as the lead singer. “Hunger of the Beast” went over great, and I think plenty in the crowd came to see Alissa, or at least came to see this new DragonForce with her.</p>
+
+          <figure class="rev-photo">
+            <img src={`${DF}/review-04-crowd-surf.jpg`} alt="A crowd surfer reaching the barrier inside the Riviera Theatre" width="2000" height="1126" loading="lazy" decoding="async" />
+            <figcaption>Crowd surfing under the Riviera’s 1918 plasterwork.</figcaption>
+          </figure>
+          <p>If you know DragonForce at all, you arrive with expectations already set by Herman Li, his playing and his antics, from playing with his teeth to throwing the guitar. What you may not expect are two other standouts. Sam Totman held his own on the second lead and matched Herman note for note without any trouble. Alicia Vigil brings a lead presence to the stage that a bass player rarely gets, especially in a band with seven people on it.</p>
+
+          <figure class="rev-photo">
+            <img src={`${DF}/review-05-herman-dragon.jpg`} alt="Herman Li under the inflatable dragon" width="1126" height="2000" loading="lazy" decoding="async" />
+            <figcaption>Herman Li under one of the dragons.</figcaption>
+          </figure>
+
+          <figure class="rev-photo">
+            <img src={`${DF}/review-06-guitar-line.jpg`} alt="Billy Wilkins, Herman Li, Sam Totman and Alicia Vigil lined up across the front of the stage" width="2000" height="1126" loading="lazy" decoding="async" />
+            <figcaption>Billy Wilkins, Herman Li, Sam Totman and Alicia Vigil across the front of the stage.</figcaption>
+          </figure>
+
+          <figure class="rev-photo">
+            <img src={`${DF}/review-07-alicia-vigil.jpg`} alt="Alicia Vigil smiling at the camera with her bass" width="1811" height="2000" loading="lazy" decoding="async" />
+            <figcaption>Alicia Vigil.</figcaption>
+          </figure>
+
+          <h2 class="rev-h2">The set</h2>
+          <ol class="rev-set">
+            <li>Storming the Burning Fields</li>
+            <li>Operation Ground and Pound</li>
+            <li>Revolution Deathsquad</li>
+            <li>Cry Thunder</li>
+            <li>Hunger of the Beast</li>
+            <li>Body Breakdown</li>
+            <li>Neverending Nightmare</li>
+            <li>The Flame of Youth</li>
+            <li>Trail of Broken Hearts</li>
+            <li>Burning Heart</li>
+          </ol>
+          <p>Encore: Cry for Eternity, Through the Fire and Flames.</p>
+
+          <figure class="rev-photo">
+            <img src={`${DF}/review-08-setlist.jpg`} alt="Alissa White-Gluz holding up the signed Chicago setlist" width="2000" height="1126" loading="lazy" decoding="async" />
+            <figcaption>Alissa holds up the signed Chicago setlist at the end of the night.</figcaption>
+          </figure>
+          <p>“Hunger of the Beast” is the first single from the self-titled album “DragonForce,” out March 19, 2027 on Napalm Records. Watch for our coverage of it.</p>
+
+          <h2 class="rev-h2">The band</h2>
+          <p>Alissa White-Gluz joined in May 2026 as the band’s first frontwoman. Alessio Garavello sings alongside her while Marc Hudson is off the road with tinnitus. Herman Li and Sam Totman play guitar, Billy Wilkins plays rhythm guitar, Alicia Vigil plays bass and Gee Anzalone plays drums.</p>
+
+          <h2 class="rev-h2">The openers</h2>
+          <p>Rhapsody of Fire, from Italy, is fronted by Giacomo Voli, with founder Alex Staropoli on keyboards. Ensiferum, from Finland, splits its vocals between Petri Lindroos and Pekka Montin.</p>
+
+          <h2 class="rev-h2">The Riviera and Uptown</h2>
+          <p>The Riviera opened on October 2, 1918, at Broadway and Lawrence. Rapp and Rapp designed it for Balaban and Katz in a French Renaissance style, and it seated about 2,600. It reopened as a nightclub in 1986, and it holds about 2,500 today. Pantera filmed the video for “Walk” here in 1992, and Tin Machine, David Bowie’s band, recorded the live album “Oy Vey, Baby” here in 1991.</p>
+          <p>The Riviera is one of three anchors of the Uptown Entertainment District, with the Aragon Ballroom two tenths of a mile away and the Uptown Theatre at the same intersection. Chicago built this district on purpose. The City created the Lawrence/Broadway TIF district in 2001 to reestablish an entertainment district here, and in 2018 approved $13 million from it toward a $75 million plan to restore the Uptown Theatre, which had sat vacant for decades. It added a $6 million streetscape on Broadway and Lawrence, with a pedestrian plaza in front of the Riviera, and the CTA rebuilt the Wilson Red Line station for $203 million as part of the Red and Purple Line modernization that also covers Lawrence and Argyle. It is the same approach we use with Florida CRAs: tax increment and public investment in the street, the transit and the anchor buildings, with private operators filling the rooms.</p>
+
+          <section class="dfg" aria-labelledby="gallery">
+            <h2 class="rev-h2" id="gallery">Photos from the pit</h2>
+            <div class="dfg-grid">
+              {gallery.map((p, i) => (
+                <button class="dfg-item" type="button" data-i={i} data-full={`${DF}/full-${p.n}.jpg`} data-cap={p.caption} aria-label={p.caption}>
+                  <img src={`${DF}/thumb-${p.n}.jpg`} alt={p.alt} width={p.w} height={p.h} loading="lazy" decoding="async" />
+                </button>
+              ))}
+            </div>
+            <p class="dfg-credit">Photos: Kevin Crowder, The Music Cities&trade;</p>
+            <p class="dfg-credit">Photo access courtesy of Shore Fire Media and Live Nation Chicago.</p>
+          </section>
+
+          <section class="rev-sources-sec">
+            <h2 class="rev-h2">Additional Sources</h2>
+            <ul class="rev-srclist">
+              <li>DragonForce, tour announcement, May 26, 2026 (dragonforce.com)</li>
+              <li>Shore Fire Media, tour release</li>
+              <li>City of Chicago, Uptown Theatre restoration announcement (2018) and Broadway streetscape ribbon cutting (2019)</li>
+              <li>Chicago Department of Planning and Development, Uptown Theatre TIF summary</li>
+              <li>The Architect&rsquo;s Newspaper, Uptown Theatre restoration (2018)</li>
+              <li>Wikipedia, &ldquo;Riviera Theatre&rdquo; and &ldquo;Fremont Theater&rdquo;</li>
+              <li>Cinema Treasures, Riviera Theatre listing</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </main>
+  </article>
+
+  <!-- Lightbox -->
+  <div class="dfg-lb" id="dfg-lb" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button class="dfg-lb__close" type="button" aria-label="Close">&times;</button>
+    <button class="dfg-lb__nav dfg-lb__prev" type="button" aria-label="Previous photo">&#8249;</button>
+    <figure class="dfg-lb__fig">
+      <img class="dfg-lb__img" id="dfg-lb-img" src="" alt="" />
+      <figcaption class="dfg-lb__cap" id="dfg-lb-cap"></figcaption>
+    </figure>
+    <button class="dfg-lb__nav dfg-lb__next" type="button" aria-label="Next photo">&#8250;</button>
+  </div>
+
+  <Footer />
+
+  <style>
+    .rev-hero { border-bottom: 1px solid #262626; padding: 2rem 0 1.6rem; }
+    .rev-hero__eyebrow { margin: 0 0 0.45rem; color: #e11d2a; font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase; }
+    .rev-hero__title { margin: 0 0 0.5rem; font-size: clamp(1.8rem, 5vw, 2.9rem); line-height: 1.07; }
+    .rev-hero__byline { margin: 0; color: #c9c5b8; font-weight: 600; font-size: 0.98rem; }
+    .rev-wrap { padding: 2rem 0 3rem; }
+    .rev-body { min-width: 0; max-width: 46rem; margin-inline: auto; }
+    .rev-body p { line-height: 1.75; color: #d9d4ca; margin: 0 0 1.15rem; font-size: 1.06rem; }
+    .rev-body a { color: #e6e2da; }
+    .rev-body a:hover { color: #fff; }
+    .rev-h2 { margin: 2.3rem 0 0.9rem; font-size: 1.4rem; line-height: 1.2; }
+    .rev-set { margin: 0 0 1.15rem; padding: 0 0 0 1.3rem; color: #e6e2da; line-height: 1.7; }
+    .rev-set li { padding: 0.12rem 0; }
+    .rev-photo { margin: 1.6rem 0; }
+    .rev-photo img { width: 100%; height: auto; border-radius: 10px; border: 1px solid #262626; display: block; }
+    .rev-photo figcaption { color: #8a8279; font-size: 0.85rem; margin-top: 0.4rem; }
+    .rev-srclist { margin: 0; padding: 0 0 0 1.2rem; color: #b7b2a9; line-height: 1.7; font-size: 0.95rem; }
+
+    /* gallery */
+    .dfg { margin-top: 2.4rem; }
+    .dfg-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.6rem; align-items: start; }
+    .dfg-item { padding: 0; border: 1px solid #262626; border-radius: 8px; overflow: hidden; background: #0c0c0c; cursor: zoom-in; display: block; }
+    .dfg-item img { width: 100%; height: auto; display: block; }
+    .dfg-item:hover { border-color: #e11d2a; }
+    .dfg-item:focus-visible { outline: 2px solid #e11d2a; outline-offset: 2px; }
+    .dfg-credit { color: #8a8279; font-size: 0.85rem; margin: 0.9rem 0 0; }
+    @media (max-width: 820px) { .dfg-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 520px) { .dfg-grid { grid-template-columns: 1fr; } }
+
+    /* lightbox */
+    .dfg-lb { position: fixed; inset: 0; z-index: 1000; background: rgba(0,0,0,0.94); display: flex; align-items: center; justify-content: center; }
+    .dfg-lb[hidden] { display: none; }
+    .dfg-lb__fig { margin: 0; max-width: 94vw; max-height: 92vh; display: flex; flex-direction: column; align-items: center; }
+    .dfg-lb__img { max-width: 94vw; max-height: 85vh; width: auto; height: auto; object-fit: contain; border-radius: 6px; }
+    .dfg-lb__cap { color: #e6e2da; font-size: 0.92rem; margin-top: 0.7rem; text-align: center; max-width: 70ch; padding: 0 1rem; }
+    .dfg-lb__close { position: absolute; top: 0.8rem; right: 1rem; background: none; border: 0; color: #fff; font-size: 2.4rem; line-height: 1; cursor: pointer; padding: 0.2rem 0.6rem; }
+    .dfg-lb__nav { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(0,0,0,0.4); border: 0; color: #fff; font-size: 3rem; line-height: 1; cursor: pointer; padding: 0.5rem 1rem; border-radius: 8px; }
+    .dfg-lb__nav:hover { background: rgba(225,29,42,0.7); }
+    .dfg-lb__prev { left: 0.6rem; }
+    .dfg-lb__next { right: 0.6rem; }
+    @media (max-width: 600px) { .dfg-lb__nav { font-size: 2.2rem; padding: 0.4rem 0.6rem; } .dfg-lb__close { font-size: 2rem; } }
+  </style>
+
+  <script is:inline>
+    (function () {
+      var items = Array.prototype.slice.call(document.querySelectorAll('.dfg-item'));
+      if (!items.length) return;
+      var lb = document.getElementById('dfg-lb');
+      var img = document.getElementById('dfg-lb-img');
+      var cap = document.getElementById('dfg-lb-cap');
+      var btnClose = lb.querySelector('.dfg-lb__close');
+      var btnPrev = lb.querySelector('.dfg-lb__prev');
+      var btnNext = lb.querySelector('.dfg-lb__next');
+      var photos = items.map(function (el) { return { full: el.getAttribute('data-full'), cap: el.getAttribute('data-cap') }; });
+      var cur = 0;
+      function show(i) {
+        cur = (i + photos.length) % photos.length;
+        img.src = photos[cur].full;
+        img.alt = photos[cur].cap;
+        cap.textContent = photos[cur].cap;
+      }
+      function open(i) { show(i); lb.hidden = false; lb.setAttribute('aria-hidden', 'false'); document.body.style.overflow = 'hidden'; }
+      function close() { lb.hidden = true; lb.setAttribute('aria-hidden', 'true'); img.src = ''; document.body.style.overflow = ''; }
+      items.forEach(function (el, i) { el.addEventListener('click', function () { open(i); }); });
+      btnClose.addEventListener('click', close);
+      btnPrev.addEventListener('click', function (e) { e.stopPropagation(); show(cur - 1); });
+      btnNext.addEventListener('click', function (e) { e.stopPropagation(); show(cur + 1); });
+      lb.addEventListener('click', function (e) { if (e.target === lb || e.target === img.parentNode) close(); });
+      document.addEventListener('keydown', function (e) {
+        if (lb.hidden) return;
+        if (e.key === 'Escape') close();
+        else if (e.key === 'ArrowLeft') show(cur - 1);
+        else if (e.key === 'ArrowRight') show(cur + 1);
+      });
+      var sx = 0;
+      lb.addEventListener('touchstart', function (e) { sx = e.changedTouches[0].clientX; }, { passive: true });
+      lb.addEventListener('touchend', function (e) {
+        var dx = e.changedTouches[0].clientX - sx;
+        if (Math.abs(dx) > 40) { show(cur + (dx < 0 ? 1 : -1)); }
+      }, { passive: true });
+    })();
+  </script>
+</BaseLayout>
