@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T14:30:00.000Z",
+  "generatedAt": "2026-12-10T16:40:00.000Z",
   "labels": [
     {
       "id": "napalm",
@@ -648,6 +648,15 @@
       "headline": "Dutch thrash and death metal force returns with eighth studio album Defiant Resurrection, led by the single \"Vampyr.\"",
       "type": "Album",
       "releaseDate": "2027-04-23"
+    },
+    {
+      "kind": "pick",
+      "date": "2027-04-02",
+      "label": "napalm",
+      "artist": "KORPIKLAANI",
+      "headline": "Finnish folk metal mainstays return to Napalm Records with new album Kaarne.",
+      "type": "Album",
+      "releaseDate": "2027-04-02"
     }
   ]
 }
