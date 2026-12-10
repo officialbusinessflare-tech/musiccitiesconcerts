@@ -1,108 +1,6 @@
 {
-  "generatedAt": "2026-12-09T07:01:32.247Z",
+  "generatedAt": "2026-12-10T07:01:16.700Z",
   "entries": [
-    {
-      "id": "86bcmjuwp",
-      "name": "Edge of Paradise + Dominum + The Night Flight Orchestra @ Bristol Electric — Bristol, UK — Dec 9 2026",
-      "date": "2026-12-09",
-      "venue": "Bristol Electric",
-      "city": "Bristol",
-      "state": "UK",
-      "bands": [
-        "Edge of Paradise",
-        "Dominum",
-        "The Night Flight Orchestra"
-      ],
-      "description": "Night Is Calling Tour 2026: Dominum + The Night Flight Orchestra + Edge of Paradise, Bristol.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bcmjuwp",
-      "buckets": [
-        "japanese-metal"
-      ]
-    },
-    {
-      "id": "86bc05hmc",
-      "name": "Half Me @ Downstairs at The Dome — London, UK — Dec 9 2026",
-      "date": "2026-12-09",
-      "venue": "Downstairs at The Dome",
-      "city": "London",
-      "state": "UK",
-      "bands": [
-        "Half Me"
-      ],
-      "description": "German metalcore band Half Me headline Downstairs at The Dome. Supports TBA. They also appear on the Thrown + Norma Jean bill at The Orpheum, Tampa on Oct 14.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bc05hmc",
-      "buckets": [
-        "interesting-elsewhere"
-      ]
-    },
-    {
-      "id": "86bc05h4h",
-      "name": "Paralandra + Major Moment @ West End Trading Co — Sanford, FL — Dec 9 2026",
-      "date": "2026-12-09",
-      "venue": "West End Trading Co",
-      "city": "Sanford",
-      "state": "FL",
-      "bands": [
-        "Paralandra",
-        "Major Moment"
-      ],
-      "description": "The Sirens of Sunshine Tour — Paralandra and Major Moment at West End Trading Co, Sanford. Third Florida stop of the December run before the West Palm Beach finale at The Banyan Live on Dec 13. Tickets and VIP packages on sale now.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bc05h4h",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bd4yf4n",
-      "name": "The Casualties @ Churchill's Pub — Miami, FL — Dec 9 2026",
-      "date": "2026-12-09",
-      "venue": "Churchill's Pub",
-      "city": "Miami",
-      "state": "FL",
-      "bands": [
-        "The Casualties"
-      ],
-      "description": "NYC street-punk lifers The Casualties bring their \"People Over Power\" tour to Churchill's, three nights after the Conduit stop.",
-      "ticketUrl": "https://www.ticketweb.com/event/the-casualites-people-over-power-churchills-pub-tickets/14328894",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd4yf4n",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bd7mkvx",
-      "name": "Cartel + Emily Wolfe + Nolo @ Come and Take It Live — Austin, TX — Dec 9 2026",
-      "date": "2026-12-09",
-      "venue": "Come and Take It Live",
-      "city": "Austin",
-      "state": "TX",
-      "bands": [
-        "Cartel",
-        "Emily Wolfe",
-        "Nolo"
-      ],
-      "description": "Sober Sessions: Cartel with Emily Wolfe and Nolo. Show 6PM.",
-      "ticketUrl": "https://www.etix.com/ticket/p/34763601/sober-sessions-featuring-cartelemily-wolfe-and-nolo-austin-come-and-take-it-live?partner_id=100",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd7mkvx",
-      "buckets": [
-        "interesting-elsewhere"
-      ]
-    },
     {
       "id": "86bcmjuyu",
       "name": "Edge of Paradise + Dominum + The Night Flight Orchestra @ Electric Brixton — London, UK — Dec 10 2026",
@@ -6036,6 +5934,24 @@
       ]
     },
     {
+      "id": "86bd97ywp",
+      "name": "📀 KORPIKLAANI — Kaarne — RELEASE — Apr 2 2027",
+      "date": "2027-04-02",
+      "venue": "Kaarne — RELEASE",
+      "bands": [
+        "KORPIKLAANI"
+      ],
+      "description": "Finnish folk metal mainstays KORPIKLAANI return to Napalm Records, the label that put out their 2003 debut, with new album Kaarne on April 2, 2027. Jonne Järvelä calls it a shamanistic raven's flight into forest mythology that still keeps the rowdy drinking songs. Pre-order…",
+      "priority": "normal",
+      "isRelease": true,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd97ywp",
+      "buckets": [
+        "interesting-elsewhere",
+        "album-releases"
+      ]
+    },
+    {
       "id": "86bd74jbd",
       "name": "North Mississippi Allstars @ Lyric Theatre, Stuart, FL, Apr 02 2027",
       "date": "2027-04-02",
@@ -7946,6 +7862,48 @@
       "buckets": [
         "japanese-metal",
         "key-festivals"
+      ]
+    },
+    {
+      "id": "86bd97ywj",
+      "name": "Creed + Shinedown + Return to Dust @ MIDFLORIDA Credit Union Amphitheatre — Tampa, FL — Jul 2 2027",
+      "date": "2027-07-02",
+      "venue": "MIDFLORIDA Credit Union Amphitheatre",
+      "city": "Tampa",
+      "state": "FL",
+      "bands": [
+        "Creed",
+        "Shinedown",
+        "Return to Dust"
+      ],
+      "description": "Creed bring The ONE Tour to Tampa with Shinedown as main support, Return to Dust opening and DJ Rock Feed hosting. One of only two Florida amphitheater stops on the 2027 run.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd97ywj",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "86bd97ywm",
+      "name": "Creed + Shinedown + Return to Dust @ iTHINK Financial Amphitheatre — West Palm Beach, FL — Jul 3 2027",
+      "date": "2027-07-03",
+      "venue": "iTHINK Financial Amphitheatre",
+      "city": "West Palm Beach",
+      "state": "FL",
+      "bands": [
+        "Creed",
+        "Shinedown",
+        "Return to Dust"
+      ],
+      "description": "Creed and Shinedown land in West Palm Beach the night after Tampa on The ONE Tour, with Return to Dust opening and DJ Rock Feed hosting.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd97ywm",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
