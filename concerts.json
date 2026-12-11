@@ -1,108 +1,6 @@
 {
-  "generatedAt": "2026-12-10T07:01:51.492Z",
+  "generatedAt": "2026-12-11T07:01:17.769Z",
   "entries": [
-    {
-      "id": "86bcmjuyu",
-      "name": "Edge of Paradise + Dominum + The Night Flight Orchestra @ Electric Brixton — London, UK — Dec 10 2026",
-      "date": "2026-12-10",
-      "venue": "Electric Brixton",
-      "city": "London",
-      "state": "UK",
-      "bands": [
-        "Edge of Paradise",
-        "Dominum",
-        "The Night Flight Orchestra"
-      ],
-      "description": "Night Is Calling Tour 2026: Dominum + The Night Flight Orchestra + Edge of Paradise, London.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bcmjuyu",
-      "buckets": [
-        "japanese-metal"
-      ]
-    },
-    {
-      "id": "86bd8kbc2",
-      "name": "Major Moment + We're Wolves + Maximum Friction @ Buendia Hub — Miami, FL — Dec 10 2026",
-      "date": "2026-12-10",
-      "venue": "Buendia Hub",
-      "city": "Miami",
-      "state": "FL",
-      "bands": [
-        "Major Moment",
-        "We're Wolves",
-        "Maximum Friction"
-      ],
-      "description": "All ages rock and metal night in Miami: Major Moment headline, with We're Wolves, Maximum Friction, Wastedera and No Contempt. Doors at 7pm.",
-      "ticketUrl": "https://www.instagram.com/antiheroineproductions/reel/DgbN8zpN1HU/",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd8kbc2",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bc05hq4",
-      "name": "Warning @ The Dome — London, UK — Dec 10 2026",
-      "date": "2026-12-10",
-      "venue": "The Dome",
-      "city": "London",
-      "state": "UK",
-      "bands": [
-        "Warning"
-      ],
-      "description": "British doom cult favorites Warning play The Dome, Tufnell Park. Special guests TBA. An Old Empire presentation.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bc05hq4",
-      "buckets": [
-        "interesting-elsewhere"
-      ]
-    },
-    {
-      "id": "86bbmtea7",
-      "name": "Jeffrey Nothing @ The Banyan Live — West Palm Beach, FL — Dec 10 2026",
-      "date": "2026-12-10",
-      "venue": "The Banyan Live",
-      "city": "West Palm Beach",
-      "state": "FL",
-      "bands": [
-        "Jeffrey Nothing"
-      ],
-      "description": "Band: Jeffrey Nothing (founder and original singer of Mushroomhead)\nVenue: The Banyan Live, West Palm Beach FL\nDate/time: Thu Dec 10 2026, doors 5 PM / show 5:30 PM · 18+\nTickets: on-sale pending —…",
-      "ticketUrl": "https://www.etix.com/ticket/p/65022808/jeffrey-nothing-founder-and-original-singer-of-mushroomhead-west-palm-beach-the-banyan-live",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bbmtea7",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bd5hkqg",
-      "name": "Taken By Tides + Stray View + Rain Division @ Whisky a Go Go — West Hollywood, CA — Dec 10 2026",
-      "date": "2026-12-10",
-      "venue": "Whisky a Go Go",
-      "city": "West Hollywood",
-      "state": "CA",
-      "bands": [
-        "Taken By Tides",
-        "Stray View",
-        "Rain Division"
-      ],
-      "description": "Taken By Tides with Stray View, Rain Division, Casmerva, Valea and From Afar. Doors 6 PM.",
-      "ticketUrl": "https://www.whiskyagogo.com/calendar/",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd5hkqg",
-      "buckets": []
-    },
     {
       "id": "86bd325gp",
       "name": "SIDS + Inhumane Deception + Grievous @ Churchill's Pub — Miami, FL — Dec 11 2026",
@@ -2450,6 +2348,26 @@
       "clickupUrl": "https://app.clickup.com/t/86bd7mkw1",
       "buckets": [
         "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "86bd9dr59",
+      "name": "King's X @ Culture Room — Fort Lauderdale, FL — Jan 22 2027",
+      "date": "2027-01-22",
+      "venue": "Culture Room",
+      "city": "Fort Lauderdale",
+      "state": "FL",
+      "bands": [
+        "King's X"
+      ],
+      "description": "Texas power trio King's X return to Culture Room, a little over a year after their November 2025 stop in the same room. Special guests to be announced. Doors 7:30pm. Tickets on sale Friday, December 11. Source: Culture Room venue calendar, https://www.cultureroom.net/",
+      "ticketUrl": "https://www.cultureroom.net/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd9dr59",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -6565,6 +6483,46 @@
       "clickupUrl": "https://app.clickup.com/t/86bc4yth7",
       "buckets": [
         "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "86bd9dr5a",
+      "name": "Sevendust @ Culture Room — Fort Lauderdale, FL — Apr 22 2027",
+      "date": "2027-04-22",
+      "venue": "Culture Room",
+      "city": "Fort Lauderdale",
+      "state": "FL",
+      "bands": [
+        "Sevendust"
+      ],
+      "description": "Sevendust bring a rare two night stand to Culture Room, night one in the 650 cap room on Federal Highway. Special guests to be announced. Doors 7:00pm. Tickets on sale Friday, December 11. Source: Culture Room venue calendar, https://www.cultureroom.net/",
+      "ticketUrl": "https://www.cultureroom.net/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd9dr5a",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "86bd9dr5b",
+      "name": "Sevendust @ Culture Room — Fort Lauderdale, FL — Apr 23 2027",
+      "date": "2027-04-23",
+      "venue": "Culture Room",
+      "city": "Fort Lauderdale",
+      "state": "FL",
+      "bands": [
+        "Sevendust"
+      ],
+      "description": "Night two of Sevendust's two night Culture Room stand in Fort Lauderdale. Special guests to be announced. Doors 7:00pm. Tickets on sale Friday, December 11. Source: Culture Room venue calendar, https://www.cultureroom.net/",
+      "ticketUrl": "https://www.cultureroom.net/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd9dr5b",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
