@@ -1,214 +1,6 @@
 {
-  "generatedAt": "2026-12-11T07:01:17.769Z",
+  "generatedAt": "2026-12-12T07:01:14.812Z",
   "entries": [
-    {
-      "id": "86bd325gp",
-      "name": "SIDS + Inhumane Deception + Grievous @ Churchill's Pub — Miami, FL — Dec 11 2026",
-      "date": "2026-12-11",
-      "venue": "Churchill's Pub",
-      "city": "Miami",
-      "state": "FL",
-      "bands": [
-        "SIDS",
-        "Inhumane Deception",
-        "Grievous"
-      ],
-      "description": "Lineup: SIDS (Sudden Infant Death Syndrome, Louisville KY), Inhumane Deception, Grievous, Hudson Driveby, Cop Molester\nVenue: Churchill's Pub, 5501 NE 2nd Ave, Miami, FL\nDate: Friday, December 11, 2026 — doors 8 PM, show 9 PM, 18+\nTickets:…",
-      "ticketUrl": "https://shotgun.live/events/minotaur-booking-presents-sudden-infant-death-syndrome-ky",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd325gp",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bd7a4g1",
-      "name": "Out of the Ashes + Stereo Joule @ Kill Your Idol — Miami Beach, FL — Dec 11 2026",
-      "date": "2026-12-11",
-      "venue": "Kill Your Idol",
-      "city": "Miami Beach",
-      "state": "FL",
-      "bands": [
-        "Out of the Ashes",
-        "Stereo Joule"
-      ],
-      "description": "Out of the Ashes return to Kill Your Idol in South Beach, with Stereo Joule on the bill. A December club night for the Miami Beach rock crowd.",
-      "ticketUrl": "https://www.songkick.com/venues/105-kill-your-idol/calendar",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd7a4g1",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bc32415",
-      "name": "Brotality @ The Den — Pensacola, FL — Dec 11 2026",
-      "date": "2026-12-11",
-      "venue": "The Den",
-      "city": "Pensacola",
-      "state": "FL",
-      "bands": [
-        "Brotality"
-      ],
-      "description": "Brotality bring the Jaws of the Earth U.S. Tour to The Den in Pensacola — the first of four Florida stops closing out the fall run. Progressive thrash/metalcore trio on the rise. Tickets via the band's site. Source: band tour announcement.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bc32415",
-      "buckets": [
-        "interesting-elsewhere"
-      ]
-    },
-    {
-      "id": "86bc05hr6",
-      "name": "Novulent @ Downstairs at The Dome — London, UK — Dec 11 2026",
-      "date": "2026-12-11",
-      "venue": "Downstairs at The Dome",
-      "city": "London",
-      "state": "UK",
-      "bands": [
-        "Novulent"
-      ],
-      "description": "Novulent headline Downstairs at The Dome. Supports TBA.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bc05hr6",
-      "buckets": [
-        "interesting-elsewhere"
-      ]
-    },
-    {
-      "id": "86bbvz4wg",
-      "name": "Amorphis + Insomnium + Hinayana @ The Abbey — Orlando, FL — Dec 11 2026",
-      "date": "2026-12-11",
-      "venue": "The Abbey",
-      "city": "Orlando",
-      "state": "FL",
-      "bands": [
-        "Amorphis",
-        "Insomnium",
-        "Hinayana"
-      ],
-      "description": "Finnish melodic-death veterans Amorphis and Insomnium co-headline a 25-date fall North American run, with Texas melodic death-doom band Hinayana opening every night. Amorphis tour behind Borderland (2025). Orlando stop at The Abbey, Friday, December 11, 2026 — same night Sabaton…",
-      "ticketUrl": "https://metalgigs.us/amorphis-and-insomnium-announce-fall-2026-north-american-co-headline-tour/",
-      "priority": "high",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bbvz4wg",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bbtbrjt",
-      "name": "Sabaton + Pop Evil @ Hard Rock Live — Orlando, FL — Dec 11 2026",
-      "date": "2026-12-11",
-      "venue": "Hard Rock Live",
-      "city": "Orlando",
-      "state": "FL",
-      "bands": [
-        "Sabaton",
-        "Pop Evil"
-      ],
-      "description": "Legends On Tour. Second Florida stop — the Hollywood date is Dec 10, so the Swedes are doing back-to-back nights across the state. Support from Pop Evil and Wings Of Steel.",
-      "ticketUrl": "https://www.sabaton.net/concert/orlando-florida-hard-rock-live-2026/",
-      "priority": "high",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bbtbrjt",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bd7mkmq",
-      "name": "Peace Cult + Iliad + Tongue Tied @ Las Rosas — Miami, FL — Dec 11 2026",
-      "date": "2026-12-11",
-      "venue": "Las Rosas",
-      "city": "Miami",
-      "state": "FL",
-      "bands": [
-        "Peace Cult",
-        "Iliad",
-        "Tongue Tied"
-      ],
-      "description": "Peace Cult with Iliad and Tongue Tied.",
-      "ticketUrl": "https://songkick.com/venues/3511824-las-rosas",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd7mkmq",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bd7mkmm",
-      "name": "Pretty Pity + No One Road + Moonstone @ Conduit — Winter Park (Orlando), FL — Dec 11 2026",
-      "date": "2026-12-11",
-      "venue": "Conduit",
-      "city": "Winter Park (Orlando)",
-      "state": "FL",
-      "bands": [
-        "Pretty Pity",
-        "No One Road",
-        "Moonstone"
-      ],
-      "description": "Pretty Pity with No One Road, Moonstone, Almost Mine and Zozingbo. 7PM.",
-      "ticketUrl": "https://www.ticketweb.com/event/pretty-pity-hometown-holiday-show-conduit-tickets/14348564",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd7mkmm",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bd7mkmg",
-      "name": "Holiday Hellfest 2026: Vain Rachell + Fleshweld @ Brass Mug — Tampa, FL — Dec 11 2026",
-      "date": "2026-12-11",
-      "venue": "Brass Mug",
-      "city": "Tampa",
-      "state": "FL",
-      "bands": [
-        "Fleshweld"
-      ],
-      "description": "Holiday Hellfest 2026: Vain Rachell with Fleshweld and Vibes Farm.",
-      "ticketUrl": "https://www.songkick.com/venues/89103-brass-mug/calendar",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd7mkmg",
-      "buckets": [
-        "florida-metal-scene",
-        "key-festivals"
-      ]
-    },
-    {
-      "id": "86bd5hkqh",
-      "name": "Orgy + Silos @ Whisky a Go Go — West Hollywood, CA — Dec 11 2026",
-      "date": "2026-12-11",
-      "venue": "Whisky a Go Go",
-      "city": "West Hollywood",
-      "state": "CA",
-      "bands": [
-        "Orgy",
-        "Silos"
-      ],
-      "description": "Orgy with Silos, Sophia Mengrosso and Marintha. Doors 6 PM.",
-      "ticketUrl": "https://www.whiskyagogo.com/calendar/",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd5hkqh",
-      "buckets": []
-    },
     {
       "id": "86bcmjv18",
       "name": "Edge of Paradise + Dominum + The Night Flight Orchestra @ Turbinenhalle — Oberhausen, Germany — Dec 12 2026",
@@ -6843,6 +6635,46 @@
       ]
     },
     {
+      "id": "86bd9jryt",
+      "name": "Corrosion of Conformity @ Welcome to Rockville — Daytona Beach, FL — May 6-9 2027",
+      "date": "2027-05-06",
+      "venue": "Welcome to Rockville",
+      "city": "Daytona Beach",
+      "country": "FL — May 6-9 2027",
+      "bands": [
+        "Corrosion of Conformity"
+      ],
+      "description": "Corrosion of Conformity are on the Welcome to Rockville 2027 bill at Daytona International Speedway, May 6 to 9, 2027. Day assignment not yet published. Korn, Bad Omens, Pierce the Veil and blink-182 headline the four days; Crowbar, Clutch, Helmet and Fear Factory are among the…",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd9jryt",
+      "buckets": [
+        "florida-metal-scene",
+        "key-festivals"
+      ]
+    },
+    {
+      "id": "86bd9jryd",
+      "name": "Lacuna Coil @ Welcome to Rockville — Daytona Beach, FL — May 6-9 2027",
+      "date": "2027-05-06",
+      "venue": "Welcome to Rockville",
+      "city": "Daytona Beach",
+      "country": "FL — May 6-9 2027",
+      "bands": [
+        "Lacuna Coil"
+      ],
+      "description": "Lacuna Coil are on the Welcome to Rockville 2027 bill at Daytona International Speedway, May 6 to 9, 2027. Day assignment not yet published. Korn, Bad Omens, Pierce the Veil and blink-182 headline the four days; Judas Priest, Meshuggah, Testament and HANABIE. are also on the…",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd9jryd",
+      "buckets": [
+        "florida-metal-scene",
+        "key-festivals"
+      ]
+    },
+    {
       "id": "86bd65eqn",
       "name": "HANABIE. @ Welcome to Rockville — Daytona Beach, FL — May 6-9 2027",
       "date": "2027-05-06",
@@ -6981,6 +6813,44 @@
       "clickupUrl": "https://app.clickup.com/t/86bd2zpwa",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "86bd9jry7",
+      "name": "Lacuna Coil @ Sonic Temple — Columbus, OH — May 13-16 2027",
+      "date": "2027-05-13",
+      "venue": "Sonic Temple",
+      "city": "Columbus",
+      "country": "OH — May 13-16 2027",
+      "bands": [
+        "Lacuna Coil"
+      ],
+      "description": "Lacuna Coil are on the Sonic Temple Art + Music Festival 2027 bill at Historic Crew Stadium in Columbus, Ohio, May 13 to 16, 2027. Day assignment not yet published. Iron Maiden, blink-182, Korn, Faith No More and Falling in Reverse lead the bill. Lacuna Coil play Welcome to…",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd9jry7",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "86bd9jrxr",
+      "name": "The Warning @ Sonic Temple — Columbus, OH — May 13-16 2027",
+      "date": "2027-05-13",
+      "venue": "Sonic Temple",
+      "city": "Columbus",
+      "country": "OH — May 13-16 2027",
+      "bands": [
+        "The Warning"
+      ],
+      "description": "The Warning are on the Sonic Temple Art + Music Festival 2027 bill at Historic Crew Stadium in Columbus, Ohio, May 13 to 16, 2027. Day assignment not yet published. Iron Maiden, blink-182, Korn, Faith No More and Falling in Reverse lead the bill; HANABIE. and Lacuna Coil are…",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd9jrxr",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -7185,6 +7055,63 @@
       "clickupUrl": "https://app.clickup.com/t/86bd6kkx6",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "86bd9jrz4",
+      "name": "Lacuna Coil @ South of Heaven Open Air — Maastricht, Netherlands — Jun 4-6 2027",
+      "date": "2027-06-04",
+      "venue": "South of Heaven Open Air",
+      "city": "Maastricht",
+      "country": "Netherlands — Jun 4-6 2027",
+      "bands": [
+        "Lacuna Coil"
+      ],
+      "description": "Lacuna Coil are on the South of Heaven Open Air 2027 bill in Maastricht, Netherlands, June 4 to 6, 2027. The festival's lineup page places them on Friday, June 4, with Epica (25th anniversary), Insomnium, Ad Infinitum and Vanaheim. Kreator headline Sunday.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd9jrz4",
+      "buckets": [
+        "key-festivals"
+      ]
+    },
+    {
+      "id": "86bd9jrx5",
+      "name": "Arch Enemy @ Heavy Week-end — Nancy (Maxéville), France — Jun 4-6 2027",
+      "date": "2027-06-04",
+      "venue": "Heavy Week-end",
+      "city": "Nancy (Maxéville)",
+      "country": "France — Jun 4-6 2027",
+      "bands": [
+        "Arch Enemy"
+      ],
+      "description": "Arch Enemy are on the Heavy Week-end 2027 bill in Nancy, France, June 4 to 6, 2027. The festival places them on Friday, June 4, with Helloween and Amon Amarth. Saturday is led by Falling in Reverse; Sunday by Marilyn Manson and Slash featuring Myles Kennedy and the Conspirators.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd9jrx5",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "86bd9jrw9",
+      "name": "Kreator @ South of Heaven Open Air — Maastricht, Netherlands — Jun 4-6 2027",
+      "date": "2027-06-04",
+      "venue": "South of Heaven Open Air",
+      "city": "Maastricht",
+      "country": "Netherlands — Jun 4-6 2027",
+      "bands": [
+        "Kreator"
+      ],
+      "description": "Kreator are on the South of Heaven Open Air 2027 bill in Maastricht, Netherlands, June 4 to 6, 2027. The festival's lineup page places them on Sunday, June 6, alongside Clutch, Nailbomb and Asphyx. Epica and Lacuna Coil play Friday; Children of Bodom and Killswitch Engage play…",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd9jrw9",
+      "buckets": [
+        "key-festivals"
       ]
     },
     {
@@ -7407,6 +7334,25 @@
       ]
     },
     {
+      "id": "86bd9jrw1",
+      "name": "Kreator @ Greenfield Festival — Interlaken, Switzerland — Jun 10-12 2027",
+      "date": "2027-06-10",
+      "venue": "Greenfield Festival",
+      "city": "Interlaken",
+      "country": "Switzerland — Jun 10-12 2027",
+      "bands": [
+        "Kreator"
+      ],
+      "description": "Kreator are on the Greenfield Festival 2027 bill at Flugplatz Interlaken, Switzerland, June 10 to 12, 2027. The band's Summer Krushers 2027 itinerary puts their set on Friday, June 11. Parkway Drive, Evanescence and Billy Talent lead the bill, with Amon Amarth, Lorna Shore and…",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd9jrw1",
+      "buckets": [
+        "key-festivals"
+      ]
+    },
+    {
       "id": "86bcrmhk0",
       "name": "Def Leppard + Goo Goo Dolls @ Benchmark International Arena — Tampa, FL — Jun 13 2027",
       "date": "2027-06-13",
@@ -7425,6 +7371,25 @@
       "clickupUrl": "https://app.clickup.com/t/86bcrmhk0",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "86bd9jrx9",
+      "name": "Arch Enemy @ Z! Live Rock Fest — Zamora, Spain — Jun 17-19 2027",
+      "date": "2027-06-17",
+      "venue": "Z! Live Rock Fest",
+      "city": "Zamora",
+      "country": "Spain — Jun 17-19 2027",
+      "bands": [
+        "Arch Enemy"
+      ],
+      "description": "Arch Enemy were announced on December 11, 2026 as a headliner of Z! Live Rock Fest 2027 in Zamora, Spain, June 17 to 19, 2027, billed as their only Spanish festival show of the year. Their day is not yet set. Amon Amarth and Edguy head the other two days; Stratovarius, Symphony…",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd9jrx9",
+      "buckets": [
+        "key-festivals"
       ]
     },
     {
@@ -7626,6 +7591,44 @@
       "buckets": []
     },
     {
+      "id": "86bd9jrwp",
+      "name": "Scorpions @ Tons of Rock — Oslo, Norway — Jun 23-26 2027",
+      "date": "2027-06-23",
+      "venue": "Tons of Rock",
+      "city": "Oslo",
+      "country": "Norway — Jun 23-26 2027",
+      "bands": [
+        "Scorpions"
+      ],
+      "description": "Scorpions headline Tons of Rock 2027 at Ekebergsletta, Oslo, June 23 to 26, 2027. The festival's day split places them on Saturday, June 26, with Judas Priest, Kreator, Watain and Green Lung. It is the only festival stop on the band's Love, Peace & Rock 'N' Roll 2027 European…",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd9jrwp",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "86bd9jrwe",
+      "name": "Kreator @ Tons of Rock — Oslo, Norway — Jun 23-26 2027",
+      "date": "2027-06-23",
+      "venue": "Tons of Rock",
+      "city": "Oslo",
+      "country": "Norway — Jun 23-26 2027",
+      "bands": [
+        "Kreator"
+      ],
+      "description": "Kreator are on the Tons of Rock 2027 bill at Ekebergsletta, Oslo, June 23 to 26, 2027. The festival's day split places them on Saturday, June 26, with Scorpions, Judas Priest, Watain and Green Lung. Mötley Crüe, Faith No More, Turnstile, Parkway Drive and Judas Priest lead the…",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd9jrwe",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "86bd6kkyf",
       "name": "Paledusk @ Jera On Air — Ysselsteyn, Netherlands — Jun 24-26 2027",
       "date": "2027-06-24",
@@ -7803,6 +7806,25 @@
       ]
     },
     {
+      "id": "86bd9jrwx",
+      "name": "Kreator @ Barcelona Rock Fest — Santa Coloma de Gramenet (Barcelona), Spain — Jul 1-4 2027",
+      "date": "2027-07-01",
+      "venue": "Barcelona Rock Fest",
+      "city": "Santa Coloma de Gramenet (Barcelona)",
+      "country": "Spain — Jul 1-4 2027",
+      "bands": [
+        "Kreator"
+      ],
+      "description": "Kreator are confirmed for Barcelona Rock Fest 2027 at Parc de Can Zam, Santa Coloma de Gramenet, July 1 to 4, 2027, the festival's first four day edition. The band's Summer Krushers 2027 itinerary puts their set on Saturday, July 3, the closing date of the run. Mötley Crüe…",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd9jrwx",
+      "buckets": [
+        "key-festivals"
+      ]
+    },
+    {
       "id": "86bd93y7g",
       "name": "Broken By The Scream @ Rock Imperium Festival — Cartagena, Spain — Jul 1-4 2027",
       "date": "2027-07-01",
@@ -7959,6 +7981,25 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bd6km0g",
+      "buckets": [
+        "key-festivals"
+      ]
+    },
+    {
+      "id": "86bd9jrx1",
+      "name": "Kreator @ Reload Festival — Sulingen, Germany — Aug 12-14 2027",
+      "date": "2027-08-12",
+      "venue": "Reload Festival",
+      "city": "Sulingen",
+      "country": "Germany — Aug 12-14 2027",
+      "bands": [
+        "Kreator"
+      ],
+      "description": "Kreator complete the Reload Festival 2027 headliner trio alongside Electric Callboy and Heaven Shall Burn, August 12 to 14, 2027 in Sulingen, Germany. The festival bills it as Kreator's only German festival show of 2027. Biohazard, Snot, Danko Jones and Sylosis are among the…",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86bd9jrx1",
       "buckets": [
         "key-festivals"
       ]
