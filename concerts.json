@@ -1,109 +1,6 @@
 {
-  "generatedAt": "2026-12-13T07:01:15.288Z",
+  "generatedAt": "2026-12-14T07:01:16.425Z",
   "entries": [
-    {
-      "id": "86bcmjv2v",
-      "name": "Edge of Paradise + Dominum + The Night Flight Orchestra @ Tivoli Vredenburg — Utrecht, Netherlands — Dec 13 2026",
-      "date": "2026-12-13",
-      "venue": "Tivoli Vredenburg",
-      "city": "Utrecht",
-      "country": "Netherlands",
-      "bands": [
-        "Edge of Paradise",
-        "Dominum",
-        "The Night Flight Orchestra"
-      ],
-      "description": "Night Is Calling Tour 2026: Dominum + The Night Flight Orchestra + Edge of Paradise, Utrecht.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bcmjv2v",
-      "buckets": [
-        "japanese-metal"
-      ]
-    },
-    {
-      "id": "86bc4729j",
-      "name": "Brotality @ Will's Pub — Orlando, FL — Dec 13 2026",
-      "date": "2026-12-13",
-      "venue": "Will's Pub",
-      "city": "Orlando",
-      "state": "FL",
-      "bands": [
-        "Brotality"
-      ],
-      "description": "Brotality's Jaws of the Earth U.S. Tour hits Will's Pub in Orlando, the third Florida stop on the run. Tickets via the band: brotality.com.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bc4729j",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bbmteay",
-      "name": "Paralandra + Major Moment @ The Banyan Live — West Palm Beach, FL — Dec 13 2026",
-      "date": "2026-12-13",
-      "venue": "The Banyan Live",
-      "city": "West Palm Beach",
-      "state": "FL",
-      "bands": [
-        "Paralandra",
-        "Major Moment"
-      ],
-      "description": "Bands: Paralandra, Major Moment\nVenue: The Banyan Live, West Palm Beach FL\nDate/time: Sun Dec 13 2026, doors 5 PM / show 5:30 PM · 18+\nTickets: on-sale pending — https://www.etix.com/ticket/p/88535726/paralandra-and-major-moment-west-palm-beach-the-banyan-live",
-      "ticketUrl": "https://www.etix.com/ticket/p/88535726/paralandra-and-major-moment-west-palm-beach-the-banyan-live",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bbmteay",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bd4yf4w",
-      "name": "D.R.I. + Authors of Fate + Swift Knuckle Solution @ Conduit — Winter Park (Orlando), FL — Dec 13 2026",
-      "date": "2026-12-13",
-      "venue": "Conduit",
-      "city": "Winter Park (Orlando)",
-      "state": "FL",
-      "bands": [
-        "D.R.I.",
-        "Authors of Fate",
-        "Swift Knuckle Solution"
-      ],
-      "description": "Crossover-thrash originators D.R.I. hit Conduit with Authors of Fate, Swift Knuckle Solution and more.",
-      "ticketUrl": "https://www.ticketweb.com/event/dri-authors-of-fate-swift-conduit-tickets/14451044",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd4yf4w",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bd5hkrg",
-      "name": "Upon A Burning Body @ Come and Take It Live — Austin, TX — Dec 13 2026",
-      "date": "2026-12-13",
-      "venue": "Come and Take It Live",
-      "city": "Austin",
-      "state": "TX",
-      "bands": [
-        "Upon A Burning Body"
-      ],
-      "description": "Upon A Burning Body (Corpus Christi stop at House of Rock on Dec 11). All ages, show 6 PM.",
-      "ticketUrl": "https://comeandtakeitproductions.com/",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd5hkrg",
-      "buckets": [
-        "interesting-elsewhere"
-      ]
-    },
     {
       "id": "86bd7mkn9",
       "name": "Oof Tatata + Blaze Francisco + Shark in the Water @ Whisky a Go Go — West Hollywood, CA — Dec 14 2026",
@@ -1902,6 +1799,25 @@
       ]
     },
     {
+      "id": "1k61qur9zpw",
+      "name": "Starkill @ The Orpheum — Tampa, FL — Jan 20 2027",
+      "date": "2027-01-21",
+      "venue": "The Orpheum",
+      "city": "Tampa",
+      "state": "FL",
+      "bands": [
+        "Starkill"
+      ],
+      "description": "Chicago melodic death metal outfit Starkill bring their symphonic, guitar heavy attack to The Orpheum on a Wednesday night in January. Support yet to be announced.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qur9zpw",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bd9dr59",
       "name": "King's X @ Culture Room — Fort Lauderdale, FL — Jan 22 2027",
       "date": "2027-01-22",
@@ -2074,6 +1990,26 @@
       "clickupUrl": "https://app.clickup.com/t/86bbu78zn",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qur9zmg",
+      "name": "Everclear @ Culture Room — Fort Lauderdale, FL — Jan 23 2027",
+      "date": "2027-01-23",
+      "venue": "Culture Room",
+      "city": "Fort Lauderdale",
+      "state": "FL",
+      "bands": [
+        "Everclear"
+      ],
+      "description": "Art Alexakis and Everclear land at Culture Room the night after King's X plays the same room, part of a short Florida run that also touches Destin and Orlando. Special guests to be announced, and the venue is donating $1 per ticket to MusiCares. Doors 7:30pm. Source: Culture…",
+      "ticketUrl": "https://www.cultureroom.net/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qur9zmg",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -4538,6 +4474,29 @@
       ]
     },
     {
+      "id": "1k61qur9zmd",
+      "name": "Gorilla Biscuits + Terror + Negative Approach + Lose Sight + Step 2 This @ The Abbey — Orlando, FL — Mar 13 2027",
+      "date": "2027-03-13",
+      "venue": "The Abbey",
+      "city": "Orlando",
+      "state": "FL",
+      "bands": [
+        "Gorilla Biscuits",
+        "Terror",
+        "Negative Approach",
+        "Lose Sight",
+        "Step 2 This"
+      ],
+      "description": "New York hardcore originators Gorilla Biscuits and Terror bring their co-headlining 2027 run into Florida, opening a three night swing through the state at The Abbey. Detroit legends Negative Approach, Lose Sight and Step 2 This round out the bill.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qur9zmd",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bd4yf41",
       "name": "Dying Fetus + Cryptopsy @ Conduit — Winter Park (Orlando), FL — Mar 13 2027",
       "date": "2027-03-13",
@@ -4639,6 +4598,29 @@
       ]
     },
     {
+      "id": "1k61qur9zme",
+      "name": "Gorilla Biscuits + Terror + Negative Approach + Lose Sight + Step 2 This @ Lincoln's Beard Brewing — Miami, FL — Mar 14 2027",
+      "date": "2027-03-14",
+      "venue": "Lincoln's Beard Brewing",
+      "city": "Miami",
+      "state": "FL",
+      "bands": [
+        "Gorilla Biscuits",
+        "Terror",
+        "Negative Approach",
+        "Lose Sight",
+        "Step 2 This"
+      ],
+      "description": "Gorilla Biscuits and Terror hit Miami on night two of their Florida swing, a classic hardcore double bill in a brewery room. Negative Approach, Lose Sight and Step 2 This support.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qur9zme",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bd4yf4e",
       "name": "Dying Fetus + Cryptopsy @ The Orpheum — Tampa, FL — Mar 14 2027",
       "date": "2027-03-14",
@@ -4678,6 +4660,29 @@
       "clickupUrl": "https://app.clickup.com/t/86bd4yf9r",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qur9zmf",
+      "name": "Gorilla Biscuits + Terror + Negative Approach + Lose Sight + Step 2 This @ The Albatross — Jacksonville, FL — Mar 15 2027",
+      "date": "2027-03-15",
+      "venue": "The Albatross",
+      "city": "Jacksonville",
+      "state": "FL",
+      "bands": [
+        "Gorilla Biscuits",
+        "Terror",
+        "Negative Approach",
+        "Lose Sight",
+        "Step 2 This"
+      ],
+      "description": "Gorilla Biscuits and Terror close their Florida run at The Albatross (formerly Underbelly) before heading up the East Coast. Negative Approach, Lose Sight and Step 2 This support.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qur9zmf",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
