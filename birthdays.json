@@ -1,17 +1,6 @@
 {
-  "generatedAt": "2026-12-14T07:01:16.425Z",
+  "generatedAt": "2026-12-15T07:01:19.420Z",
   "entries": [
-    {
-      "id": "86bard4vw",
-      "name": "Akane Birthday BAND-MAID",
-      "person": "Akane",
-      "affiliation": "BAND-MAID",
-      "rawDate": "2026-12-14",
-      "month": 12,
-      "day": 14,
-      "description": "RECURRING ANNUAL — December 14\n\nBand & role: BAND-MAID — drums (leader)\nCountry of origin: Japan\nBorn: December 14, 1990\nSource: Kpop Profiles, Famous Birthdays, Wikipedia",
-      "clickupUrl": "https://app.clickup.com/t/86bard4vw"
-    },
     {
       "id": "86baazewm",
       "name": "Suzuka Nakamoto Birthday BABYMETAL",
@@ -583,6 +572,17 @@
       "description": "RECURRING ANNUAL — December 3 · ⚠️ DECEASED — do NOT send a happy-birthday greeting; commemorative/tribute content only.\n\nFull name: John Michael Osbourne\nStage name: Ozzy Osbourne (\"Prince of Darkness\")\nBand & role: Black Sabbath — lead vocals; solo artist\nCountry of origin: England (UK)\nGreeting language: English\nLast known interaction with Kevin/TMC: None recorded\nSource: Wikipedia (Ozzy Osbourne) — DOB Dec 3, 1948. DECEASED — flagged per Kevin's instruction.",
       "status": "DECEASED",
       "clickupUrl": "https://app.clickup.com/t/86baazexb"
+    },
+    {
+      "id": "86bard4vw",
+      "name": "Akane Birthday BAND-MAID",
+      "person": "Akane",
+      "affiliation": "BAND-MAID",
+      "rawDate": "2026-12-14",
+      "month": 12,
+      "day": 14,
+      "description": "RECURRING ANNUAL — December 14\n\nBand & role: BAND-MAID — drums (leader)\nCountry of origin: Japan\nBorn: December 14, 1990\nSource: Kpop Profiles, Famous Birthdays, Wikipedia",
+      "clickupUrl": "https://app.clickup.com/t/86bard4vw"
     },
     {
       "id": "86bba6j59",
