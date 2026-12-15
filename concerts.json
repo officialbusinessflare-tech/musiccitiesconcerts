@@ -1,48 +1,6 @@
 {
-  "generatedAt": "2026-12-14T07:01:16.425Z",
+  "generatedAt": "2026-12-15T07:01:19.420Z",
   "entries": [
-    {
-      "id": "86bd7mkn9",
-      "name": "Oof Tatata + Blaze Francisco + Shark in the Water @ Whisky a Go Go — West Hollywood, CA — Dec 14 2026",
-      "date": "2026-12-14",
-      "venue": "Whisky a Go Go",
-      "city": "West Hollywood",
-      "state": "CA",
-      "bands": [
-        "Oof Tatata",
-        "Blaze Francisco",
-        "Shark in the Water"
-      ],
-      "description": "Oof Tatata, featuring Jason Momoa, with Blaze Francisco, Shark in the Water and Tom Ciurczak.",
-      "ticketUrl": "https://www.ticketweb.com/event/oof-tatata-featuring-jason-momoa-whisky-a-go-go-tickets/14427224",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd7mkn9",
-      "buckets": [
-        "interesting-elsewhere"
-      ]
-    },
-    {
-      "id": "86bd5hkrh",
-      "name": "The Bunny The Bear @ Come and Take It Live — Austin, TX — Dec 14 2026",
-      "date": "2026-12-14",
-      "venue": "Come and Take It Live",
-      "city": "Austin",
-      "state": "TX",
-      "bands": [
-        "The Bunny The Bear"
-      ],
-      "description": "The Bunny The Bear. All ages, show 7 PM.",
-      "ticketUrl": "https://comeandtakeitproductions.com/",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd5hkrh",
-      "buckets": [
-        "interesting-elsewhere"
-      ]
-    },
     {
       "id": "86bcmjv59",
       "name": "Edge of Paradise + Dominum + The Night Flight Orchestra @ SO36 — Berlin, Germany — Dec 15 2026",
@@ -471,6 +429,27 @@
       "buckets": []
     },
     {
+      "id": "1k61qura1b5",
+      "name": "Helen 55 + Twin Rova + Doolittle @ Conduit — Winter Park (Orlando), FL — Dec 18 2026",
+      "date": "2026-12-18",
+      "venue": "Conduit",
+      "city": "Winter Park (Orlando)",
+      "state": "FL",
+      "bands": [
+        "Helen 55",
+        "Twin Rova",
+        "Doolittle"
+      ],
+      "description": "Helen 55, Twin Rova and Doolittle close out the week at Conduit. All ages.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qura1b5",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bcmjvbc",
       "name": "Edge of Paradise + Dominum + The Night Flight Orchestra @ Backstage — Munich, Germany — Dec 19 2026",
       "date": "2026-12-19",
@@ -738,6 +717,27 @@
       ]
     },
     {
+      "id": "1k61qura1b1",
+      "name": "Czargard + Achroite + Iron Buddha @ Tenth Level Tavern — Oakland Park, FL — Dec 26 2026",
+      "date": "2026-12-26",
+      "venue": "Tenth Level Tavern",
+      "city": "Oakland Park",
+      "state": "FL",
+      "bands": [
+        "Czargard",
+        "Achroite",
+        "Iron Buddha"
+      ],
+      "description": "Czargard celebrate a new single with a hometown release show, with South Florida's Achroite and Iron Buddha rounding out a night of original metal in Oakland Park. Free entry with purchase of one drink.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qura1b1",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "86bd43q1q",
       "name": "A Very Metal Christmas @ Culture Room — Fort Lauderdale, FL — Dec 26 2026",
       "date": "2026-12-26",
@@ -850,6 +850,27 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bcrmhe8",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qura1b6",
+      "name": "Concealer + xcalderax + Covenant @ Conduit — Winter Park (Orlando), FL — Dec 29 2026",
+      "date": "2026-12-29",
+      "venue": "Conduit",
+      "city": "Winter Park (Orlando)",
+      "state": "FL",
+      "bands": [
+        "Concealer",
+        "xcalderax",
+        "Covenant"
+      ],
+      "description": "The 4th Annual End of Year Showcase: Concealer, xcalderax, Covenant, Faith, False Alarm, fingerswoventogether, Helvetica and Lifechord send the year out loud.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qura1b6",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -1012,6 +1033,28 @@
       ]
     },
     {
+      "id": "1k61qura1b3",
+      "name": "Evershock + The Lab + VVilhelm + The Qu @ Churchill's Pub — Miami, FL — Jan 3 2027",
+      "date": "2027-01-03",
+      "venue": "Churchill's Pub",
+      "city": "Miami",
+      "state": "FL",
+      "bands": [
+        "Evershock",
+        "The Lab",
+        "VVilhelm",
+        "The Qu"
+      ],
+      "description": "Florida rockers Evershock share a Sunday night bill with The Lab, VVilhelm and The Qu at Churchill's.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qura1b3",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bbu78n7",
       "name": "Bachman-Turner Overdrive @ Hard Rock Live — Orlando, FL — Jan 7 2027",
       "date": "2027-01-07",
@@ -1090,6 +1133,27 @@
       "buckets": [
         "florida-metal-scene",
         "key-festivals"
+      ]
+    },
+    {
+      "id": "1k61qura1b7",
+      "name": "Magi + Stonegrey + 789s @ Conduit — Winter Park (Orlando), FL — Jan 8 2027",
+      "date": "2027-01-08",
+      "venue": "Conduit",
+      "city": "Winter Park (Orlando)",
+      "state": "FL",
+      "bands": [
+        "Magi",
+        "Stonegrey",
+        "789s"
+      ],
+      "description": "Orlando's Magi celebrate their new EP with a release show, joined by Stonegrey and 789s.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qura1b7",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -1274,6 +1338,26 @@
       ]
     },
     {
+      "id": "1k61qura1b8",
+      "name": "Gorgatron + Plague Master @ Conduit — Winter Park (Orlando), FL — Jan 10 2027",
+      "date": "2027-01-10",
+      "venue": "Conduit",
+      "city": "Winter Park (Orlando)",
+      "state": "FL",
+      "bands": [
+        "Gorgatron",
+        "Plague Master"
+      ],
+      "description": "Death metal Sunday: Gorgatron and Plague Master, with more to be announced.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qura1b8",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bd5hkrk",
       "name": "Smile Empty Soul @ Come and Take It Live — Austin, TX — Jan 10 2027",
       "date": "2027-01-10",
@@ -1410,6 +1494,27 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bc1d5v7",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qura1b2",
+      "name": "Mountain Fog + Apoxupon + The Lady Victoria @ Churchill's Pub — Miami, FL — Jan 14 2027",
+      "date": "2027-01-14",
+      "venue": "Churchill's Pub",
+      "city": "Miami",
+      "state": "FL",
+      "bands": [
+        "Mountain Fog",
+        "Apoxupon",
+        "The Lady Victoria"
+      ],
+      "description": "Fortress Relics and Primal Magick, a pre FL Dungeon Fest night presented by Minotaur Booking and Texas Dungeon Siege. Glasgow's Mountain Fog, Austin's Apoxupon and Gainesville's The Lady Victoria headline, with local support from Nefarious Grime, Obelisk, Count Diefenbach,…",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qura1b2",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -3488,6 +3593,28 @@
       ]
     },
     {
+      "id": "1k61qura1ba",
+      "name": "Chamber + Rosasharin + Dream Fatigue + Retina @ Conduit — Winter Park (Orlando), FL — Feb 20 2027",
+      "date": "2027-02-20",
+      "venue": "Conduit",
+      "city": "Winter Park (Orlando)",
+      "state": "FL",
+      "bands": [
+        "Chamber",
+        "Rosasharin",
+        "Dream Fatigue",
+        "Retina"
+      ],
+      "description": "Nashville's Chamber bring their chaotic metallic hardcore to Winter Park with Rosasharin, Dream Fatigue and Retina. All ages.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qura1ba",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bd6xtag",
       "name": "The Fixx @ Culture Room — Fort Lauderdale, FL — Feb 19 2027",
       "date": "2027-02-20",
@@ -4392,6 +4519,68 @@
       ]
     },
     {
+      "id": "1k61qura1bc",
+      "name": "Siaynoq @ Conduit — Winter Park (Orlando), FL — Mar 12 2027",
+      "date": "2027-03-12",
+      "venue": "Conduit",
+      "city": "Winter Park (Orlando)",
+      "state": "FL",
+      "bands": [
+        "Siaynoq"
+      ],
+      "description": "Siaynoq live in Orlando.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qura1bc",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qura0vc",
+      "name": "JILUKA + The Last Ten Seconds of Life + Traitors @ Brooklyn Monarch — Brooklyn, NY — Mar 12 2027",
+      "date": "2027-03-12",
+      "venue": "Brooklyn Monarch",
+      "city": "Brooklyn",
+      "state": "NY",
+      "bands": [
+        "JILUKA",
+        "The Last Ten Seconds of Life",
+        "Traitors"
+      ],
+      "description": "Opening night of JILUKA's HAXARD North American tour, 12 dates from Brooklyn to Orlando in March 2027. The Japanese electro goth metalcore band bring deathcore support from The Last Ten Seconds of Life and Traitors. Florida stops follow in Pensacola, Tampa and Orlando.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qura0vc",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qura0v9",
+      "name": "Bulldozer + Abysmal Lord + Undercrypt + Inscribed @ Churchill's Pub — Miami, FL — Mar 12 2027",
+      "date": "2027-03-12",
+      "venue": "Churchill's Pub",
+      "city": "Miami",
+      "state": "FL",
+      "bands": [
+        "Bulldozer",
+        "Abysmal Lord",
+        "Undercrypt",
+        "Inscribed"
+      ],
+      "description": "Italian blackened speed metal originators Bulldozer, Roadrunner veterans out of Milan since 1980, play their first ever Florida shows on the Fallen Angel Tour 2027. Miami gets the opener at Churchill's with Abysmal Lord, Undercrypt and Inscribed.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qura0v9",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bd7mkp2",
       "name": "Leatherwolf + Prima Donna Rising + Rolling Blackout @ Whisky a Go Go — West Hollywood, CA — Mar 12 2027",
       "date": "2027-03-12",
@@ -4471,6 +4660,27 @@
       "clickupUrl": "https://app.clickup.com/t/86bbu78nr",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qura0vd",
+      "name": "JILUKA + The Last Ten Seconds of Life + Traitors @ Palladium (Upstairs) — Worcester, MA — Mar 13 2027",
+      "date": "2027-03-13",
+      "venue": "Palladium (Upstairs)",
+      "city": "Worcester",
+      "state": "MA",
+      "bands": [
+        "JILUKA",
+        "The Last Ten Seconds of Life",
+        "Traitors"
+      ],
+      "description": "JILUKA's HAXARD world tour, North American leg, night two in Worcester with The Last Ten Seconds of Life and Traitors.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qura0vd",
+      "buckets": [
+        "japanese-metal"
       ]
     },
     {
@@ -4593,6 +4803,47 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bbu78jr",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qura0ve",
+      "name": "JILUKA + The Last Ten Seconds of Life + Traitors @ Café Campus — Montreal, QC — Mar 14 2027",
+      "date": "2027-03-14",
+      "venue": "Café Campus",
+      "city": "Montreal",
+      "state": "QC",
+      "bands": [
+        "JILUKA",
+        "The Last Ten Seconds of Life",
+        "Traitors"
+      ],
+      "description": "JILUKA's HAXARD world tour crosses into Canada for a Montreal night with The Last Ten Seconds of Life and Traitors.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qura0ve",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qura0va",
+      "name": "Bulldozer + Abysmal Lord @ Conduit — Winter Park (Orlando), FL — Mar 14 2027",
+      "date": "2027-03-14",
+      "venue": "Conduit",
+      "city": "Winter Park (Orlando)",
+      "state": "FL",
+      "bands": [
+        "Bulldozer",
+        "Abysmal Lord"
+      ],
+      "description": "Milan's Bulldozer, the Italian speed metal pioneers who fused early black metal rasp with breakneck riffs on Roadrunner in the 1980s, bring the Fallen Angel Tour 2027 to Winter Park. Abysmal Lord and more support. Their first Florida run ever.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qura0va",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -4731,6 +4982,27 @@
       ]
     },
     {
+      "id": "1k61qura0vf",
+      "name": "JILUKA + The Last Ten Seconds of Life + Traitors @ Lee's Palace — Toronto, ON — Mar 16 2027",
+      "date": "2027-03-16",
+      "venue": "Lee's Palace",
+      "city": "Toronto",
+      "state": "ON",
+      "bands": [
+        "JILUKA",
+        "The Last Ten Seconds of Life",
+        "Traitors"
+      ],
+      "description": "JILUKA's HAXARD world tour hits Toronto with The Last Ten Seconds of Life and Traitors.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qura0vf",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "86bd4yf9v",
       "name": "Týr + Dynazty + Dominum + Edge of Paradise @ Reggies — Chicago, IL — Mar 16 2027",
       "date": "2027-03-16",
@@ -4748,6 +5020,27 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bd4yf9v",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qura0vg",
+      "name": "JILUKA + The Last Ten Seconds of Life + Traitors @ The Sanctuary — Detroit, MI — Mar 17 2027",
+      "date": "2027-03-17",
+      "venue": "The Sanctuary",
+      "city": "Detroit",
+      "state": "MI",
+      "bands": [
+        "JILUKA",
+        "The Last Ten Seconds of Life",
+        "Traitors"
+      ],
+      "description": "JILUKA's HAXARD world tour swings into the Midwest with a Detroit night alongside The Last Ten Seconds of Life and Traitors.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qura0vg",
       "buckets": [
         "japanese-metal"
       ]
@@ -4786,6 +5079,27 @@
       "clickupUrl": "https://app.clickup.com/t/86bbmted9",
       "buckets": [
         "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qura0vh",
+      "name": "JILUKA + The Last Ten Seconds of Life + Traitors @ WC Social Club — West Chicago, IL — Mar 18 2027",
+      "date": "2027-03-18",
+      "venue": "WC Social Club",
+      "city": "West Chicago",
+      "state": "IL",
+      "bands": [
+        "JILUKA",
+        "The Last Ten Seconds of Life",
+        "Traitors"
+      ],
+      "description": "JILUKA's HAXARD world tour plays the Chicago area with The Last Ten Seconds of Life and Traitors.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qura0vh",
+      "buckets": [
+        "japanese-metal"
       ]
     },
     {
@@ -4874,6 +5188,48 @@
       ]
     },
     {
+      "id": "1k61qura0vj",
+      "name": "JILUKA + The Last Ten Seconds of Life + Traitors @ The Masquerade (Heaven) — Atlanta, GA — Mar 20 2027",
+      "date": "2027-03-20",
+      "venue": "The Masquerade (Heaven)",
+      "city": "Atlanta",
+      "state": "GA",
+      "bands": [
+        "JILUKA",
+        "The Last Ten Seconds of Life",
+        "Traitors"
+      ],
+      "description": "JILUKA's HAXARD world tour heads south to Atlanta with The Last Ten Seconds of Life and Traitors.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qura0vj",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qura0vk",
+      "name": "JILUKA + The Last Ten Seconds of Life + Traitors @ Eastside Bowl — Nashville, TN — Mar 21 2027",
+      "date": "2027-03-21",
+      "venue": "Eastside Bowl",
+      "city": "Nashville",
+      "state": "TN",
+      "bands": [
+        "JILUKA",
+        "The Last Ten Seconds of Life",
+        "Traitors"
+      ],
+      "description": "JILUKA's HAXARD world tour plays Nashville with The Last Ten Seconds of Life and Traitors.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qura0vk",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "86bd7mkx8",
       "name": "Sally @ Shinjuku MARZ — Tokyo, Japan — Mar 21 2027",
       "date": "2027-03-21",
@@ -4933,6 +5289,27 @@
       ]
     },
     {
+      "id": "1k61qura0vm",
+      "name": "JILUKA + The Last Ten Seconds of Life + Traitors @ Workplay Theatre — Birmingham, AL — Mar 23 2027",
+      "date": "2027-03-23",
+      "venue": "Workplay Theatre",
+      "city": "Birmingham",
+      "state": "AL",
+      "bands": [
+        "JILUKA",
+        "The Last Ten Seconds of Life",
+        "Traitors"
+      ],
+      "description": "JILUKA's HAXARD world tour stops in Birmingham with The Last Ten Seconds of Life and Traitors, the last night before the Florida swing.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qura0vm",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "86bd4yfa0",
       "name": "Týr + Dynazty + Dominum + Edge of Paradise @ Rickshaw Theatre — Vancouver, BC — Mar 23 2027",
       "date": "2027-03-23",
@@ -4971,6 +5348,27 @@
       "clickupUrl": "https://app.clickup.com/t/86bd8kanc",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qura0v8",
+      "name": "JILUKA + The Last Ten Seconds of Life + Traitors @ Vinyl Music Hall — Pensacola, FL — Mar 24 2027",
+      "date": "2027-03-24",
+      "venue": "Vinyl Music Hall",
+      "city": "Pensacola",
+      "state": "FL",
+      "bands": [
+        "JILUKA",
+        "The Last Ten Seconds of Life",
+        "Traitors"
+      ],
+      "description": "JILUKA open their Florida swing in the Panhandle. The Japanese electro goth metalcore band's HAXARD world tour hits Pensacola with The Last Ten Seconds of Life and Traitors in support, ahead of Tampa and Orlando.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qura0v8",
+      "buckets": [
+        "japanese-metal"
       ]
     },
     {
@@ -5177,6 +5575,28 @@
       ]
     },
     {
+      "id": "1k61qura0v6",
+      "name": "JILUKA + The Last Ten Seconds of Life + Traitors @ The Orpheum — Tampa, FL — Mar 26 2027",
+      "date": "2027-03-26",
+      "venue": "The Orpheum",
+      "city": "Tampa",
+      "state": "FL",
+      "bands": [
+        "JILUKA",
+        "The Last Ten Seconds of Life",
+        "Traitors"
+      ],
+      "description": "Japanese electro goth metalcore outfit JILUKA bring the HAXARD world tour to Tampa, the second of three Florida nights on their 12 date North American run. Pennsylvania deathcore crew The Last Ten Seconds of Life and Traitors support. A watch list band landing at a home venue.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qura0v6",
+      "buckets": [
+        "florida-metal-scene",
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "86bd7mkvp",
       "name": "Stephen Pearcy + Hellbourne + The Intemperate Sons @ Whisky a Go Go — West Hollywood, CA — Mar 26 2027",
       "date": "2027-03-26",
@@ -5257,6 +5677,28 @@
       "clickupUrl": "https://app.clickup.com/t/86bd55pru",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qura0v7",
+      "name": "JILUKA + The Last Ten Seconds of Life + Traitors @ The Abbey — Orlando, FL — Mar 27 2027",
+      "date": "2027-03-27",
+      "venue": "The Abbey",
+      "city": "Orlando",
+      "state": "FL",
+      "bands": [
+        "JILUKA",
+        "The Last Ten Seconds of Life",
+        "Traitors"
+      ],
+      "description": "Closing night of JILUKA's HAXARD North American tour. The Japanese electro goth metalcore band wrap the 12 date run in Orlando, with deathcore support from The Last Ten Seconds of Life and Traitors.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qura0v7",
+      "buckets": [
+        "florida-metal-scene",
+        "japanese-metal"
       ]
     },
     {
