@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T16:40:00.000Z",
+  "generatedAt": "2026-12-16T16:45:00.000Z",
   "labels": [
     {
       "id": "napalm",
@@ -78,9 +78,67 @@
     {
       "id": "sonymusicjapan",
       "name": "Sony Music Japan"
+    },
+    {
+      "id": "metropolis",
+      "name": "Metropolis Records",
+      "url": "https://www.metropolis-records.com"
     }
   ],
   "entries": [
+    {
+      "kind": "send",
+      "date": "2026-12-16",
+      "label": "napalm",
+      "artist": "SERENITY",
+      "headline": "Austrian symphonic metal band releases new single \"Lucretia's Fall\" with official video. New album Melancholia out February 12, 2027, with a 20th anniversary tour starting in February.",
+      "type": "Single",
+      "releaseDate": "2027-02-12"
+    },
+    {
+      "kind": "send",
+      "date": "2026-12-16",
+      "label": "napalm",
+      "artist": "KNIFE",
+      "headline": "German speed metallers release third single \"Teeth Of The Devil\" with official video. New album Into Your Nightmare out December 18, 2026.",
+      "type": "Single",
+      "releaseDate": "2026-12-18"
+    },
+    {
+      "kind": "send",
+      "date": "2026-12-15",
+      "label": "napalm",
+      "artist": "KORPIKLAANI",
+      "headline": "Finnish folk metal band reveals the Kaarne tracklist and announces album release shows plus a 2027 US tour. Album out April 2, 2027.",
+      "type": "Tour",
+      "releaseDate": "2027-04-02"
+    },
+    {
+      "kind": "send",
+      "date": "2026-12-15",
+      "label": "napalm",
+      "artist": "THUNDERMOTHER",
+      "headline": "Swedish hard rock band shares third single \"The Wet Blues\" with lyric video. New album Mothers of Thunder out February 5, 2027.",
+      "type": "Single",
+      "releaseDate": "2027-02-05"
+    },
+    {
+      "kind": "send",
+      "date": "2026-12-15",
+      "label": "napalm",
+      "artist": "AS I LAY DYING",
+      "headline": "Metalcore pioneers release new single \"Relentless\" with official video. Self-titled album out February 5, 2027.",
+      "type": "Single",
+      "releaseDate": "2027-02-05"
+    },
+    {
+      "kind": "send",
+      "date": "2026-12-14",
+      "label": "metropolis",
+      "artist": "MAKES MY BLOOD DANCE",
+      "headline": "New York disco-metal provocateurs announce a 2027 US and UK tour trilogy, with Florida stops in Panama City, Bradenton, Sarasota, Tampa, Sanford and Jacksonville in January.",
+      "type": "Tour"
+    },
     {
       "kind": "send",
       "date": "2026-12-09",
