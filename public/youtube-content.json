@@ -1,13 +1,47 @@
 {
-  "fetchedAt": "2026-12-16T07:01:29.102Z",
+  "fetchedAt": "2026-12-17T07:01:27.603Z",
   "channels": {
     "tmc": {
       "handle": "@themusiccitiespodcast",
       "channelId": "UCAvi7dTuTLh9RWp55ikyglg",
       "title": "The Music Cities ",
       "subscriberCount": 160000,
-      "videoCount": 374,
+      "videoCount": 375,
       "recentLongform": [
+        {
+          "id": "E41M0ML9lsU",
+          "title": "Why We're so Quiet this Week",
+          "publishedAt": "2026-12-16T20:55:18Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/E41M0ML9lsU/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/E41M0ML9lsU/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/E41M0ML9lsU/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/E41M0ML9lsU/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/E41M0ML9lsU/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "duration": "PT1M46S",
+          "durationSeconds": 106
+        },
         {
           "id": "bYfT528Cgc0",
           "title": "Mayto.: Guitar is my Life | Part 2 | Mayto. 自分の音を求めて 後編",
@@ -352,40 +386,6 @@
           },
           "duration": "PT20M26S",
           "durationSeconds": 1226
-        },
-        {
-          "id": "Z1SIPa4mFpU",
-          "title": "The Music Cities Store Is Open on YouTube!",
-          "publishedAt": "2026-11-27T20:09:18Z",
-          "thumbnails": {
-            "default": {
-              "url": "https://i.ytimg.com/vi/Z1SIPa4mFpU/default.jpg",
-              "width": 120,
-              "height": 90
-            },
-            "medium": {
-              "url": "https://i.ytimg.com/vi/Z1SIPa4mFpU/mqdefault.jpg",
-              "width": 320,
-              "height": 180
-            },
-            "high": {
-              "url": "https://i.ytimg.com/vi/Z1SIPa4mFpU/hqdefault.jpg",
-              "width": 480,
-              "height": 360
-            },
-            "standard": {
-              "url": "https://i.ytimg.com/vi/Z1SIPa4mFpU/sddefault.jpg",
-              "width": 640,
-              "height": 480
-            },
-            "maxres": {
-              "url": "https://i.ytimg.com/vi/Z1SIPa4mFpU/maxresdefault.jpg",
-              "width": 1280,
-              "height": 720
-            }
-          },
-          "duration": "PT1M25S",
-          "durationSeconds": 85
         }
       ],
       "recentShorts": [
