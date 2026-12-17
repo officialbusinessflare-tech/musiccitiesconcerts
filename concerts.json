@@ -1,110 +1,6 @@
 {
-  "generatedAt": "2026-12-16T07:01:19.821Z",
+  "generatedAt": "2026-12-17T07:01:19.335Z",
   "entries": [
-    {
-      "id": "86bcmjv7m",
-      "name": "Edge of Paradise + Dominum + The Night Flight Orchestra @ Capitol — Hanover, Germany — Dec 16 2026",
-      "date": "2026-12-16",
-      "venue": "Capitol",
-      "city": "Hanover",
-      "country": "Germany",
-      "bands": [
-        "Edge of Paradise",
-        "Dominum",
-        "The Night Flight Orchestra"
-      ],
-      "description": "Night Is Calling Tour 2026: Dominum + The Night Flight Orchestra + Edge of Paradise, Hanover.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bcmjv7m",
-      "buckets": [
-        "japanese-metal"
-      ]
-    },
-    {
-      "id": "86bd2zpuf",
-      "name": "Distant + Heavy//Hitter + Squelching @ The Abbey — Orlando, FL — Dec 17 2026",
-      "date": "2026-12-16",
-      "venue": "The Abbey",
-      "city": "Orlando",
-      "state": "FL",
-      "bands": [
-        "Distant",
-        "Heavy",
-        "Hitter",
-        "Squelching"
-      ],
-      "description": "Distant's \"Into Despair\" tour closes its headline routing at The Abbey in Orlando, the night after Jacksonville and the night before the band's support slot on Bodysnatcher's Christmas Vacation show in Tampa. Three Florida nights in a row for one of deathcore's heaviest.",
-      "ticketUrl": "https://lambgoat.com/news/54401/distant-announce-us-tour-with-heavyhitter-katywentmissing-torn-open-and-squelching/",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd2zpuf",
-      "buckets": [
-        "florida-metal-scene",
-        "japanese-metal"
-      ]
-    },
-    {
-      "id": "86bd5hkrj",
-      "name": "Taken By Tides @ Come and Take It Live — Austin, TX — Dec 16 2026",
-      "date": "2026-12-16",
-      "venue": "Come and Take It Live",
-      "city": "Austin",
-      "state": "TX",
-      "bands": [
-        "Taken By Tides"
-      ],
-      "description": "Taken By Tides — Ghost Vibrations Tour. All ages, show 6 PM.",
-      "ticketUrl": "https://comeandtakeitproductions.com/",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd5hkrj",
-      "buckets": [
-        "interesting-elsewhere"
-      ]
-    },
-    {
-      "id": "86bd5hkqm",
-      "name": "Eyes Set To Kill + Sicksense + Twist It @ Whisky a Go Go — West Hollywood, CA — Dec 16 2026",
-      "date": "2026-12-16",
-      "venue": "Whisky a Go Go",
-      "city": "West Hollywood",
-      "state": "CA",
-      "bands": [
-        "Eyes Set To Kill",
-        "Sicksense",
-        "Twist It"
-      ],
-      "description": "Eyes Set To Kill with Sicksense, Twist It, This Foul Play, Silvercel, These Severed Hands and The High Priestess. Doors 6 PM.",
-      "ticketUrl": "https://www.whiskyagogo.com/calendar/",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd5hkqm",
-      "buckets": []
-    },
-    {
-      "id": "86bb9w5n1",
-      "name": "ZILQY @ Zepp Shinjuku — Tokyo, Japan — Dec 16 2026",
-      "date": "2026-12-16",
-      "venue": "Zepp Shinjuku",
-      "city": "Tokyo",
-      "country": "Japan",
-      "bands": [
-        "ZILQY"
-      ],
-      "description": "ZILQY — Birth of Riot tour finale. Zepp Shinjuku in Tokyo, Japan. Show date: Dec 16 2026.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bb9w5n1",
-      "buckets": [
-        "japanese-metal"
-      ]
-    },
     {
       "id": "86bd325h6",
       "name": "Trailer + AS-33 + SOL @ Churchill's Pub — Miami, FL — Dec 17 2026",
@@ -243,6 +139,23 @@
       "clickupUrl": "https://app.clickup.com/t/86bcmjv9k",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurb5m3",
+      "name": "📀 KNIFE — Into Your Nightmare — RELEASE — Dec 18 2026",
+      "date": "2026-12-18",
+      "venue": "Into Your Nightmare — RELEASE",
+      "bands": [
+        "KNIFE"
+      ],
+      "description": "German speed metal crew KNIFE drop new album Into Your Nightmare on Napalm Records this Friday, December 18, with third single and video \"Teeth Of The Devil\" out ahead of it.",
+      "priority": "normal",
+      "isRelease": true,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurb5m3",
+      "buckets": [
+        "album-releases"
       ]
     },
     {
@@ -3031,6 +2944,24 @@
       ]
     },
     {
+      "id": "1k61qurb5m1",
+      "name": "📀 SERENITY — Melancholia — RELEASE — Feb 12 2027",
+      "date": "2027-02-12",
+      "venue": "Melancholia — RELEASE",
+      "bands": [
+        "SERENITY"
+      ],
+      "description": "Austrian symphonic metal torchbearers SERENITY set new album Melancholia for February 12, 2027 on Napalm Records, previewed by the new single and video \"Lucretia's Fall\".",
+      "priority": "normal",
+      "isRelease": true,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurb5m1",
+      "buckets": [
+        "interesting-elsewhere",
+        "album-releases"
+      ]
+    },
+    {
       "id": "86bd8y9k8",
       "name": "Night Ranger @ Lillian S. Wells Hall at The Parker — Fort Lauderdale, FL — Feb 12 2027",
       "date": "2027-02-12",
@@ -3287,6 +3218,25 @@
       ]
     },
     {
+      "id": "1k61qurb5gz",
+      "name": "The Lemonheads @ Jack Rabbits — Jacksonville, FL — Feb 15 2027",
+      "date": "2027-02-15",
+      "venue": "Jack Rabbits",
+      "city": "Jacksonville",
+      "state": "FL",
+      "bands": [
+        "The Lemonheads"
+      ],
+      "description": "The Lemonheads open their Florida run at Jack Rabbits on The Love Chant Tour, the first US swing behind their 2025 comeback album.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurb5gz",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bbvpdyr",
       "name": "SiM @ Mon Madrid — Madrid, Spain — Feb 15 2027",
       "date": "2027-02-15",
@@ -3347,6 +3297,25 @@
       ]
     },
     {
+      "id": "1k61qurb5gr",
+      "name": "The Lemonheads @ Las Rosas — Miami, FL — Feb 17 2027",
+      "date": "2027-02-17",
+      "venue": "Las Rosas",
+      "city": "Miami",
+      "state": "FL",
+      "bands": [
+        "The Lemonheads"
+      ],
+      "description": "Evan Dando brings The Lemonheads to the back room at Las Rosas in Allapattah on the US leg of The Love Chant Tour, backing Love Chant, the band's first album of original material in nearly two decades. Part of a four night Florida swing with Jacksonville, Tampa and Orlando.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurb5gr",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bd7mkwd",
       "name": "Beast In Black + Gloryhammer @ Come and Take It Live — Austin, TX — Feb 17 2027",
       "date": "2027-02-17",
@@ -3368,6 +3337,25 @@
       ]
     },
     {
+      "id": "1k61qurb5gu",
+      "name": "The Lemonheads @ The Orpheum — Tampa, FL — Feb 18 2027",
+      "date": "2027-02-18",
+      "venue": "The Orpheum",
+      "city": "Tampa",
+      "state": "FL",
+      "bands": [
+        "The Lemonheads"
+      ],
+      "description": "The Lemonheads roll into The Orpheum the night after Miami on The Love Chant Tour, with It's a Shame About Ray era favorites sharing the set with songs from Love Chant.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurb5gu",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bd7mknt",
       "name": "Angry Samoans + Radolescents + Naked Aggression @ Whisky a Go Go — West Hollywood, CA — Feb 18 2027",
       "date": "2027-02-18",
@@ -3386,6 +3374,25 @@
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bd7mknt",
       "buckets": []
+    },
+    {
+      "id": "1k61qurb5h1",
+      "name": "The Lemonheads @ The Abbey — Orlando, FL — Feb 19 2027",
+      "date": "2027-02-19",
+      "venue": "The Abbey",
+      "city": "Orlando",
+      "state": "FL",
+      "bands": [
+        "The Lemonheads"
+      ],
+      "description": "The Lemonheads close their Florida run at The Abbey in downtown Orlando on The Love Chant Tour before heading to Atlanta.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurb5h1",
+      "buckets": [
+        "florida-metal-scene"
+      ]
     },
     {
       "id": "86bd7k9xn",
@@ -6517,6 +6524,26 @@
       ]
     },
     {
+      "id": "1k61qurb57j",
+      "name": "SiM @ House of Blues — Chicago, IL — Apr 28 2027",
+      "date": "2027-04-28",
+      "venue": "House of Blues",
+      "city": "Chicago",
+      "state": "IL",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM bring the HOOMAN AFTER ALL world tour back to Chicago. The fall 2026 North American leg moved to spring 2027, and tickets from the original date are honored.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurb57j",
+      "buckets": [
+        "florida-metal-scene",
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "86bd2zpvt",
       "name": "Broken By The Scream @ Capital City Music Hall — Harrisburg, PA — Apr 30 2027",
       "date": "2027-04-29",
@@ -6714,6 +6741,25 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bd2zpvy",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurb57k",
+      "name": "SiM @ Irving Plaza — New York, NY — May 3 2027",
+      "date": "2027-05-03",
+      "venue": "Irving Plaza",
+      "city": "New York",
+      "state": "NY",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's rescheduled New York stop on the HOOMAN AFTER ALL world tour, with Aurorawave and Within Destruction. Tickets from the original Nov 3 2026 show are honored.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurb57k",
       "buckets": [
         "japanese-metal"
       ]
@@ -6938,6 +6984,25 @@
       ]
     },
     {
+      "id": "1k61qurb57n",
+      "name": "SiM @ The Underground — Charlotte, NC — May 9 2027",
+      "date": "2027-05-09",
+      "venue": "The Underground",
+      "city": "Charlotte",
+      "state": "NC",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's rescheduled Charlotte date on the HOOMAN AFTER ALL world tour, part of the North American leg that moved from fall 2026 to spring 2027.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurb57n",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "86bd2zpwa",
       "name": "Broken By The Scream @ Beer City Music Hall — Oklahoma City, OK — May 11 2027",
       "date": "2027-05-10",
@@ -6953,6 +7018,25 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bd2zpwa",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurb57u",
+      "name": "SiM @ The Basement East — Nashville, TN — May 11 2027",
+      "date": "2027-05-11",
+      "venue": "The Basement East",
+      "city": "Nashville",
+      "state": "TN",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's new Nashville date on the HOOMAN AFTER ALL world tour, with Aurorawave and Within Destruction.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurb57u",
       "buckets": [
         "japanese-metal"
       ]
@@ -7098,6 +7182,25 @@
       ]
     },
     {
+      "id": "1k61qurb57v",
+      "name": "SiM @ Come and Take It Live — Austin, TX — May 16 2027",
+      "date": "2027-05-16",
+      "venue": "Come and Take It Live",
+      "city": "Austin",
+      "state": "TX",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's rescheduled Austin stop on the HOOMAN AFTER ALL world tour, part of the North American leg that moved to spring 2027.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurb57v",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "86bc4ytqn",
       "name": "The Warning + Wilt @ Brooklyn Paramount — Brooklyn, NY — May 18 2027",
       "date": "2027-05-18",
@@ -7119,6 +7222,44 @@
       ]
     },
     {
+      "id": "1k61qurb57y",
+      "name": "SiM @ Warehouse Live Midtown — Houston, TX — May 18 2027",
+      "date": "2027-05-18",
+      "venue": "Warehouse Live Midtown",
+      "city": "Houston",
+      "state": "TX",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's rescheduled Houston date on the HOOMAN AFTER ALL world tour, part of the North American leg that moved to spring 2027.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurb57y",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurb582",
+      "name": "SiM @ The Echo Lounge & Music Hall — Dallas, TX — May 19 2027",
+      "date": "2027-05-19",
+      "venue": "The Echo Lounge & Music Hall",
+      "city": "Dallas",
+      "state": "TX",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's rescheduled Dallas date on the HOOMAN AFTER ALL world tour, part of the North American leg that moved to spring 2027.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurb582",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "86bd8y9ee",
       "name": "Mad With Power X @ The Sylvee — Madison, WI — May 21-22 2027",
       "date": "2027-05-21",
@@ -7135,6 +7276,25 @@
       "clickupUrl": "https://app.clickup.com/t/86bd8y9ee",
       "buckets": [
         "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurb585",
+      "name": "SiM @ Marquee Theatre — Tempe, AZ — May 21 2027",
+      "date": "2027-05-21",
+      "venue": "Marquee Theatre",
+      "city": "Tempe",
+      "state": "AZ",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM close the rescheduled North American leg of the HOOMAN AFTER ALL world tour in the Phoenix area.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurb585",
+      "buckets": [
+        "japanese-metal"
       ]
     },
     {
