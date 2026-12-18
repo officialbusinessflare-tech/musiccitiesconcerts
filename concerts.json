@@ -1,125 +1,6 @@
 {
-  "generatedAt": "2026-12-17T07:01:19.335Z",
+  "generatedAt": "2026-12-18T07:01:22.858Z",
   "entries": [
-    {
-      "id": "86bd325h6",
-      "name": "Trailer + AS-33 + SOL @ Churchill's Pub — Miami, FL — Dec 17 2026",
-      "date": "2026-12-17",
-      "venue": "Churchill's Pub",
-      "city": "Miami",
-      "state": "FL",
-      "bands": [
-        "Trailer",
-        "AS-33",
-        "SOL"
-      ],
-      "description": "Lineup: Trailer, AS-33, SOL, Mother Rucker\nVenue: Churchill's Pub, 5501 NE 2nd Ave, Miami, FL\nDate: Thursday, December 17, 2026 — show 9 PM, 21+, $12 cover\nTickets: https://shotgun.live/events/trailer-as-33-tour\nPresented by: Lexington Rocks",
-      "ticketUrl": "https://shotgun.live/events/trailer-as-33-tour",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd325h6",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bd1pupj",
-      "name": "Rolling Quartz @ Hero Rock Festival 2026 — Incheon, South Korea — Dec 18 2026",
-      "date": "2026-12-17",
-      "venue": "Hero Rock Festival 2026",
-      "city": "Incheon",
-      "country": "South Korea",
-      "bands": [
-        "Rolling Quartz"
-      ],
-      "description": "Rolling Quartz play the 2026 Hero Rock Festival in Incheon, South Korea on December 18 — a bill bringing together Korean and international rock and metal (YB, Marty Friedman, and more across the weekend).",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd1pupj",
-      "buckets": [
-        "japanese-metal",
-        "key-festivals"
-      ]
-    },
-    {
-      "id": "86bavn8xh",
-      "name": "Green Jelly — 45th Anniversary Tour @ Guadalajara Night Club — Fort Pierce, FL — Dec 17 2026",
-      "date": "2026-12-17",
-      "venue": "45th Anniversary Tour @ Guadalajara Night Club — Fort Pierce",
-      "state": "FL",
-      "bands": [
-        "Green Jelly"
-      ],
-      "description": "Green Jelly (Green Jello) — 45th Anniversary Tour at Guadalajara Night Club, Fort Pierce FL.\nDate: December 17, 2026. First of a back-to-back Florida pairing (Sanford the following night). Presented by Dead Dreams Booking FL.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bavn8xh",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bd7mkvy",
-      "name": "Silent Civilian @ Come and Take It Live — Austin, TX — Dec 17 2026",
-      "date": "2026-12-17",
-      "venue": "Come and Take It Live",
-      "city": "Austin",
-      "state": "TX",
-      "bands": [
-        "Silent Civilian"
-      ],
-      "description": "Silent Civilian: Rebirth of the Temple 20th anniversary. Show 7PM.",
-      "ticketUrl": "https://www.etix.com/ticket/p/32601432/silent-civilianrebirth-of-the-temple20th-anniversary-austin-come-and-take-it-live?partner_id=100",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd7mkvy",
-      "buckets": [
-        "interesting-elsewhere"
-      ]
-    },
-    {
-      "id": "86bd7mknb",
-      "name": "Gene Loves Jezebel + Blue Grave + Roy Maclean @ Whisky a Go Go — West Hollywood, CA — Dec 17 2026",
-      "date": "2026-12-17",
-      "venue": "Whisky a Go Go",
-      "city": "West Hollywood",
-      "state": "CA",
-      "bands": [
-        "Gene Loves Jezebel",
-        "Blue Grave",
-        "Roy Maclean"
-      ],
-      "description": "Gene Loves Jezebel with Blue Grave, Roy Maclean, Jake Song, Total Dysfunction and Regina Zernay & The High Rollers.",
-      "ticketUrl": "https://www.ticketweb.com/event/gene-loves-jezebel-blue-grave-whisky-a-go-go-tickets/14202244",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd7mknb",
-      "buckets": []
-    },
-    {
-      "id": "86bcr2qhw",
-      "name": "NEON ONI @ Shinjuku ANTIKNOCK — Tokyo, Japan — Dec 17 2026",
-      "date": "2026-12-17",
-      "venue": "Shinjuku ANTIKNOCK",
-      "city": "Tokyo",
-      "country": "Japan",
-      "bands": [
-        "NEON ONI"
-      ],
-      "description": "THE ONI RITUAL — second summoning (NEON ONI 1st-anniversary live). Shinjuku ANTIKNOCK, Tokyo. Doors 18:00 / start 18:30. Advance ¥4,000. Watch-list band (Japanese & Asian Metal). Source: band X @neononimetal + Bandsintown. NOTE from sweep: KOIAI's 2026 \"Starting Over\" live tour…",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bcr2qhw",
-      "buckets": [
-        "japanese-metal"
-      ]
-    },
     {
       "id": "86bcmjv9k",
       "name": "Edge of Paradise + Dominum + The Night Flight Orchestra @ LKA Longhorn — Stuttgart, Germany — Dec 18 2026",
@@ -1713,6 +1594,26 @@
       ]
     },
     {
+      "id": "1k61qurbcv8",
+      "name": "Poison Ruïn + Rigorous Institution @ Skatepark of Tampa — Tampa, FL — Jan 20 2027",
+      "date": "2027-01-20",
+      "venue": "Skatepark of Tampa",
+      "city": "Tampa",
+      "state": "FL",
+      "bands": [
+        "Poison Ruïn",
+        "Rigorous Institution"
+      ],
+      "description": "Poison Ruïn open their Florida run at the Skatepark of Tampa, bringing their punk and black metal hybrid south with Rigorous Institution in support. Miami and Winter Park follow.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbcv8",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bd4yf53",
       "name": "Des Rocs @ Conduit — Winter Park (Orlando), FL — Jan 20 2027",
       "date": "2027-01-20",
@@ -1750,6 +1651,26 @@
       "clickupUrl": "https://app.clickup.com/t/86bd7mkw1",
       "buckets": [
         "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurbcv7",
+      "name": "Poison Ruïn + Rigorous Institution @ Churchill's Pub — Miami, FL — Jan 21 2027",
+      "date": "2027-01-21",
+      "venue": "Churchill's Pub",
+      "city": "Miami",
+      "state": "FL",
+      "bands": [
+        "Poison Ruïn",
+        "Rigorous Institution"
+      ],
+      "description": "Philadelphia's Poison Ruïn, the medieval minded punk and black metal hybrid fronted by Mac Kennedy, bring their winter 2027 US tour to Churchill's with Portland crust outfit Rigorous Institution in support. One of three Florida stops, between Tampa and Winter Park.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbcv7",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -1944,6 +1865,26 @@
       "clickupUrl": "https://app.clickup.com/t/86bbu78zn",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurbcv9",
+      "name": "Poison Ruïn + Rigorous Institution @ My Sister's House — Winter Park (Orlando), FL — Jan 23 2027",
+      "date": "2027-01-23",
+      "venue": "My Sister's House",
+      "city": "Winter Park (Orlando)",
+      "state": "FL",
+      "bands": [
+        "Poison Ruïn",
+        "Rigorous Institution"
+      ],
+      "description": "Poison Ruïn wrap their Florida swing in Winter Park with Rigorous Institution, before the tour heads west to New Orleans and Texas.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbcv9",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -3356,6 +3297,28 @@
       ]
     },
     {
+      "id": "1k61qurbcv4",
+      "name": "Iron Reagan + Creeping Death + Inhuman Condition + Crud @ Cafe DaVinci — DeLand, FL — Feb 18 2027",
+      "date": "2027-02-18",
+      "venue": "Cafe DaVinci",
+      "city": "DeLand",
+      "state": "FL",
+      "bands": [
+        "Iron Reagan",
+        "Creeping Death",
+        "Inhuman Condition",
+        "Crud"
+      ],
+      "description": "Iron Reagan open their Florida swing in DeLand, a small room show for the crossover thrash supergroup with Creeping Death, Inhuman Condition and Crud along for the ride. The run continues to Miami, St. Pete and Melbourne.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbcv4",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "86bd7mknt",
       "name": "Angry Samoans + Radolescents + Naked Aggression @ Whisky a Go Go — West Hollywood, CA — Feb 18 2027",
       "date": "2027-02-18",
@@ -3432,6 +3395,28 @@
       "clickupUrl": "https://app.clickup.com/t/86bbz5a14",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurbcv3",
+      "name": "Iron Reagan + Creeping Death + Inhuman Condition + Crud @ Las Rosas — Miami, FL — Feb 19 2027",
+      "date": "2027-02-19",
+      "venue": "Las Rosas",
+      "city": "Miami",
+      "state": "FL",
+      "bands": [
+        "Iron Reagan",
+        "Creeping Death",
+        "Inhuman Condition",
+        "Crud"
+      ],
+      "description": "Crossover thrash supergroup Iron Reagan, back on active duty, bring their Southeastern run to the back room at Las Rosas in Allapattah with Texas death metal heavies Creeping Death, Inhuman Condition and Crud. Four of the six dates on this run are in Florida: DeLand, Miami, St.…",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbcv3",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -3536,6 +3521,28 @@
       ]
     },
     {
+      "id": "1k61qurbcv5",
+      "name": "Iron Reagan + Creeping Death + Inhuman Condition + Crud @ Ferg's — St. Petersburg, FL — Feb 20 2027",
+      "date": "2027-02-20",
+      "venue": "Ferg's",
+      "city": "St. Petersburg",
+      "state": "FL",
+      "bands": [
+        "Iron Reagan",
+        "Creeping Death",
+        "Inhuman Condition",
+        "Crud"
+      ],
+      "description": "Iron Reagan hit St. Pete on the Saturday of their Florida run, with Creeping Death, Inhuman Condition and Crud on the bill. Crossover thrash from a band made of current and former members of Municipal Waste, Darkest Hour and Cannabis Corpse.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbcv5",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "1k61qura1ba",
       "name": "Chamber + Rosasharin + Dream Fatigue + Retina @ Conduit — Winter Park (Orlando), FL — Feb 20 2027",
       "date": "2027-02-20",
@@ -3595,6 +3602,26 @@
       "buckets": [
         "japanese-metal"
       ]
+    },
+    {
+      "id": "1k61qurbcv6",
+      "name": "Iron Reagan + Creeping Death + Inhuman Condition + Crud @ Pineapples — Melbourne, FL — Feb 21 2027",
+      "date": "2027-02-21",
+      "venue": "Pineapples",
+      "city": "Melbourne",
+      "state": "FL",
+      "bands": [
+        "Iron Reagan",
+        "Creeping Death",
+        "Inhuman Condition",
+        "Crud"
+      ],
+      "description": "Iron Reagan close out their Southeastern run on the Space Coast, with Creeping Death, Inhuman Condition and Crud. The last of four Florida dates on the tour.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbcv6",
+      "buckets": []
     },
     {
       "id": "86bd6xtb8",
