@@ -1,184 +1,6 @@
 {
-  "generatedAt": "2026-12-18T07:01:22.858Z",
+  "generatedAt": "2026-12-19T07:01:20.229Z",
   "entries": [
-    {
-      "id": "86bcmjv9k",
-      "name": "Edge of Paradise + Dominum + The Night Flight Orchestra @ LKA Longhorn — Stuttgart, Germany — Dec 18 2026",
-      "date": "2026-12-18",
-      "venue": "LKA Longhorn",
-      "city": "Stuttgart",
-      "country": "Germany",
-      "bands": [
-        "Edge of Paradise",
-        "Dominum",
-        "The Night Flight Orchestra"
-      ],
-      "description": "Night Is Calling Tour 2026: Dominum + The Night Flight Orchestra + Edge of Paradise, Stuttgart.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bcmjv9k",
-      "buckets": [
-        "japanese-metal"
-      ]
-    },
-    {
-      "id": "1k61qurb5m3",
-      "name": "📀 KNIFE — Into Your Nightmare — RELEASE — Dec 18 2026",
-      "date": "2026-12-18",
-      "venue": "Into Your Nightmare — RELEASE",
-      "bands": [
-        "KNIFE"
-      ],
-      "description": "German speed metal crew KNIFE drop new album Into Your Nightmare on Napalm Records this Friday, December 18, with third single and video \"Teeth Of The Devil\" out ahead of it.",
-      "priority": "normal",
-      "isRelease": true,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/1k61qurb5m3",
-      "buckets": [
-        "album-releases"
-      ]
-    },
-    {
-      "id": "86bd7a4gh",
-      "name": "The Disorderly + Amore Ad Lunam + Vermut @ Brass Mug — Tampa, FL — Dec 18 2026",
-      "date": "2026-12-18",
-      "venue": "Brass Mug",
-      "city": "Tampa",
-      "state": "FL",
-      "bands": [
-        "The Disorderly",
-        "Amore Ad Lunam",
-        "Vermut"
-      ],
-      "description": "Bam Margera presents Amore Ad Lunam and the \"Songs For The End Of Daze\" run at the Brass Mug. Goth rock and metal from Amore Ad Lunam and Dark D'lusion, black and roll from Vermut, and The Disorderly headlining. Meet and greet at 6 PM, music all night.",
-      "ticketUrl": "https://www.songkick.com/concerts/43360422-disorderly-us-at-brass-mug",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd7a4gh",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bd79g6e",
-      "name": "Two Piece @ Boomers Curb — Eustis, FL — Dec 18 2026",
-      "date": "2026-12-18",
-      "venue": "Boomers Curb",
-      "city": "Eustis",
-      "state": "FL",
-      "bands": [
-        "Two Piece"
-      ],
-      "description": "Jacksonville heavy hitters Two Piece bring their XMas Classic 2026 tour home to Florida, starting the three night state closer in Eustis.",
-      "ticketUrl": "https://metalgigs.us/two-piece-announce-xmas-classic-2026-tour-with-100-demons-joining-the-tampa-finale/",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd79g6e",
-      "buckets": []
-    },
-    {
-      "id": "86bcb1rb9",
-      "name": "Bodysnatcher + PSYCHO-FRAME + Distant @ The Orpheum — Tampa, FL — Dec 18 2026",
-      "date": "2026-12-18",
-      "venue": "The Orpheum",
-      "city": "Tampa",
-      "state": "FL",
-      "bands": [
-        "Bodysnatcher",
-        "PSYCHO-FRAME",
-        "Distant"
-      ],
-      "description": "Bodysnatcher's Christmas Vacation: the deathcore band's inaugural holiday show at The Orpheum in Ybor City, with the full set being filmed for a future release.",
-      "ticketUrl": "https://www.theprp.com/2026/09/16/news/bodysnatcher-announce-holiday-show-with-psycho-frame-distant-volatile-ways-implosive-disgorgence/",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bcb1rb9",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bbr72um",
-      "name": "Underoath + Atreyu + August Burns Red @ Yuengling Center — Tampa, FL — Dec 18 2026",
-      "date": "2026-12-18",
-      "venue": "Yuengling Center",
-      "city": "Tampa",
-      "state": "FL",
-      "bands": [
-        "Underoath",
-        "Atreyu",
-        "August Burns Red"
-      ],
-      "description": "Underoath playing an arena in their own hometown, with Emery, Atreyu and August Burns Red. A Tampa-band-made-good story as much as a show.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bbr72um",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bavn8yu",
-      "name": "Green Jelly @ West End Trading Co — Sanford, FL — Dec 18 2026",
-      "date": "2026-12-18",
-      "venue": "West End Trading Co",
-      "city": "Sanford",
-      "state": "FL",
-      "bands": [
-        "Green Jelly"
-      ],
-      "description": "Green Jelly (Green Jello) at West End Trading Co, Sanford FL.\nDate: December 18, 2026 (rescheduled date). Second night of Green Jelly's Florida pairing (Fort Pierce Dec 17).",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bavn8yu",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86ban5v88",
-      "name": "VIO-LENCE — Whisky a Go Go, West Hollywood CA",
-      "date": "2026-12-18",
-      "venue": "Whisky a Go Go",
-      "city": "West Hollywood",
-      "state": "CA",
-      "bands": [
-        "VIO-LENCE"
-      ],
-      "description": "VIO-LENCE — Bay Area thrash legends.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86ban5v88",
-      "buckets": []
-    },
-    {
-      "id": "1k61qura1b5",
-      "name": "Helen 55 + Twin Rova + Doolittle @ Conduit — Winter Park (Orlando), FL — Dec 18 2026",
-      "date": "2026-12-18",
-      "venue": "Conduit",
-      "city": "Winter Park (Orlando)",
-      "state": "FL",
-      "bands": [
-        "Helen 55",
-        "Twin Rova",
-        "Doolittle"
-      ],
-      "description": "Helen 55, Twin Rova and Doolittle close out the week at Conduit. All ages.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/1k61qura1b5",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
     {
       "id": "86bcmjvbc",
       "name": "Edge of Paradise + Dominum + The Night Flight Orchestra @ Backstage — Munich, Germany — Dec 19 2026",
@@ -3584,6 +3406,28 @@
       ]
     },
     {
+      "id": "1k61qurbunb",
+      "name": "Comeback Kid + Exit Strategy + Foreign Hands @ Churchill's Pub — Miami, FL — Feb 20 2027",
+      "date": "2027-02-20",
+      "venue": "Churchill's Pub",
+      "city": "Miami",
+      "state": "FL",
+      "bands": [
+        "Comeback Kid",
+        "Exit Strategy",
+        "Foreign Hands"
+      ],
+      "description": "Winnipeg hardcore lifers Comeback Kid bring the Chosen Hell tour, named for their new album, to Churchill's, the first of two Florida nights. Exit Strategy and Foreign Hands support.",
+      "ticketUrl": "https://metalinjection.net/tour-dates/comeback-kid-2027-us-tour-big-ass-truck",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbunb",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bd8kbe1",
       "name": "ASTERISM @ ell.FITS ALL — Nagoya, Japan — Feb 21 2027",
       "date": "2027-02-21",
@@ -3661,6 +3505,28 @@
       "clickupUrl": "https://app.clickup.com/t/86bd7mkwk",
       "buckets": [
         "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurbuna",
+      "name": "Comeback Kid + Exit Strategy + Foreign Hands @ The Orpheum — Tampa, FL — Feb 21 2027",
+      "date": "2027-02-21",
+      "venue": "The Orpheum",
+      "city": "Tampa",
+      "state": "FL",
+      "bands": [
+        "Comeback Kid",
+        "Exit Strategy",
+        "Foreign Hands"
+      ],
+      "description": "Comeback Kid's Chosen Hell tour swings through Ybor City the night after Miami, with Exit Strategy and Foreign Hands in support.",
+      "ticketUrl": "https://metalinjection.net/tour-dates/comeback-kid-2027-us-tour-big-ass-truck",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbuna",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -4073,6 +3939,25 @@
       ]
     },
     {
+      "id": "1k61qurbupy",
+      "name": "Arch Enemy @ Showcenter — Monterrey, Mexico — Feb 28 2027",
+      "date": "2027-02-28",
+      "venue": "Showcenter",
+      "city": "Monterrey",
+      "country": "Mexico",
+      "bands": [
+        "Arch Enemy"
+      ],
+      "description": "Arch Enemy head back to Latin America for a 22 date 2027 run that adds several countries and cities they have never played. Michael Amott calls the Latin American crowds unmatched.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbupy",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "86bd7e1rf",
       "name": "Haywire + Gvllow + Dark Thoughts @ Handlebar — Pensacola, FL — Mar 1 2027",
       "date": "2027-03-01",
@@ -4110,6 +3995,44 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bd7mkwp",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurbupz",
+      "name": "Arch Enemy @ Auditorio La Isla — Mérida, Mexico — Mar 2 2027",
+      "date": "2027-03-02",
+      "venue": "Auditorio La Isla",
+      "city": "Mérida",
+      "country": "Mexico",
+      "bands": [
+        "Arch Enemy"
+      ],
+      "description": "Arch Enemy head back to Latin America for a 22 date 2027 run that adds several countries and cities they have never played. Michael Amott calls the Latin American crowds unmatched.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbupz",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurbuq0",
+      "name": "Arch Enemy @ C4 Concert House — Guadalajara, Mexico — Mar 4 2027",
+      "date": "2027-03-04",
+      "venue": "C4 Concert House",
+      "city": "Guadalajara",
+      "country": "Mexico",
+      "bands": [
+        "Arch Enemy"
+      ],
+      "description": "Arch Enemy head back to Latin America for a 22 date 2027 run that adds several countries and cities they have never played. Michael Amott calls the Latin American crowds unmatched.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbuq0",
       "buckets": [
         "interesting-elsewhere"
       ]
@@ -4194,6 +4117,25 @@
       ]
     },
     {
+      "id": "1k61qurbuq1",
+      "name": "Arch Enemy @ Teatro Metropolitano — Querétaro, Mexico — Mar 5 2027",
+      "date": "2027-03-05",
+      "venue": "Teatro Metropolitano",
+      "city": "Querétaro",
+      "country": "Mexico",
+      "bands": [
+        "Arch Enemy"
+      ],
+      "description": "Arch Enemy head back to Latin America for a 22 date 2027 run that adds several countries and cities they have never played. Michael Amott calls the Latin American crowds unmatched.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbuq1",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "86bc4ytyh",
       "name": "Eluveitie + Nini Music + Illumishade @ Nile Theater — Mesa, AZ — Mar 6 2027",
       "date": "2027-03-06",
@@ -4213,6 +4155,25 @@
       "clickupUrl": "https://app.clickup.com/t/86bc4ytyh",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurbuq2",
+      "name": "Arch Enemy @ Pepsi Center WTC — Mexico City, Mexico — Mar 6 2027",
+      "date": "2027-03-06",
+      "venue": "Pepsi Center WTC",
+      "city": "Mexico City",
+      "country": "Mexico",
+      "bands": [
+        "Arch Enemy"
+      ],
+      "description": "Arch Enemy head back to Latin America for a 22 date 2027 run that adds several countries and cities they have never played. Michael Amott calls the Latin American crowds unmatched.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbuq2",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -4277,6 +4238,25 @@
       ]
     },
     {
+      "id": "1k61qurbuq3",
+      "name": "Arch Enemy @ El Teatro Flores — Buenos Aires, Argentina — Mar 8 2027",
+      "date": "2027-03-08",
+      "venue": "El Teatro Flores",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "bands": [
+        "Arch Enemy"
+      ],
+      "description": "Arch Enemy head back to Latin America for a 22 date 2027 run that adds several countries and cities they have never played. Michael Amott calls the Latin American crowds unmatched.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbuq3",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "86bd8qmm2",
       "name": "Dayseeker + Fit For A King + Rain City Drive + Colorblind @ Addition Financial Arena — Orlando, FL — Mar 9 2027",
       "date": "2027-03-09",
@@ -4318,6 +4298,25 @@
       "clickupUrl": "https://app.clickup.com/t/86bc4yu0h",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurbuq4",
+      "name": "Arch Enemy @ Montevideo Music Box — Montevideo, Uruguay — Mar 9 2027",
+      "date": "2027-03-09",
+      "venue": "Montevideo Music Box",
+      "city": "Montevideo",
+      "country": "Uruguay",
+      "bands": [
+        "Arch Enemy"
+      ],
+      "description": "Arch Enemy head back to Latin America for a 22 date 2027 run that adds several countries and cities they have never played. Michael Amott calls the Latin American crowds unmatched.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbuq4",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -4446,6 +4445,25 @@
       "clickupUrl": "https://app.clickup.com/t/86bd4yf9j",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurbuq5",
+      "name": "Arch Enemy @ Tork n' Roll — Curitiba, Brazil — Mar 11 2027",
+      "date": "2027-03-11",
+      "venue": "Tork n' Roll",
+      "city": "Curitiba",
+      "country": "Brazil",
+      "bands": [
+        "Arch Enemy"
+      ],
+      "description": "Arch Enemy head back to Latin America for a 22 date 2027 run that adds several countries and cities they have never played. Michael Amott calls the Latin American crowds unmatched.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbuq5",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -4592,6 +4610,25 @@
       "clickupUrl": "https://app.clickup.com/t/86bd4yf9k",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurbuq6",
+      "name": "Arch Enemy @ Opinião — Porto Alegre, Brazil — Mar 12 2027",
+      "date": "2027-03-12",
+      "venue": "Opinião",
+      "city": "Porto Alegre",
+      "country": "Brazil",
+      "bands": [
+        "Arch Enemy"
+      ],
+      "description": "Arch Enemy head back to Latin America for a 22 date 2027 run that adds several countries and cities they have never played. Michael Amott calls the Latin American crowds unmatched.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbuq6",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -4884,6 +4921,25 @@
       ]
     },
     {
+      "id": "1k61qurbuq7",
+      "name": "Arch Enemy @ Audio — São Paulo, Brazil — Mar 14 2027",
+      "date": "2027-03-14",
+      "venue": "Audio",
+      "city": "São Paulo",
+      "country": "Brazil",
+      "bands": [
+        "Arch Enemy"
+      ],
+      "description": "Arch Enemy head back to Latin America for a 22 date 2027 run that adds several countries and cities they have never played. Michael Amott calls the Latin American crowds unmatched.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbuq7",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "1k61qur9zmf",
       "name": "Gorilla Biscuits + Terror + Negative Approach + Lose Sight + Step 2 This @ The Albatross — Jacksonville, FL — Mar 15 2027",
       "date": "2027-03-15",
@@ -4995,6 +5051,25 @@
       ]
     },
     {
+      "id": "1k61qurbuq8",
+      "name": "Arch Enemy @ Contemporanea Salao A — Brasília, Brazil — Mar 16 2027",
+      "date": "2027-03-16",
+      "venue": "Contemporanea Salao A",
+      "city": "Brasília",
+      "country": "Brazil",
+      "bands": [
+        "Arch Enemy"
+      ],
+      "description": "Arch Enemy head back to Latin America for a 22 date 2027 run that adds several countries and cities they have never played. Michael Amott calls the Latin American crowds unmatched.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbuq8",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "1k61qura0vg",
       "name": "JILUKA + The Last Ten Seconds of Life + Traitors @ The Sanctuary — Detroit, MI — Mar 17 2027",
       "date": "2027-03-17",
@@ -5070,6 +5145,25 @@
       "clickupUrl": "https://app.clickup.com/t/1k61qura0vh",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurbuq9",
+      "name": "Arch Enemy @ Mister Rock — Belo Horizonte, Brazil — Mar 18 2027",
+      "date": "2027-03-18",
+      "venue": "Mister Rock",
+      "city": "Belo Horizonte",
+      "country": "Brazil",
+      "bands": [
+        "Arch Enemy"
+      ],
+      "description": "Arch Enemy head back to Latin America for a 22 date 2027 run that adds several countries and cities they have never played. Michael Amott calls the Latin American crowds unmatched.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbuq9",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -5179,6 +5273,25 @@
       ]
     },
     {
+      "id": "1k61qurbuqa",
+      "name": "Arch Enemy @ Teatro Cariola — Santiago, Chile — Mar 20 2027",
+      "date": "2027-03-20",
+      "venue": "Teatro Cariola",
+      "city": "Santiago",
+      "country": "Chile",
+      "bands": [
+        "Arch Enemy"
+      ],
+      "description": "Arch Enemy head back to Latin America for a 22 date 2027 run that adds several countries and cities they have never played. Michael Amott calls the Latin American crowds unmatched.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbuqa",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "1k61qura0vk",
       "name": "JILUKA + The Last Ten Seconds of Life + Traitors @ Eastside Bowl — Nashville, TN — Mar 21 2027",
       "date": "2027-03-21",
@@ -5237,6 +5350,25 @@
       "clickupUrl": "https://app.clickup.com/t/86bd4yf9x",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurbuqb",
+      "name": "Arch Enemy @ Havana — Concepción, Chile — Mar 21 2027",
+      "date": "2027-03-21",
+      "venue": "Havana",
+      "city": "Concepción",
+      "country": "Chile",
+      "bands": [
+        "Arch Enemy"
+      ],
+      "description": "Arch Enemy head back to Latin America for a 22 date 2027 run that adds several countries and cities they have never played. Michael Amott calls the Latin American crowds unmatched.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbuqb",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -5361,6 +5493,25 @@
       "clickupUrl": "https://app.clickup.com/t/86bd4yfa1",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurbuqc",
+      "name": "Arch Enemy @ Salon Inti Palace — La Paz, Bolivia — Mar 24 2027",
+      "date": "2027-03-24",
+      "venue": "Salon Inti Palace",
+      "city": "La Paz",
+      "country": "Bolivia",
+      "bands": [
+        "Arch Enemy"
+      ],
+      "description": "Arch Enemy head back to Latin America for a 22 date 2027 run that adds several countries and cities they have never played. Michael Amott calls the Latin American crowds unmatched.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbuqc",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -5609,6 +5760,25 @@
       ]
     },
     {
+      "id": "1k61qurbuqd",
+      "name": "Arch Enemy @ CC Barranco — Lima, Peru — Mar 26 2027",
+      "date": "2027-03-26",
+      "venue": "CC Barranco",
+      "city": "Lima",
+      "country": "Peru",
+      "bands": [
+        "Arch Enemy"
+      ],
+      "description": "Arch Enemy head back to Latin America for a 22 date 2027 run that adds several countries and cities they have never played. Michael Amott calls the Latin American crowds unmatched.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbuqd",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "86bd4ybh0",
       "name": "Uriah Heep @ Bilheimer Capitol Theatre — Clearwater, FL — Mar 27 2027",
       "date": "2027-03-27",
@@ -5645,6 +5815,25 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bd55pru",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurbtqr",
+      "name": "Silent Civilian @ Conduit — Winter Park (Orlando), FL — Mar 27 2027",
+      "date": "2027-03-27",
+      "venue": "Conduit",
+      "city": "Winter Park (Orlando)",
+      "state": "FL",
+      "bands": [
+        "Silent Civilian"
+      ],
+      "description": "Silent Civilian bring their Rebirth of the Temple 20th Anniversary Tour to Orlando. Jonny Santos and company mark two decades of their 2006 metalcore debut, the band's first run together since 2012.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbtqr",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -5694,6 +5883,25 @@
       ]
     },
     {
+      "id": "1k61qurbuqe",
+      "name": "Arch Enemy @ Coliseo Julio César Hidalgo — Quito, Ecuador — Mar 27 2027",
+      "date": "2027-03-27",
+      "venue": "Coliseo Julio César Hidalgo",
+      "city": "Quito",
+      "country": "Ecuador",
+      "bands": [
+        "Arch Enemy"
+      ],
+      "description": "Arch Enemy head back to Latin America for a 22 date 2027 run that adds several countries and cities they have never played. Michael Amott calls the Latin American crowds unmatched.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbuqe",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "86bd2zpu7",
       "name": "The Plot In You @ Hard Rock Live — Orlando, FL — Mar 30 2027",
       "date": "2027-03-29",
@@ -5729,6 +5937,25 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bc4ytd2",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurbuqf",
+      "name": "Arch Enemy @ Royal Center — Bogotá, Colombia — Mar 29 2027",
+      "date": "2027-03-29",
+      "venue": "Royal Center",
+      "city": "Bogotá",
+      "country": "Colombia",
+      "bands": [
+        "Arch Enemy"
+      ],
+      "description": "Arch Enemy head back to Latin America for a 22 date 2027 run that adds several countries and cities they have never played. Michael Amott calls the Latin American crowds unmatched.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbuqf",
       "buckets": [
         "interesting-elsewhere"
       ]
@@ -5777,6 +6004,25 @@
       ]
     },
     {
+      "id": "1k61qurbuqg",
+      "name": "Arch Enemy @ Pepper Club — San José, Costa Rica — Mar 30 2027",
+      "date": "2027-03-30",
+      "venue": "Pepper Club",
+      "city": "San José",
+      "country": "Costa Rica",
+      "bands": [
+        "Arch Enemy"
+      ],
+      "description": "Arch Enemy head back to Latin America for a 22 date 2027 run that adds several countries and cities they have never played. Michael Amott calls the Latin American crowds unmatched.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbuqg",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "86bd4b3f5",
       "name": "Thrown + Guilt Trip + Fromjoy @ The Beacham — Orlando, FL — Apr 2 2027",
       "date": "2027-04-01",
@@ -5817,6 +6063,25 @@
       "clickupUrl": "https://app.clickup.com/t/86bd4yfa9",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurbuqh",
+      "name": "Arch Enemy @ Concha Acustica — Caracas, Venezuela — Apr 1 2027",
+      "date": "2027-04-01",
+      "venue": "Concha Acustica",
+      "city": "Caracas",
+      "country": "Venezuela",
+      "bands": [
+        "Arch Enemy"
+      ],
+      "description": "Arch Enemy head back to Latin America for a 22 date 2027 run that adds several countries and cities they have never played. Michael Amott calls the Latin American crowds unmatched.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbuqh",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -5919,6 +6184,25 @@
       ]
     },
     {
+      "id": "1k61qurbuqk",
+      "name": "Arch Enemy @ BeSport — San Salvador, El Salvador — Apr 3 2027",
+      "date": "2027-04-03",
+      "venue": "BeSport",
+      "city": "San Salvador",
+      "country": "El Salvador",
+      "bands": [
+        "Arch Enemy"
+      ],
+      "description": "Arch Enemy head back to Latin America for a 22 date 2027 run that adds several countries and cities they have never played. Michael Amott calls the Latin American crowds unmatched.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbuqk",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "86bd4yfb8",
       "name": "Týr + Dynazty + Dominum + Edge of Paradise @ Come and Take It Live — Austin, TX — Apr 4 2027",
       "date": "2027-04-04",
@@ -5938,6 +6222,25 @@
       "clickupUrl": "https://app.clickup.com/t/86bd4yfb8",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurbuqj",
+      "name": "Arch Enemy @ CC Vasco Nunez de Balboa — Panama City, Panama — Apr 4 2027",
+      "date": "2027-04-04",
+      "venue": "CC Vasco Nunez de Balboa",
+      "city": "Panama City",
+      "country": "Panama",
+      "bands": [
+        "Arch Enemy"
+      ],
+      "description": "Arch Enemy head back to Latin America for a 22 date 2027 run that adds several countries and cities they have never played. Michael Amott calls the Latin American crowds unmatched.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbuqj",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -6192,6 +6495,28 @@
       ]
     },
     {
+      "id": "1k61qurbup2",
+      "name": "The HU + Apocalyptica + SKÁLD @ Hard Rock Live Sacramento — Wheatland, CA — Apr 10 2027",
+      "date": "2027-04-10",
+      "venue": "Hard Rock Live Sacramento",
+      "city": "Wheatland",
+      "state": "CA",
+      "bands": [
+        "The HU",
+        "Apocalyptica",
+        "SKÁLD"
+      ],
+      "description": "Mongolian Hunnu rock and Finnish cello metal reunite for a second North American co headline run, with French Nordic folk collective SKÁLD opening. The tour wraps at Boardwalk Rock in Ocean City on May 16.",
+      "ticketUrl": "https://metalinjection.net/tour-dates/the-hu-apocalyptica-2027-tour-dates",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbup2",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bc2zkdk",
       "name": "The Psychedelic Furs + Living Colour @ Hard Rock Live — Orlando, FL — Apr 11 2027",
       "date": "2027-04-11",
@@ -6254,6 +6579,26 @@
       ]
     },
     {
+      "id": "1k61qurbup3",
+      "name": "The HU + Apocalyptica + SKÁLD @ Showbox SoDo — Seattle, WA — Apr 12 2027",
+      "date": "2027-04-12",
+      "venue": "Showbox SoDo",
+      "city": "Seattle",
+      "state": "WA",
+      "bands": [
+        "The HU",
+        "Apocalyptica",
+        "SKÁLD"
+      ],
+      "description": "Mongolian Hunnu rock and Finnish cello metal reunite for a second North American co headline run, with French Nordic folk collective SKÁLD opening. The tour wraps at Boardwalk Rock in Ocean City on May 16.",
+      "ticketUrl": "https://metalinjection.net/tour-dates/the-hu-apocalyptica-2027-tour-dates",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbup3",
+      "buckets": []
+    },
+    {
       "id": "86bd54vw1",
       "name": "HAGANE @ Markthalle — Hamburg, Germany — Apr 14 2027",
       "date": "2027-04-13",
@@ -6290,6 +6635,49 @@
       "clickupUrl": "https://app.clickup.com/t/86bcke3qe",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurbup4",
+      "name": "The HU + Apocalyptica + SKÁLD @ Roseland Theater — Portland, OR — Apr 13 2027",
+      "date": "2027-04-13",
+      "venue": "Roseland Theater",
+      "city": "Portland",
+      "state": "OR",
+      "bands": [
+        "The HU",
+        "Apocalyptica",
+        "SKÁLD"
+      ],
+      "description": "Mongolian Hunnu rock and Finnish cello metal reunite for a second North American co headline run, with French Nordic folk collective SKÁLD opening. The tour wraps at Boardwalk Rock in Ocean City on May 16.",
+      "ticketUrl": "https://metalinjection.net/tour-dates/the-hu-apocalyptica-2027-tour-dates",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbup4",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurbunc",
+      "name": "Mike Watt + The Missingmen @ Handlebar — Pensacola, FL — Apr 13 2027",
+      "date": "2027-04-13",
+      "venue": "Handlebar",
+      "city": "Pensacola",
+      "state": "FL",
+      "bands": [
+        "Mike Watt",
+        "The Missingmen"
+      ],
+      "description": "Minutemen and fIREHOSE bassist Mike Watt opens his Florida run in the Panhandle with the Missingmen, the trio that keeps the Minutemen songbook alive.",
+      "ticketUrl": "https://www.jambase.com/show/mike-watt-handlebar-20270413",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbunc",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -6334,6 +6722,26 @@
       ]
     },
     {
+      "id": "1k61qurbup5",
+      "name": "The HU + Apocalyptica + SKÁLD @ Vogue Theatre — Vancouver, BC — Apr 14 2027",
+      "date": "2027-04-14",
+      "venue": "Vogue Theatre",
+      "city": "Vancouver",
+      "state": "BC",
+      "bands": [
+        "The HU",
+        "Apocalyptica",
+        "SKÁLD"
+      ],
+      "description": "Mongolian Hunnu rock and Finnish cello metal reunite for a second North American co headline run, with French Nordic folk collective SKÁLD opening. The tour wraps at Boardwalk Rock in Ocean City on May 16.",
+      "ticketUrl": "https://metalinjection.net/tour-dates/the-hu-apocalyptica-2027-tour-dates",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbup5",
+      "buckets": []
+    },
+    {
       "id": "86bd54vw3",
       "name": "HAGANE @ Club Volta — Köln, Germany — Apr 16 2027",
       "date": "2027-04-15",
@@ -6350,6 +6758,27 @@
       "clickupUrl": "https://app.clickup.com/t/86bd54vw3",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurbund",
+      "name": "Mike Watt + The Missingmen @ New World Brewery — Tampa, FL — Apr 15 2027",
+      "date": "2027-04-15",
+      "venue": "New World Brewery",
+      "city": "Tampa",
+      "state": "FL",
+      "bands": [
+        "Mike Watt",
+        "The Missingmen"
+      ],
+      "description": "Minutemen and fIREHOSE bassist Mike Watt hits Tampa with the Missingmen, the trio that keeps the Minutemen songbook alive.",
+      "ticketUrl": "https://www.eventworld.com/mike-watt-tampa-tickets-04-15-2027/event/639724",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbund",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -6414,6 +6843,88 @@
       ]
     },
     {
+      "id": "1k61qurbup6",
+      "name": "The HU + Apocalyptica + SKÁLD @ Midway Music Hall — Edmonton, AB — Apr 16 2027",
+      "date": "2027-04-16",
+      "venue": "Midway Music Hall",
+      "city": "Edmonton",
+      "state": "AB",
+      "bands": [
+        "The HU",
+        "Apocalyptica",
+        "SKÁLD"
+      ],
+      "description": "Mongolian Hunnu rock and Finnish cello metal reunite for a second North American co headline run, with French Nordic folk collective SKÁLD opening. The tour wraps at Boardwalk Rock in Ocean City on May 16.",
+      "ticketUrl": "https://metalinjection.net/tour-dates/the-hu-apocalyptica-2027-tour-dates",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbup6",
+      "buckets": []
+    },
+    {
+      "id": "1k61qurbune",
+      "name": "Mike Watt + The Missingmen @ Churchill's Pub — Miami, FL — Apr 16 2027",
+      "date": "2027-04-16",
+      "venue": "Churchill's Pub",
+      "city": "Miami",
+      "state": "FL",
+      "bands": [
+        "Mike Watt",
+        "The Missingmen"
+      ],
+      "description": "Minutemen and fIREHOSE bassist Mike Watt plays Little Haiti's punk institution with the Missingmen, the trio that keeps the Minutemen songbook alive.",
+      "ticketUrl": "https://www.eventworld.com/mike-watt-miami-tickets-04-16-2027/event/639720",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbune",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurbup7",
+      "name": "The HU + Apocalyptica + SKÁLD @ MacEwan Hall — Calgary, AB — Apr 17 2027",
+      "date": "2027-04-17",
+      "venue": "MacEwan Hall",
+      "city": "Calgary",
+      "state": "AB",
+      "bands": [
+        "The HU",
+        "Apocalyptica",
+        "SKÁLD"
+      ],
+      "description": "Mongolian Hunnu rock and Finnish cello metal reunite for a second North American co headline run, with French Nordic folk collective SKÁLD opening. The tour wraps at Boardwalk Rock in Ocean City on May 16.",
+      "ticketUrl": "https://metalinjection.net/tour-dates/the-hu-apocalyptica-2027-tour-dates",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbup7",
+      "buckets": []
+    },
+    {
+      "id": "1k61qurbunf",
+      "name": "Mike Watt + The Missingmen @ Will's Pub — Orlando, FL — Apr 17 2027",
+      "date": "2027-04-17",
+      "venue": "Will's Pub",
+      "city": "Orlando",
+      "state": "FL",
+      "bands": [
+        "Mike Watt",
+        "The Missingmen"
+      ],
+      "description": "Minutemen and fIREHOSE bassist Mike Watt closes the Florida swing in Orlando with the Missingmen, the trio that keeps the Minutemen songbook alive.",
+      "ticketUrl": "https://www.eventworld.com/mike-watt-orlando-tickets-04-17-2027/event/639715",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbunf",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bd6xtcq",
       "name": "Scotty Austin @ The Banyan Live — West Palm Beach, FL — Apr 18 2027",
       "date": "2027-04-18",
@@ -6452,6 +6963,68 @@
       "buckets": [
         "interesting-elsewhere"
       ]
+    },
+    {
+      "id": "1k61qurbup8",
+      "name": "The HU + Apocalyptica + SKÁLD @ Knitting Factory — Spokane, WA — Apr 18 2027",
+      "date": "2027-04-18",
+      "venue": "Knitting Factory",
+      "city": "Spokane",
+      "state": "WA",
+      "bands": [
+        "The HU",
+        "Apocalyptica",
+        "SKÁLD"
+      ],
+      "description": "Mongolian Hunnu rock and Finnish cello metal reunite for a second North American co headline run, with French Nordic folk collective SKÁLD opening. The tour wraps at Boardwalk Rock in Ocean City on May 16.",
+      "ticketUrl": "https://metalinjection.net/tour-dates/the-hu-apocalyptica-2027-tour-dates",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbup8",
+      "buckets": []
+    },
+    {
+      "id": "1k61qurbup9",
+      "name": "The HU + Apocalyptica + SKÁLD @ The Complex — Salt Lake City, UT — Apr 20 2027",
+      "date": "2027-04-20",
+      "venue": "The Complex",
+      "city": "Salt Lake City",
+      "state": "UT",
+      "bands": [
+        "The HU",
+        "Apocalyptica",
+        "SKÁLD"
+      ],
+      "description": "Mongolian Hunnu rock and Finnish cello metal reunite for a second North American co headline run, with French Nordic folk collective SKÁLD opening. The tour wraps at Boardwalk Rock in Ocean City on May 16.",
+      "ticketUrl": "https://metalinjection.net/tour-dates/the-hu-apocalyptica-2027-tour-dates",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbup9",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurbupa",
+      "name": "The HU + Apocalyptica + SKÁLD @ Fillmore Auditorium — Denver, CO — Apr 21 2027",
+      "date": "2027-04-21",
+      "venue": "Fillmore Auditorium",
+      "city": "Denver",
+      "state": "CO",
+      "bands": [
+        "The HU",
+        "Apocalyptica",
+        "SKÁLD"
+      ],
+      "description": "Mongolian Hunnu rock and Finnish cello metal reunite for a second North American co headline run, with French Nordic folk collective SKÁLD opening. The tour wraps at Boardwalk Rock in Ocean City on May 16.",
+      "ticketUrl": "https://metalinjection.net/tour-dates/the-hu-apocalyptica-2027-tour-dates",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbupa",
+      "buckets": []
     },
     {
       "id": "86bd9dr5a",
@@ -6511,6 +7084,66 @@
       ]
     },
     {
+      "id": "1k61qurbupb",
+      "name": "The HU + Apocalyptica + SKÁLD @ Steelhouse — Omaha, NE — Apr 23 2027",
+      "date": "2027-04-23",
+      "venue": "Steelhouse",
+      "city": "Omaha",
+      "state": "NE",
+      "bands": [
+        "The HU",
+        "Apocalyptica",
+        "SKÁLD"
+      ],
+      "description": "Mongolian Hunnu rock and Finnish cello metal reunite for a second North American co headline run, with French Nordic folk collective SKÁLD opening. The tour wraps at Boardwalk Rock in Ocean City on May 16.",
+      "ticketUrl": "https://metalinjection.net/tour-dates/the-hu-apocalyptica-2027-tour-dates",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbupb",
+      "buckets": []
+    },
+    {
+      "id": "1k61qurbupc",
+      "name": "The HU + Apocalyptica + SKÁLD @ Arcada Theatre — St. Charles, IL — Apr 24 2027",
+      "date": "2027-04-24",
+      "venue": "Arcada Theatre",
+      "city": "St. Charles",
+      "state": "IL",
+      "bands": [
+        "The HU",
+        "Apocalyptica",
+        "SKÁLD"
+      ],
+      "description": "Mongolian Hunnu rock and Finnish cello metal reunite for a second North American co headline run, with French Nordic folk collective SKÁLD opening. The tour wraps at Boardwalk Rock in Ocean City on May 16.",
+      "ticketUrl": "https://metalinjection.net/tour-dates/the-hu-apocalyptica-2027-tour-dates",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbupc",
+      "buckets": []
+    },
+    {
+      "id": "1k61qurbupd",
+      "name": "The HU + Apocalyptica + SKÁLD @ Old National Centre — Indianapolis, IN — Apr 25 2027",
+      "date": "2027-04-25",
+      "venue": "Old National Centre",
+      "city": "Indianapolis",
+      "state": "IN",
+      "bands": [
+        "The HU",
+        "Apocalyptica",
+        "SKÁLD"
+      ],
+      "description": "Mongolian Hunnu rock and Finnish cello metal reunite for a second North American co headline run, with French Nordic folk collective SKÁLD opening. The tour wraps at Boardwalk Rock in Ocean City on May 16.",
+      "ticketUrl": "https://metalinjection.net/tour-dates/the-hu-apocalyptica-2027-tour-dates",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbupd",
+      "buckets": []
+    },
+    {
       "id": "86bd2zpvm",
       "name": "Broken By The Scream @ Gramercy Theatre — New York, NY — Apr 27 2027",
       "date": "2027-04-26",
@@ -6529,6 +7162,26 @@
       "buckets": [
         "japanese-metal"
       ]
+    },
+    {
+      "id": "1k61qurbupe",
+      "name": "The HU + Apocalyptica + SKÁLD @ The Fillmore — Detroit, MI — Apr 27 2027",
+      "date": "2027-04-27",
+      "venue": "The Fillmore",
+      "city": "Detroit",
+      "state": "MI",
+      "bands": [
+        "The HU",
+        "Apocalyptica",
+        "SKÁLD"
+      ],
+      "description": "Mongolian Hunnu rock and Finnish cello metal reunite for a second North American co headline run, with French Nordic folk collective SKÁLD opening. The tour wraps at Boardwalk Rock in Ocean City on May 16.",
+      "ticketUrl": "https://metalinjection.net/tour-dates/the-hu-apocalyptica-2027-tour-dates",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbupe",
+      "buckets": []
     },
     {
       "id": "86bd2zpvp",
@@ -6571,6 +7224,26 @@
       ]
     },
     {
+      "id": "1k61qurbupf",
+      "name": "The HU + Apocalyptica + SKÁLD @ Bogart's — Cincinnati, OH — Apr 28 2027",
+      "date": "2027-04-28",
+      "venue": "Bogart's",
+      "city": "Cincinnati",
+      "state": "OH",
+      "bands": [
+        "The HU",
+        "Apocalyptica",
+        "SKÁLD"
+      ],
+      "description": "Mongolian Hunnu rock and Finnish cello metal reunite for a second North American co headline run, with French Nordic folk collective SKÁLD opening. The tour wraps at Boardwalk Rock in Ocean City on May 16.",
+      "ticketUrl": "https://metalinjection.net/tour-dates/the-hu-apocalyptica-2027-tour-dates",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbupf",
+      "buckets": []
+    },
+    {
       "id": "86bd2zpvt",
       "name": "Broken By The Scream @ Capital City Music Hall — Harrisburg, PA — Apr 30 2027",
       "date": "2027-04-29",
@@ -6609,6 +7282,25 @@
       "buckets": [
         "florida-metal-scene"
       ]
+    },
+    {
+      "id": "1k61qurbung",
+      "name": "Judas Priest + In This Moment @ MGM Music Hall at Fenway — Boston, MA — Apr 29 2027",
+      "date": "2027-04-29",
+      "venue": "MGM Music Hall at Fenway",
+      "city": "Boston",
+      "state": "MA",
+      "bands": [
+        "Judas Priest",
+        "In This Moment"
+      ],
+      "description": "The Metal Gods take the Only The Strong Survive Tour across the US in spring 2027, with In This Moment as special guests. No Florida dates on this run.",
+      "ticketUrl": "https://www.instagram.com/judaspriest/p/Dg-hg0HFBRn/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbung",
+      "buckets": []
     },
     {
       "id": "86bd2zpvv",
@@ -6652,6 +7344,68 @@
       ]
     },
     {
+      "id": "1k61qurbuqm",
+      "name": "Legions of Metal IX @ Reggies — Chicago, IL — Apr 30-May 1 2027",
+      "date": "2027-04-30",
+      "venue": "Reggies",
+      "city": "Chicago",
+      "country": "IL — Apr 30",
+      "bands": [
+        "Legions of Metal IX"
+      ],
+      "description": "Chicago's two day heavy and traditional metal summit returns to Reggies. Announced so far: Visigoth, Autopsy, Lucifer, Odin, Professor Black, Solicitor, Tanith, Witchforce and more, with a fourth wave still to come.",
+      "ticketUrl": "https://www.instagram.com/legions_of_metal_chicago/p/Df2unftsf72/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbuqm",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurbupj",
+      "name": "The HU + Apocalyptica + SKÁLD @ Agora Theater — Cleveland, OH — Apr 30 2027",
+      "date": "2027-04-30",
+      "venue": "Agora Theater",
+      "city": "Cleveland",
+      "state": "OH",
+      "bands": [
+        "The HU",
+        "Apocalyptica",
+        "SKÁLD"
+      ],
+      "description": "Mongolian Hunnu rock and Finnish cello metal reunite for a second North American co headline run, with French Nordic folk collective SKÁLD opening. The tour wraps at Boardwalk Rock in Ocean City on May 16.",
+      "ticketUrl": "https://metalinjection.net/tour-dates/the-hu-apocalyptica-2027-tour-dates",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbupj",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurbunh",
+      "name": "Judas Priest @ Ovation Hall — Atlantic City, NJ — Apr 30 2027",
+      "date": "2027-04-30",
+      "venue": "Ovation Hall",
+      "city": "Atlantic City",
+      "state": "NJ",
+      "bands": [
+        "Judas Priest"
+      ],
+      "description": "The Metal Gods take the Only The Strong Survive Tour across the US in spring 2027, a headline night without the In This Moment support slot. No Florida dates on this run.",
+      "ticketUrl": "https://www.instagram.com/judaspriest/p/Dg-hg0HFBRn/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbunh",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "86bcn8e75",
       "name": "Iron Maiden + Bullet For My Valentine @ Benchmark International Arena — Tampa, FL — May 1 2027",
       "date": "2027-05-01",
@@ -6670,6 +7424,26 @@
       "buckets": [
         "florida-metal-scene"
       ]
+    },
+    {
+      "id": "1k61qurbupk",
+      "name": "The HU + Apocalyptica + SKÁLD @ Roxian Theatre — McKees Rocks, PA — May 1 2027",
+      "date": "2027-05-01",
+      "venue": "Roxian Theatre",
+      "city": "McKees Rocks",
+      "state": "PA",
+      "bands": [
+        "The HU",
+        "Apocalyptica",
+        "SKÁLD"
+      ],
+      "description": "Mongolian Hunnu rock and Finnish cello metal reunite for a second North American co headline run, with French Nordic folk collective SKÁLD opening. The tour wraps at Boardwalk Rock in Ocean City on May 16.",
+      "ticketUrl": "https://metalinjection.net/tour-dates/the-hu-apocalyptica-2027-tour-dates",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbupk",
+      "buckets": []
     },
     {
       "id": "86bd8umch",
@@ -6753,6 +7527,47 @@
       ]
     },
     {
+      "id": "1k61qurbupm",
+      "name": "The HU + Apocalyptica + SKÁLD @ Empire Live — Albany, NY — May 2 2027",
+      "date": "2027-05-02",
+      "venue": "Empire Live",
+      "city": "Albany",
+      "state": "NY",
+      "bands": [
+        "The HU",
+        "Apocalyptica",
+        "SKÁLD"
+      ],
+      "description": "Mongolian Hunnu rock and Finnish cello metal reunite for a second North American co headline run, with French Nordic folk collective SKÁLD opening. The tour wraps at Boardwalk Rock in Ocean City on May 16.",
+      "ticketUrl": "https://metalinjection.net/tour-dates/the-hu-apocalyptica-2027-tour-dates",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbupm",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurbunj",
+      "name": "Judas Priest + In This Moment @ Mohegan Sun Arena — Uncasville, CT — May 2 2027",
+      "date": "2027-05-02",
+      "venue": "Mohegan Sun Arena",
+      "city": "Uncasville",
+      "state": "CT",
+      "bands": [
+        "Judas Priest",
+        "In This Moment"
+      ],
+      "description": "The Metal Gods take the Only The Strong Survive Tour across the US in spring 2027, with In This Moment as special guests. No Florida dates on this run.",
+      "ticketUrl": "https://www.instagram.com/judaspriest/p/Dg-hg0HFBRn/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbunj",
+      "buckets": []
+    },
+    {
       "id": "86bd2zpvy",
       "name": "Broken By The Scream @ Mod Club — Toronto, ON — May 4 2027",
       "date": "2027-05-03",
@@ -6790,6 +7605,47 @@
       "buckets": [
         "japanese-metal"
       ]
+    },
+    {
+      "id": "1k61qurbupn",
+      "name": "The HU + Apocalyptica + SKÁLD @ Citizens House of Blues — Boston, MA — May 4 2027",
+      "date": "2027-05-04",
+      "venue": "Citizens House of Blues",
+      "city": "Boston",
+      "state": "MA",
+      "bands": [
+        "The HU",
+        "Apocalyptica",
+        "SKÁLD"
+      ],
+      "description": "Mongolian Hunnu rock and Finnish cello metal reunite for a second North American co headline run, with French Nordic folk collective SKÁLD opening. The tour wraps at Boardwalk Rock in Ocean City on May 16.",
+      "ticketUrl": "https://metalinjection.net/tour-dates/the-hu-apocalyptica-2027-tour-dates",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbupn",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurbunk",
+      "name": "Judas Priest + In This Moment @ Covelli Centre — Youngstown, OH — May 4 2027",
+      "date": "2027-05-04",
+      "venue": "Covelli Centre",
+      "city": "Youngstown",
+      "state": "OH",
+      "bands": [
+        "Judas Priest",
+        "In This Moment"
+      ],
+      "description": "The Metal Gods take the Only The Strong Survive Tour across the US in spring 2027, with In This Moment as special guests. No Florida dates on this run.",
+      "ticketUrl": "https://www.instagram.com/judaspriest/p/Dg-hg0HFBRn/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbunk",
+      "buckets": []
     },
     {
       "id": "86bd3myn7",
@@ -6848,6 +7704,47 @@
       "buckets": [
         "japanese-metal"
       ]
+    },
+    {
+      "id": "1k61qurbupp",
+      "name": "The HU + Apocalyptica + SKÁLD @ State Theatre — Portland, ME — May 5 2027",
+      "date": "2027-05-05",
+      "venue": "State Theatre",
+      "city": "Portland",
+      "state": "ME",
+      "bands": [
+        "The HU",
+        "Apocalyptica",
+        "SKÁLD"
+      ],
+      "description": "Mongolian Hunnu rock and Finnish cello metal reunite for a second North American co headline run, with French Nordic folk collective SKÁLD opening. The tour wraps at Boardwalk Rock in Ocean City on May 16.",
+      "ticketUrl": "https://metalinjection.net/tour-dates/the-hu-apocalyptica-2027-tour-dates",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbupp",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurbunm",
+      "name": "Judas Priest + In This Moment @ 1st Summit Arena — Johnstown, PA — May 5 2027",
+      "date": "2027-05-05",
+      "venue": "1st Summit Arena",
+      "city": "Johnstown",
+      "state": "PA",
+      "bands": [
+        "Judas Priest",
+        "In This Moment"
+      ],
+      "description": "The Metal Gods take the Only The Strong Survive Tour across the US in spring 2027, with In This Moment as special guests. No Florida dates on this run.",
+      "ticketUrl": "https://www.instagram.com/judaspriest/p/Dg-hg0HFBRn/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbunm",
+      "buckets": []
     },
     {
       "id": "86bd9jryt",
@@ -6950,6 +7847,26 @@
       ]
     },
     {
+      "id": "1k61qurbupq",
+      "name": "The HU + Apocalyptica + SKÁLD @ MTELUS — Montreal, QC — May 6 2027",
+      "date": "2027-05-06",
+      "venue": "MTELUS",
+      "city": "Montreal",
+      "state": "QC",
+      "bands": [
+        "The HU",
+        "Apocalyptica",
+        "SKÁLD"
+      ],
+      "description": "Mongolian Hunnu rock and Finnish cello metal reunite for a second North American co headline run, with French Nordic folk collective SKÁLD opening. The tour wraps at Boardwalk Rock in Ocean City on May 16.",
+      "ticketUrl": "https://metalinjection.net/tour-dates/the-hu-apocalyptica-2027-tour-dates",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbupq",
+      "buckets": []
+    },
+    {
       "id": "86bd2zpw8",
       "name": "Broken By The Scream @ Fine Line Music Cafe — Minneapolis, MN — May 8 2027",
       "date": "2027-05-07",
@@ -6968,6 +7885,46 @@
       "buckets": [
         "japanese-metal"
       ]
+    },
+    {
+      "id": "1k61qurbupr",
+      "name": "The HU + Apocalyptica + SKÁLD @ Hard Rock Casino Ottawa — Ottawa, ON — May 8 2027",
+      "date": "2027-05-08",
+      "venue": "Hard Rock Casino Ottawa",
+      "city": "Ottawa",
+      "state": "ON",
+      "bands": [
+        "The HU",
+        "Apocalyptica",
+        "SKÁLD"
+      ],
+      "description": "Mongolian Hunnu rock and Finnish cello metal reunite for a second North American co headline run, with French Nordic folk collective SKÁLD opening. The tour wraps at Boardwalk Rock in Ocean City on May 16.",
+      "ticketUrl": "https://metalinjection.net/tour-dates/the-hu-apocalyptica-2027-tour-dates",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbupr",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurbunn",
+      "name": "Judas Priest @ Harrah's Cherokee Casino Resort Event Center — Cherokee, NC — May 8 2027",
+      "date": "2027-05-08",
+      "venue": "Harrah's Cherokee Casino Resort Event Center",
+      "city": "Cherokee",
+      "state": "NC",
+      "bands": [
+        "Judas Priest"
+      ],
+      "description": "The Metal Gods take the Only The Strong Survive Tour across the US in spring 2027, a headline night without the In This Moment support slot. No Florida dates on this run.",
+      "ticketUrl": "https://www.instagram.com/judaspriest/p/Dg-hg0HFBRn/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbunn",
+      "buckets": []
     },
     {
       "id": "86bd2zpw9",
@@ -7030,6 +7987,26 @@
       ]
     },
     {
+      "id": "1k61qurbupt",
+      "name": "The HU + Apocalyptica + SKÁLD @ The Theatre at Great Canadian Toronto — Toronto, ON — May 9 2027",
+      "date": "2027-05-09",
+      "venue": "The Theatre at Great Canadian Toronto",
+      "city": "Toronto",
+      "state": "ON",
+      "bands": [
+        "The HU",
+        "Apocalyptica",
+        "SKÁLD"
+      ],
+      "description": "Mongolian Hunnu rock and Finnish cello metal reunite for a second North American co headline run, with French Nordic folk collective SKÁLD opening. The tour wraps at Boardwalk Rock in Ocean City on May 16.",
+      "ticketUrl": "https://metalinjection.net/tour-dates/the-hu-apocalyptica-2027-tour-dates",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbupt",
+      "buckets": []
+    },
+    {
       "id": "86bd2zpwa",
       "name": "Broken By The Scream @ Beer City Music Hall — Oklahoma City, OK — May 11 2027",
       "date": "2027-05-10",
@@ -7050,6 +8027,47 @@
       ]
     },
     {
+      "id": "1k61qurbupu",
+      "name": "The HU + Apocalyptica + SKÁLD @ London Music Hall — London, ON — May 10 2027",
+      "date": "2027-05-10",
+      "venue": "London Music Hall",
+      "city": "London",
+      "state": "ON",
+      "bands": [
+        "The HU",
+        "Apocalyptica",
+        "SKÁLD"
+      ],
+      "description": "Mongolian Hunnu rock and Finnish cello metal reunite for a second North American co headline run, with French Nordic folk collective SKÁLD opening. The tour wraps at Boardwalk Rock in Ocean City on May 16.",
+      "ticketUrl": "https://metalinjection.net/tour-dates/the-hu-apocalyptica-2027-tour-dates",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbupu",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurbunp",
+      "name": "Judas Priest + In This Moment @ Saint Louis Music Park — St. Louis, MO — May 10 2027",
+      "date": "2027-05-10",
+      "venue": "Saint Louis Music Park",
+      "city": "St. Louis",
+      "state": "MO",
+      "bands": [
+        "Judas Priest",
+        "In This Moment"
+      ],
+      "description": "The Metal Gods take the Only The Strong Survive Tour across the US in spring 2027, with In This Moment as special guests. No Florida dates on this run.",
+      "ticketUrl": "https://www.instagram.com/judaspriest/p/Dg-hg0HFBRn/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbunp",
+      "buckets": []
+    },
+    {
       "id": "1k61qurb57u",
       "name": "SiM @ The Basement East — Nashville, TN — May 11 2027",
       "date": "2027-05-11",
@@ -7067,6 +8085,47 @@
       "buckets": [
         "japanese-metal"
       ]
+    },
+    {
+      "id": "1k61qurbupv",
+      "name": "The HU + Apocalyptica + SKÁLD @ Buffalo RiverWorks — Buffalo, NY — May 11 2027",
+      "date": "2027-05-11",
+      "venue": "Buffalo RiverWorks",
+      "city": "Buffalo",
+      "state": "NY",
+      "bands": [
+        "The HU",
+        "Apocalyptica",
+        "SKÁLD"
+      ],
+      "description": "Mongolian Hunnu rock and Finnish cello metal reunite for a second North American co headline run, with French Nordic folk collective SKÁLD opening. The tour wraps at Boardwalk Rock in Ocean City on May 16.",
+      "ticketUrl": "https://metalinjection.net/tour-dates/the-hu-apocalyptica-2027-tour-dates",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbupv",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurbunq",
+      "name": "Judas Priest + In This Moment @ PNC Pavilion — Cincinnati, OH — May 11 2027",
+      "date": "2027-05-11",
+      "venue": "PNC Pavilion",
+      "city": "Cincinnati",
+      "state": "OH",
+      "bands": [
+        "Judas Priest",
+        "In This Moment"
+      ],
+      "description": "The Metal Gods take the Only The Strong Survive Tour across the US in spring 2027, with In This Moment as special guests. No Florida dates on this run.",
+      "ticketUrl": "https://www.instagram.com/judaspriest/p/Dg-hg0HFBRn/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbunq",
+      "buckets": []
     },
     {
       "id": "86bd9jry7",
@@ -7126,6 +8185,45 @@
       ]
     },
     {
+      "id": "1k61qurbupw",
+      "name": "The HU + Apocalyptica + SKÁLD @ Archer Music Hall — Allentown, PA — May 13 2027",
+      "date": "2027-05-13",
+      "venue": "Archer Music Hall",
+      "city": "Allentown",
+      "state": "PA",
+      "bands": [
+        "The HU",
+        "Apocalyptica",
+        "SKÁLD"
+      ],
+      "description": "Mongolian Hunnu rock and Finnish cello metal reunite for a second North American co headline run, with French Nordic folk collective SKÁLD opening. The tour wraps at Boardwalk Rock in Ocean City on May 16.",
+      "ticketUrl": "https://metalinjection.net/tour-dates/the-hu-apocalyptica-2027-tour-dates",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbupw",
+      "buckets": []
+    },
+    {
+      "id": "1k61qurbunt",
+      "name": "Judas Priest + In This Moment @ Everwise Amphitheater at White River State Park — Indianapolis, IN — May 13 2027",
+      "date": "2027-05-13",
+      "venue": "Everwise Amphitheater at White River State Park",
+      "city": "Indianapolis",
+      "state": "IN",
+      "bands": [
+        "Judas Priest",
+        "In This Moment"
+      ],
+      "description": "The Metal Gods take the Only The Strong Survive Tour across the US in spring 2027, with In This Moment as special guests. No Florida dates on this run.",
+      "ticketUrl": "https://www.instagram.com/judaspriest/p/Dg-hg0HFBRn/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbunt",
+      "buckets": []
+    },
+    {
       "id": "86bd8y9ea",
       "name": "Milwaukee Metal Fest 2027 @ The Rave/Eagles Club — Milwaukee, WI — May 14-16 2027",
       "date": "2027-05-14",
@@ -7143,6 +8241,24 @@
       "buckets": [
         "key-festivals"
       ]
+    },
+    {
+      "id": "1k61qurbuqn",
+      "name": "Boardwalk Rock 2027 @ Ocean City Boardwalk — Ocean City, MD — May 14-16 2027",
+      "date": "2027-05-14",
+      "venue": "Ocean City Boardwalk",
+      "city": "Ocean City",
+      "country": "MD — May 14-16 2027",
+      "bands": [
+        "Boardwalk Rock 2027"
+      ],
+      "description": "Three days on the Ocean City beach. Friday: Korn, Breaking Benjamin, The Prodigy. Saturday: Bad Omens, Good Charlotte, Marilyn Manson. Sunday: Iron Maiden, Alice in Chains, Judas Priest. Also on the bill: Cypress Hill, Motionless in White, Sleeping With Sirens, Slash, Bullet For…",
+      "ticketUrl": "https://www.instagram.com/theprettyreckless/p/DfH_TQ-JdPp/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbuqn",
+      "buckets": []
     },
     {
       "id": "86bd8y9ec",
@@ -7184,6 +8300,49 @@
       "clickupUrl": "https://app.clickup.com/t/86bcq5npg",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurbupx",
+      "name": "The HU + Apocalyptica + SKÁLD @ Wellmont Theater — Montclair, NJ — May 15 2027",
+      "date": "2027-05-15",
+      "venue": "Wellmont Theater",
+      "city": "Montclair",
+      "state": "NJ",
+      "bands": [
+        "The HU",
+        "Apocalyptica",
+        "SKÁLD"
+      ],
+      "description": "Mongolian Hunnu rock and Finnish cello metal reunite for a second North American co headline run, with French Nordic folk collective SKÁLD opening. The tour wraps at Boardwalk Rock in Ocean City on May 16.",
+      "ticketUrl": "https://metalinjection.net/tour-dates/the-hu-apocalyptica-2027-tour-dates",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbupx",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurbunr",
+      "name": "Judas Priest + In This Moment @ Truliant Amphitheater — Charlotte, NC — May 15 2027",
+      "date": "2027-05-15",
+      "venue": "Truliant Amphitheater",
+      "city": "Charlotte",
+      "state": "NC",
+      "bands": [
+        "Judas Priest",
+        "In This Moment"
+      ],
+      "description": "The Metal Gods take the Only The Strong Survive Tour across the US in spring 2027, with In This Moment as special guests. No Florida dates on this run.",
+      "ticketUrl": "https://www.instagram.com/judaspriest/p/Dg-hg0HFBRn/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbunr",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -7268,6 +8427,27 @@
       ]
     },
     {
+      "id": "1k61qurbunu",
+      "name": "Judas Priest + In This Moment @ Appalachian Wireless Arena — Pikeville, KY — May 18 2027",
+      "date": "2027-05-18",
+      "venue": "Appalachian Wireless Arena",
+      "city": "Pikeville",
+      "state": "KY",
+      "bands": [
+        "Judas Priest",
+        "In This Moment"
+      ],
+      "description": "The Metal Gods take the Only The Strong Survive Tour across the US in spring 2027, with In This Moment as special guests. No Florida dates on this run.",
+      "ticketUrl": "https://www.instagram.com/judaspriest/p/Dg-hg0HFBRn/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbunu",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "1k61qurb582",
       "name": "SiM @ The Echo Lounge & Music Hall — Dallas, TX — May 19 2027",
       "date": "2027-05-19",
@@ -7285,6 +8465,25 @@
       "buckets": [
         "japanese-metal"
       ]
+    },
+    {
+      "id": "1k61qurbunv",
+      "name": "Judas Priest + In This Moment @ Dow Events Center — Saginaw, MI — May 19 2027",
+      "date": "2027-05-19",
+      "venue": "Dow Events Center",
+      "city": "Saginaw",
+      "state": "MI",
+      "bands": [
+        "Judas Priest",
+        "In This Moment"
+      ],
+      "description": "The Metal Gods take the Only The Strong Survive Tour across the US in spring 2027, with In This Moment as special guests. No Florida dates on this run.",
+      "ticketUrl": "https://www.instagram.com/judaspriest/p/Dg-hg0HFBRn/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbunv",
+      "buckets": []
     },
     {
       "id": "86bd8y9ee",
@@ -7325,6 +8524,25 @@
       ]
     },
     {
+      "id": "1k61qurbunw",
+      "name": "Judas Priest + In This Moment @ Huntington Center — Toledo, OH — May 21 2027",
+      "date": "2027-05-21",
+      "venue": "Huntington Center",
+      "city": "Toledo",
+      "state": "OH",
+      "bands": [
+        "Judas Priest",
+        "In This Moment"
+      ],
+      "description": "The Metal Gods take the Only The Strong Survive Tour across the US in spring 2027, with In This Moment as special guests. No Florida dates on this run.",
+      "ticketUrl": "https://www.instagram.com/judaspriest/p/Dg-hg0HFBRn/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbunw",
+      "buckets": []
+    },
+    {
       "id": "86bc4ytu9",
       "name": "Metallica + Limp Bizkit + Avatar @ Alamodome — San Antonio, TX — May 22 2027",
       "date": "2027-05-22",
@@ -7342,6 +8560,104 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bc4ytu9",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurbunx",
+      "name": "Judas Priest + In This Moment @ Vibrant Arena — Moline, IL — May 23 2027",
+      "date": "2027-05-23",
+      "venue": "Vibrant Arena",
+      "city": "Moline",
+      "state": "IL",
+      "bands": [
+        "Judas Priest",
+        "In This Moment"
+      ],
+      "description": "The Metal Gods take the Only The Strong Survive Tour across the US in spring 2027, with In This Moment as special guests. No Florida dates on this run.",
+      "ticketUrl": "https://www.instagram.com/judaspriest/p/Dg-hg0HFBRn/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbunx",
+      "buckets": []
+    },
+    {
+      "id": "1k61qurbuny",
+      "name": "Judas Priest + In This Moment @ Vibrant Music Hall — Waukee, IA — May 25 2027",
+      "date": "2027-05-25",
+      "venue": "Vibrant Music Hall",
+      "city": "Waukee",
+      "state": "IA",
+      "bands": [
+        "Judas Priest",
+        "In This Moment"
+      ],
+      "description": "The Metal Gods take the Only The Strong Survive Tour across the US in spring 2027, with In This Moment as special guests. No Florida dates on this run.",
+      "ticketUrl": "https://www.instagram.com/judaspriest/p/Dg-hg0HFBRn/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbuny",
+      "buckets": []
+    },
+    {
+      "id": "1k61qurbunz",
+      "name": "Judas Priest + In This Moment @ Maverik Center — Salt Lake City, UT — May 27 2027",
+      "date": "2027-05-27",
+      "venue": "Maverik Center",
+      "city": "Salt Lake City",
+      "state": "UT",
+      "bands": [
+        "Judas Priest",
+        "In This Moment"
+      ],
+      "description": "The Metal Gods take the Only The Strong Survive Tour across the US in spring 2027, with In This Moment as special guests. No Florida dates on this run.",
+      "ticketUrl": "https://www.instagram.com/judaspriest/p/Dg-hg0HFBRn/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbunz",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurbup0",
+      "name": "Judas Priest @ Reno Events Center — Reno, NV — May 28 2027",
+      "date": "2027-05-28",
+      "venue": "Reno Events Center",
+      "city": "Reno",
+      "state": "NV",
+      "bands": [
+        "Judas Priest"
+      ],
+      "description": "The Metal Gods take the Only The Strong Survive Tour across the US in spring 2027, a headline night without the In This Moment support slot. No Florida dates on this run.",
+      "ticketUrl": "https://www.instagram.com/judaspriest/p/Dg-hg0HFBRn/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbup0",
+      "buckets": []
+    },
+    {
+      "id": "1k61qurbup1",
+      "name": "Judas Priest + In This Moment @ Fontainebleau — Las Vegas, NV — May 30 2027",
+      "date": "2027-05-30",
+      "venue": "Fontainebleau",
+      "city": "Las Vegas",
+      "state": "NV",
+      "bands": [
+        "Judas Priest",
+        "In This Moment"
+      ],
+      "description": "The Metal Gods take the Only The Strong Survive Tour across the US in spring 2027, with In This Moment as special guests. No Florida dates on this run.",
+      "ticketUrl": "https://www.instagram.com/judaspriest/p/Dg-hg0HFBRn/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbup1",
       "buckets": [
         "interesting-elsewhere"
       ]
@@ -7660,6 +8976,46 @@
       "clickupUrl": "https://app.clickup.com/t/86bd6kkzq",
       "buckets": [
         "key-festivals"
+      ]
+    },
+    {
+      "id": "1k61qurbuqq",
+      "name": "Accept @ Nova Rock — Nickelsdorf, Austria — Jun 9-12 2027",
+      "date": "2027-06-09",
+      "venue": "Nova Rock",
+      "city": "Nickelsdorf",
+      "country": "Austria — Jun 9-12 2027",
+      "bands": [
+        "Accept"
+      ],
+      "description": "Accept play the Thursday at Nova Rock, a day topped by The Smashing Pumpkins and Evanescence.",
+      "ticketUrl": "https://www.instagram.com/novarockfestival/p/DgcZayDNhVo/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbuqq",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurbuqp",
+      "name": "Arch Enemy @ Nova Rock — Nickelsdorf, Austria — Jun 9-12 2027",
+      "date": "2027-06-09",
+      "venue": "Nova Rock",
+      "city": "Nickelsdorf",
+      "country": "Austria — Jun 9-12 2027",
+      "bands": [
+        "Arch Enemy"
+      ],
+      "description": "Arch Enemy land on the Friday bill at Austria's biggest rock festival, alongside Faith No More, Placebo and Lorna Shore.",
+      "ticketUrl": "https://www.instagram.com/novarockfestival/p/DgcZayDNhVo/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbuqp",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
