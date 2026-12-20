@@ -1,109 +1,6 @@
 {
-  "generatedAt": "2026-12-19T07:01:20.229Z",
+  "generatedAt": "2026-12-20T07:01:19.183Z",
   "entries": [
-    {
-      "id": "86bcmjvbc",
-      "name": "Edge of Paradise + Dominum + The Night Flight Orchestra @ Backstage — Munich, Germany — Dec 19 2026",
-      "date": "2026-12-19",
-      "venue": "Backstage",
-      "city": "Munich",
-      "country": "Germany",
-      "bands": [
-        "Edge of Paradise",
-        "Dominum",
-        "The Night Flight Orchestra"
-      ],
-      "description": "Night Is Calling Tour 2026: Dominum + The Night Flight Orchestra + Edge of Paradise, Munich.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bcmjvbc",
-      "buckets": [
-        "japanese-metal"
-      ]
-    },
-    {
-      "id": "86bd79g6f",
-      "name": "Two Piece @ The Albatross — Jacksonville, FL — Dec 19 2026",
-      "date": "2026-12-19",
-      "venue": "The Albatross",
-      "city": "Jacksonville",
-      "state": "FL",
-      "bands": [
-        "Two Piece"
-      ],
-      "description": "Hometown night for Two Piece at The Albatross, the middle stop of the XMas Classic 2026 tour's Florida finish.",
-      "ticketUrl": "https://metalgigs.us/two-piece-announce-xmas-classic-2026-tour-with-100-demons-joining-the-tampa-finale/",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd79g6f",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bbz59pj",
-      "name": "HAGANE @ Sapporo SPiCE — Sapporo, Japan — Dec 19 2026",
-      "date": "2026-12-19",
-      "venue": "Sapporo SPiCE",
-      "city": "Sapporo",
-      "country": "Japan",
-      "bands": [
-        "HAGANE"
-      ],
-      "description": "HAGANE New Album Release Tour「Through the Night」 — Sapporo night 1 of 2.",
-      "ticketUrl": "https://gekirock.com/news/2026/08/hagane_through_the_night_release.php",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bbz59pj",
-      "buckets": [
-        "japanese-metal"
-      ]
-    },
-    {
-      "id": "86bbuyjm5",
-      "name": "Green Jelly @ Brass Mug — Tampa, FL — Dec 19 2026",
-      "date": "2026-12-19",
-      "venue": "Brass Mug",
-      "city": "Tampa",
-      "state": "FL",
-      "bands": [
-        "Green Jelly"
-      ],
-      "description": "Green Jelly — 45th Anniversary Tour, third Florida stop after Fort Pierce (Dec 17) and Sanford (Dec 18).",
-      "ticketUrl": "https://www.bandsintown.com/e/1039055623-green-jell-o-at-the-brass-mug",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bbuyjm5",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bd4yf4y",
-      "name": "The Bunny The Bear + Dot Dot Curve + Player Vs Environment @ Conduit — Winter Park (Orlando), FL — Dec 19 2026",
-      "date": "2026-12-19",
-      "venue": "Conduit",
-      "city": "Winter Park (Orlando)",
-      "state": "FL",
-      "bands": [
-        "The Bunny The Bear",
-        "Dot Dot Curve",
-        "Player Vs Environment"
-      ],
-      "description": "Post-hardcore oddballs The Bunny The Bear headline Conduit with Dot Dot Curve and Player Vs Environment.",
-      "ticketUrl": "https://www.ticketweb.com/event/the-bunny-the-bear-dot-conduit-tickets/14451424",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd4yf4y",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
     {
       "id": "86bcmjvdd",
       "name": "Edge of Paradise + Dominum + The Night Flight Orchestra @ Hirsch — Nuremberg, Germany — Dec 20 2026",
@@ -266,6 +163,29 @@
       "clickupUrl": "https://app.clickup.com/t/86bbwe8tg",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurbx42",
+      "name": "Made of Metal (Judas Priest Painkiller Tribute) + Eternal Steel + Faethom + Shadow Reborn @ Culture Room — Fort Lauderdale, FL — Dec 26 2026",
+      "date": "2026-12-26",
+      "venue": "Culture Room",
+      "city": "Fort Lauderdale",
+      "state": "FL",
+      "bands": [
+        "Made of Metal (Judas Priest Painkiller Tribute)",
+        "Eternal Steel",
+        "Faethom",
+        "Shadow Reborn"
+      ],
+      "description": "Metal. Source: https://www.ticketmaster.com/event/0D006570FA05B3D2 — added via South Florida venue sweep.",
+      "ticketUrl": "https://www.ticketmaster.com/event/0D006570FA05B3D2",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbx42",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -1011,6 +931,50 @@
       ]
     },
     {
+      "id": "1k61qurbx45",
+      "name": "HR of Bad Brains & The Human Rights Movement + ¡Fuákata! @ Las Rosas — Miami, FL — Jan 13 2027",
+      "date": "2027-01-13",
+      "venue": "Las Rosas",
+      "city": "Miami",
+      "state": "FL",
+      "bands": [
+        "HR of Bad Brains",
+        "The Human Rights Movement",
+        "¡Fuákata!"
+      ],
+      "description": "Punk (Bad Brains' HR). Source: https://www.miamiandbeaches.com/event/hr-of-bad-brains-and-the-human-rights-movement/44449 — added via South Florida venue sweep.",
+      "ticketUrl": "https://www.miamiandbeaches.com/event/hr-of-bad-brains-and-the-human-rights-movement/44449",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbx45",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurbx44",
+      "name": "FILTH! + Resistor + Slam Band @ Propaganda — Lake Worth, FL — Jan 13 2027",
+      "date": "2027-01-13",
+      "venue": "Propaganda",
+      "city": "Lake Worth",
+      "state": "FL",
+      "bands": [
+        "FILTH!",
+        "Resistor",
+        "Slam Band"
+      ],
+      "description": "Hardcore. Source: https://metalgigs.us/events/filth-resistor-slam-band-6/ — added via South Florida venue sweep.",
+      "ticketUrl": "https://metalgigs.us/events/filth-resistor-slam-band-6/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbx44",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bd5hkrn",
       "name": "As Cities Burn @ Come and Take It Live — Austin, TX — Jan 13 2027",
       "date": "2027-01-13",
@@ -1209,6 +1173,26 @@
       "clickupUrl": "https://app.clickup.com/t/86bbz59u6",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurbx46",
+      "name": "VAZUM @ Las Rosas — Miami, FL — Jan 16 2027",
+      "date": "2027-01-16",
+      "venue": "Las Rosas",
+      "city": "Miami",
+      "state": "FL",
+      "bands": [
+        "VAZUM"
+      ],
+      "description": "Deathrock/goth. Source: https://www.songkick.com/concerts/43573144-vazum-at-las-rosas — added via South Florida venue sweep.",
+      "ticketUrl": "https://www.songkick.com/concerts/43573144-vazum-at-las-rosas",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbx46",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -1770,6 +1754,28 @@
       ]
     },
     {
+      "id": "1k61qurbx47",
+      "name": "Omar Doom + L.U.S.T. + Offerings @ Las Rosas — Miami, FL — Jan 24 2027",
+      "date": "2027-01-24",
+      "venue": "Las Rosas",
+      "city": "Miami",
+      "state": "FL",
+      "bands": [
+        "Omar Doom",
+        "L.U.S.T.",
+        "Offerings"
+      ],
+      "description": "Darkwave/post-punk (live bands). Source: https://www.miamiandbeaches.com/event/omar-doom-l-u-s-t-offerings-dj-lady-reaper/44493 — added via South Florida venue sweep.",
+      "ticketUrl": "https://www.miamiandbeaches.com/event/omar-doom-l-u-s-t-offerings-dj-lady-reaper/44493",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbx47",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bd7mkwx",
       "name": "Big Ass Truck I.E. + Pintglass + Tempers Fray @ Downstairs at The Dome — London, UK — Jan 24 2027",
       "date": "2027-01-24",
@@ -2022,6 +2028,28 @@
       "clickupUrl": "https://app.clickup.com/t/86bbu7949",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurbx49",
+      "name": "The Family Ghouls + Wolf Wench and Her Sexy Plague Doctors + The Grey Tones @ Respectable Street — West Palm Beach, FL — Jan 30 2027",
+      "date": "2027-01-30",
+      "venue": "Respectable Street",
+      "city": "West Palm Beach",
+      "state": "FL",
+      "bands": [
+        "The Family Ghouls",
+        "Wolf Wench and Her Sexy Plague Doctors",
+        "The Grey Tones"
+      ],
+      "description": "Horror-punk. Source: https://americanarenas.com/events/the-family-ghouls-wolf-wench-and-her-sexy-plague-doctors-and-the-grey-tones-west-palm-beach-respectable-street-saturday-january-30-2027-9-00-pm/ — added via South Florida venue sweep.",
+      "ticketUrl": "https://americanarenas.com/events/the-family-ghouls-wolf-wench-and-her-sexy-plague-doctors-and-the-grey-tones-west-palm-beach-respectable-street-saturday-january-30-2027-9-00-pm/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbx49",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -2799,6 +2827,28 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bbeb6f2",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurbx4a",
+      "name": "Violent Vickie + Deep Red + Brother Ghost @ Propaganda — Lake Worth, FL — Feb 12 2027",
+      "date": "2027-02-12",
+      "venue": "Propaganda",
+      "city": "Lake Worth",
+      "state": "FL",
+      "bands": [
+        "Violent Vickie",
+        "Deep Red",
+        "Brother Ghost"
+      ],
+      "description": "Darkwave/synth-punk. Source: https://www.songkick.com/concerts/43506056-violent-vickie-at-propaganda — added via South Florida venue sweep.",
+      "ticketUrl": "https://www.songkick.com/concerts/43506056-violent-vickie-at-propaganda",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbx4a",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -3729,6 +3779,26 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bd7e1rd",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurbx48",
+      "name": "DONEFOR @ The Banyan Live — West Palm Beach, FL — Feb 26 2027",
+      "date": "2027-02-26",
+      "venue": "The Banyan Live",
+      "city": "West Palm Beach",
+      "state": "FL",
+      "bands": [
+        "DONEFOR"
+      ],
+      "description": "Metalcore. Source: https://www.songkick.com/concerts/43571891-donefor-at-banyan-live — added via South Florida venue sweep.",
+      "ticketUrl": "https://www.songkick.com/concerts/43571891-donefor-at-banyan-live",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbx48",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -4665,6 +4735,29 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bbu78nr",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurbx01",
+      "name": "Staind + Seether + Hoobastank + Hinder @ iTHINK Financial Amphitheatre — West Palm Beach, FL — Mar 13 2027",
+      "date": "2027-03-13",
+      "venue": "iTHINK Financial Amphitheatre",
+      "city": "West Palm Beach",
+      "state": "FL",
+      "bands": [
+        "Staind",
+        "Seether",
+        "Hoobastank",
+        "Hinder"
+      ],
+      "description": "The Break the Cycle 25th Anniversary Tour plays its second Florida night under the open sky in West Palm Beach, one night after Tampa, with Seether, Hoobastank and Hinder on the bill.",
+      "ticketUrl": "https://blabbermouth.net/news/staind-announces-second-leg-of-north-american-break-the-cycle-25th-anniversary-tour-with-seether-hoobastank-and-hinder",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbx01",
       "buckets": [
         "florida-metal-scene"
       ]
