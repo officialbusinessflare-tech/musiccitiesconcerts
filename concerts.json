@@ -1,88 +1,6 @@
 {
-  "generatedAt": "2026-12-20T07:01:19.183Z",
+  "generatedAt": "2026-12-21T07:01:21.737Z",
   "entries": [
-    {
-      "id": "86bcmjvdd",
-      "name": "Edge of Paradise + Dominum + The Night Flight Orchestra @ Hirsch — Nuremberg, Germany — Dec 20 2026",
-      "date": "2026-12-20",
-      "venue": "Hirsch",
-      "city": "Nuremberg",
-      "country": "Germany",
-      "bands": [
-        "Edge of Paradise",
-        "Dominum",
-        "The Night Flight Orchestra"
-      ],
-      "description": "Night Is Calling Tour 2026: Dominum + The Night Flight Orchestra + Edge of Paradise, Nuremberg.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bcmjvdd",
-      "buckets": [
-        "japanese-metal"
-      ]
-    },
-    {
-      "id": "86bd8qmm5",
-      "name": "Christmas Slammer Toy Drive 2026: Spiritual Chaos + In Decline @ The Orpheum — Tampa, FL — Dec 20 2026",
-      "date": "2026-12-20",
-      "venue": "The Orpheum",
-      "city": "Tampa",
-      "state": "FL",
-      "bands": [
-        "Christmas Slammer Toy Drive 2026: Spiritual Chaos",
-        "In Decline"
-      ],
-      "description": "The second annual Christmas Slammer, a heavy metal toy drive with ten Tampa Bay bands: Spiritual Chaos, Heartbreak For 2, Mezzanine, Broken Beautiful, Trench Rest, Veneficus, Blush, Stop Making Noise, Deliria and In Decline.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd8qmm5",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bd79g6h",
-      "name": "Two Piece + 100 Demons @ S.P.O.T. FVC — Tampa, FL — Dec 20 2026",
-      "date": "2026-12-20",
-      "venue": "S.P.O.T. FVC",
-      "city": "Tampa",
-      "state": "FL",
-      "bands": [
-        "Two Piece",
-        "100 Demons"
-      ],
-      "description": "The XMas Classic 2026 tour wraps in Tampa, with hardcore veterans 100 Demons joining Two Piece for the finale.",
-      "ticketUrl": "https://metalgigs.us/two-piece-announce-xmas-classic-2026-tour-with-100-demons-joining-the-tampa-finale/",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd79g6h",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bbz59q5",
-      "name": "HAGANE @ Sapporo SPiCE — Sapporo, Japan — Dec 20 2026",
-      "date": "2026-12-20",
-      "venue": "Sapporo SPiCE",
-      "city": "Sapporo",
-      "country": "Japan",
-      "bands": [
-        "HAGANE"
-      ],
-      "description": "HAGANE New Album Release Tour「Through the Night」 — Sapporo night 2 of 2.",
-      "ticketUrl": "https://gekirock.com/news/2026/08/hagane_through_the_night_release.php",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bbz59q5",
-      "buckets": [
-        "japanese-metal"
-      ]
-    },
     {
       "id": "86bb0uvk0",
       "name": "Gladio Tempus + Eternal Warrior @ Kelly's Pub — Fort Lauderdale, FL — Dec 22 2026",
@@ -3989,6 +3907,26 @@
       ]
     },
     {
+      "id": "1k61qurbxkr",
+      "name": "Heart @ Hard Rock Live — Hollywood, FL — Feb 28 2027",
+      "date": "2027-02-28",
+      "venue": "Hard Rock Live",
+      "city": "Hollywood",
+      "state": "FL",
+      "bands": [
+        "Heart"
+      ],
+      "description": "Ann and Nancy Wilson bring Heart back to Hard Rock Live at Seminole Hard Rock Hollywood on Sunday night at 8 PM, the opening date of their 2027 run and Ann's return to the stage after surgery. \"Barracuda,\" \"Crazy On You\" and the rest of the catalog, five decades in. Source:…",
+      "ticketUrl": "https://casino.hardrock.com/en/hollywood/events/heart",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbxkr",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bckgk6c",
       "name": "Drive-By Truckers @ Culture Room — Fort Lauderdale, FL — Feb 27 2027",
       "date": "2027-02-28",
@@ -6913,6 +6851,29 @@
       "clickupUrl": "https://app.clickup.com/t/86bcke3t3",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurbxkt",
+      "name": "Starset + Set It Off + Anberlin + Zero 9:36 @ Hard Rock Live — Orlando, FL — Apr 16 2027",
+      "date": "2027-04-16",
+      "venue": "Hard Rock Live",
+      "city": "Orlando",
+      "state": "FL",
+      "bands": [
+        "Starset",
+        "Set It Off",
+        "Anberlin",
+        "Zero 9:36"
+      ],
+      "description": "Cinematic rock collective Starset brings its 2027 revelations headline tour to Hard Rock Live Orlando, the only Florida stop on the run. Tampa formed Set It Off and Winter Haven's own Anberlin make it a homecoming bill, with Zero 9:36 opening. Source:…",
+      "ticketUrl": "https://metalinjection.net/tour-dates/starset-2027-tour-dates",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurbxkt",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
