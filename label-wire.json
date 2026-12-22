@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T13:09:22.000Z",
+  "generatedAt": "2026-12-22T15:58:00.000Z",
   "labels": [
     {
       "id": "napalm",
@@ -86,6 +86,24 @@
     }
   ],
   "entries": [
+    {
+      "kind": "send",
+      "date": "2026-12-22",
+      "label": "napalm",
+      "artist": "MANNTRA",
+      "headline": "Croatian folk metal band releases fourth single \"Iron Storm\" with official video and announces a Wild Hunt headline tour starting November 25, 2027. New album Wild Hunt out December 25, 2026.",
+      "type": "Single",
+      "releaseDate": "2026-12-25"
+    },
+    {
+      "kind": "send",
+      "date": "2026-12-21",
+      "label": "napalm",
+      "artist": "FAUN",
+      "headline": "German medieval folk band signs with Napalm Records and releases new single \"Winter\" with official video, out on 12 inch vinyl February 5, 2027. An 18-show US and Canada tour starts April 8, 2027.",
+      "type": "Single",
+      "releaseDate": "2027-02-05"
+    },
     {
       "kind": "send",
       "date": "2026-12-17",
