@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:58:00.000Z",
+  "generatedAt": "2026-12-24T13:20:00.000Z",
   "labels": [
     {
       "id": "napalm",
@@ -83,6 +83,14 @@
       "id": "metropolis",
       "name": "Metropolis Records",
       "url": "https://www.metropolis-records.com"
+    },
+    {
+      "id": "steamsteel",
+      "name": "Steam Steel Records"
+    },
+    {
+      "id": "masterworks",
+      "name": "Masterworks"
     }
   ],
   "entries": [
@@ -758,6 +766,33 @@
       "headline": "Austrian symphonic metal band returns with new album Melancholia, led by the single \"Lucretia's Fall.\"",
       "type": "Album",
       "releaseDate": "2027-02-12"
+    },
+    {
+      "kind": "pick",
+      "date": "2027-01-15",
+      "label": "napalm",
+      "artist": "HAGANE",
+      "headline": "Tokyo power metal band's third album Through the Night gets its first physical release outside Japan, on CD and vinyl.",
+      "type": "Album",
+      "releaseDate": "2027-01-15"
+    },
+    {
+      "kind": "pick",
+      "date": "2027-02-10",
+      "label": "steamsteel",
+      "artist": "FATE GEAR",
+      "headline": "Japanese steampunk metal outfit returns with Road of Briars, the fourth chapter of the Shadows of Hades Saga, including a cover of Powerwolf's \"Demons Are a Girl's Best Friend.\"",
+      "type": "EP",
+      "releaseDate": "2027-02-10"
+    },
+    {
+      "kind": "pick",
+      "date": "2027-02-17",
+      "label": "masterworks",
+      "artist": "NEMOPHILA",
+      "headline": "Tokyo metal band releases its first career-spanning best-of, NEMOPHILA BEST, with 15 remastered tracks running from debut album REVIVE to the latest EP.",
+      "type": "Album",
+      "releaseDate": "2027-02-17"
     }
   ]
 }
