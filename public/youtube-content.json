@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-23T07:01:34.455Z",
+  "fetchedAt": "2026-12-24T07:01:33.673Z",
   "channels": {
     "tmc": {
       "handle": "@themusiccitiespodcast",
       "channelId": "UCAvi7dTuTLh9RWp55ikyglg",
       "title": "The Music Cities ",
       "subscriberCount": 160000,
-      "videoCount": 376,
+      "videoCount": 378,
       "recentLongform": [
         {
           "id": "E41M0ML9lsU",
@@ -389,6 +389,40 @@
         }
       ],
       "recentShorts": [
+        {
+          "id": "bpU42BtetN0",
+          "title": "Sabaton in a Hall Named for the War Dead | Fort Lauderdale Live Review",
+          "publishedAt": "2026-12-24T04:09:35Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/bpU42BtetN0/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/bpU42BtetN0/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/bpU42BtetN0/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/bpU42BtetN0/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/bpU42BtetN0/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "duration": "PT0S",
+          "durationSeconds": 0
+        },
         {
           "id": "TdoWKs8Bbp4",
           "title": "Seven Kingdoms: We're a Kickstarter Band | 時間をかけて育つバンド",
@@ -806,40 +840,6 @@
           },
           "duration": "PT1M14S",
           "durationSeconds": 74
-        },
-        {
-          "id": "WeA82RbDPzw",
-          "title": "The Music Cities Shirt Travels",
-          "publishedAt": "2026-11-27T20:33:56Z",
-          "thumbnails": {
-            "default": {
-              "url": "https://i.ytimg.com/vi/WeA82RbDPzw/default.jpg",
-              "width": 120,
-              "height": 90
-            },
-            "medium": {
-              "url": "https://i.ytimg.com/vi/WeA82RbDPzw/mqdefault.jpg",
-              "width": 320,
-              "height": 180
-            },
-            "high": {
-              "url": "https://i.ytimg.com/vi/WeA82RbDPzw/hqdefault.jpg",
-              "width": 480,
-              "height": 360
-            },
-            "standard": {
-              "url": "https://i.ytimg.com/vi/WeA82RbDPzw/sddefault.jpg",
-              "width": 640,
-              "height": 480
-            },
-            "maxres": {
-              "url": "https://i.ytimg.com/vi/WeA82RbDPzw/maxresdefault.jpg",
-              "width": 1280,
-              "height": 720
-            }
-          },
-          "duration": "PT47S",
-          "durationSeconds": 47
         }
       ]
     },
