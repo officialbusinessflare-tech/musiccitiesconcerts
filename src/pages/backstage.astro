@@ -1,0 +1,136 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import SceneNav from '../components/SceneNav.astro';
+import Footer from '../components/Footer.astro';
+
+/**
+ * /backstage - what YouTube members (Backstage) get first.
+ * Each card links straight to the video, never the general join page.
+ * Status flips from "Members first" to "Now public" on the publicOn date
+ * at build time; the nightly rebuild keeps it current.
+ * Reactions go public 2 weeks after members; episodes and reviews after 2 days.
+ */
+
+type Item = {
+  name: string;
+  kind: string;
+  title: string;
+  dek: string;
+  membersId: string;   // members-only video
+  publicId?: string;   // public video, if it is a separate upload
+  publicOn: string;    // YYYY-MM-DD, America/New_York
+};
+
+const items: Item[] = [
+  {
+    name: 'Sabaton',
+    kind: 'Live Review',
+    title: 'Sabaton in a Hall Named for the War Dead',
+    dek: 'Fort Lauderdale, the last night of the Legends On Tour run, and Christmas Truce played live.',
+    membersId: 'Mu5se3KYQK8',
+    publicId: 'nd0xX8lgjjk',
+    publicOn: '2026-12-26',
+  },
+  {
+    name: 'Himari Tsukishiro of Isiliel',
+    kind: 'Interview Reaction',
+    title: 'Himari Tsukishiro: The Reaction',
+    dek: 'Her producer Ricky, the Spotify story, "Manowar mode," and the moments that never made the interview.',
+    membersId: 'de2civRAmxI',
+    publicOn: '2027-01-06',
+  },
+  {
+    name: 'BRIDEAR',
+    kind: 'Interview Reaction',
+    title: 'BRIDEAR: The Reaction',
+    dek: 'What didn’t make the interview.',
+    membersId: 'Oh6YSoDFOEI',
+    publicOn: '2026-12-30',
+  },
+  {
+    name: 'Sally',
+    kind: 'Interview Reaction',
+    title: 'Sally: The Reaction',
+    dek: 'The guitarist who breaks the rules.',
+    membersId: 'e4JYK8of7cM',
+    publicOn: '2026-12-26',
+  },
+];
+
+const todayNY = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date());
+const fmt = (d: string) =>
+  new Date(d + 'T12:00:00').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+
+const cards = items
+  .map((it) => {
+    const isPublic = todayNY >= it.publicOn;
+    const id = isPublic && it.publicId ? it.publicId : it.membersId;
+    return { ...it, isPublic, id };
+  })
+  .sort((a, b) => Number(a.isPublic) - Number(b.isPublic) || b.publicOn.localeCompare(a.publicOn));
+
+const joinUrl = 'https://www.youtube.com/channel/UCAvi7dTuTLh9RWp55ikyglg/join';
+---
+
+<BaseLayout
+  title="Backstage | The Music Cities"
+  description="What Backstage members of The Music Cities see first: interview reactions, live reviews and episodes, before they go public."
+>
+  <Header />
+  <SceneNav />
+
+  <section class="venues-hero">
+    <div class="container">
+      <h1 class="venues-hero__title"><em>Backstage</em></h1>
+      <p class="venues-hero__lede">
+        Backstage members see our interview reactions two weeks early and our episodes and live reviews two days early.
+        Every membership level gets every video. Open any video below to watch it or join from there.
+      </p>
+      <a class="watching-jump__btn" href={joinUrl} target="_blank" rel="noopener noreferrer">Join Backstage on YouTube</a>
+    </div>
+  </section>
+
+  <main class="venues-main">
+    <div class="container">
+      <div class="venues-grid">
+        {cards.map((c) => (
+          <a class="bs-card" href={"https://www.youtube.com/watch?v=" + c.id} target="_blank" rel="noopener noreferrer">
+            <div class="bs-card__thumb">
+              <img loading="lazy" src={"https://i.ytimg.com/vi/" + c.id + "/hqdefault.jpg"} alt={c.title} />
+              <span class={c.isPublic ? 'bs-card__flag bs-card__flag--public' : 'bs-card__flag'}>
+                {c.isPublic ? 'Now public' : 'Members first'}
+              </span>
+            </div>
+            <div class="bs-card__body">
+              <p class="bs-card__kind">{c.kind}</p>
+              <h2 class="bs-card__name">{c.name}</h2>
+              <p class="bs-card__title">{c.title}</p>
+              <p class="bs-card__dek">{c.dek}</p>
+              <p class="bs-card__date">
+                {c.isPublic ? 'Public since ' + fmt(c.publicOn) : 'Goes public ' + fmt(c.publicOn)}
+              </p>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </main>
+
+  <Footer />
+</BaseLayout>
+
+<style is:global>
+  .bs-card { display: block; background: #141414; border: 1px solid #2a2a2a; border-radius: 12px; overflow: hidden; text-decoration: none; transition: border-color .15s ease, transform .15s ease; }
+  .bs-card:hover { border-color: #e11d2a; transform: translateY(-2px); }
+  .bs-card__thumb { position: relative; aspect-ratio: 16 / 9; background: #000; }
+  .bs-card__thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .bs-card__flag { position: absolute; top: 10px; left: 10px; background: #e11d2a; color: #fff; font-size: 0.62rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; padding: 5px 9px; border-radius: 4px; }
+  .bs-card__flag--public { background: #2a2a2a; color: #d8d3ca; }
+  .bs-card__body { padding: 14px 16px 18px; }
+  .bs-card__kind { margin: 0 0 4px; font-size: 0.62rem; letter-spacing: 0.14em; text-transform: uppercase; color: #e11d2a; font-weight: 700; }
+  .bs-card__name { margin: 0 0 4px; font-size: 1.05rem; color: #fff; }
+  .bs-card__title { margin: 0 0 6px; font-size: 0.86rem; color: #d8d3ca; }
+  .bs-card__dek { margin: 0 0 10px; font-size: 0.82rem; line-height: 1.45; color: #b7b2a9; }
+  .bs-card__date { margin: 0; font-size: 0.72rem; color: #8c877e; }
+</style>
