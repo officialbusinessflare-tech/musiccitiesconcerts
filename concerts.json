@@ -1,28 +1,6 @@
 {
-  "generatedAt": "2026-12-24T07:01:24.129Z",
+  "generatedAt": "2026-12-25T07:01:24.796Z",
   "entries": [
-    {
-      "id": "86bd8kbca",
-      "name": "Rolling Quartz + Angel Noise + Alice Syndrome @ Red Point — Seoul, South Korea — Dec 24 2026",
-      "date": "2026-12-24",
-      "venue": "Red Point",
-      "city": "Seoul",
-      "country": "South Korea",
-      "bands": [
-        "Rolling Quartz",
-        "Angel Noise",
-        "Alice Syndrome"
-      ],
-      "description": "Girls Rock Party 2026: Rolling Quartz close out the year on Christmas Eve in Sindang-dong, sharing the bill with Angel Noise and Alice Syndrome. Show at 7:30pm, tickets 55,000 won via NOL Ticket.",
-      "ticketUrl": "https://www.instagram.com/venue_redpoint/reel/DgZ7fsFB7_F/",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd8kbca",
-      "buckets": [
-        "japanese-metal"
-      ]
-    },
     {
       "id": "1k61qurc560",
       "name": "Jaguardini + Orange Blackheart @ Churchill's Pub — Miami, FL — Dec 26 2026",
@@ -2262,6 +2240,26 @@
       ]
     },
     {
+      "id": "1k61qurc7a4",
+      "name": "Enter Shikari @ The Beacham — Orlando, FL — Jan 28 2027",
+      "date": "2027-01-28",
+      "venue": "The Beacham",
+      "city": "Orlando",
+      "state": "FL",
+      "bands": [
+        "Enter Shikari"
+      ],
+      "description": "Enter Shikari play Orlando the night after Culture Room, in the final year before the band's announced hiatus. 7 PM. Source: https://nextmosh.com/enter-shikari-release-new-single-lightyears-announce-2027-u-s-shows/",
+      "ticketUrl": "https://nextmosh.com/enter-shikari-release-new-single-lightyears-announce-2027-u-s-shows/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurc7a4",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bd7a4ja",
       "name": "Red Calling @ Brass Mug — Tampa, FL — Jan 29 2027",
       "date": "2027-01-29",
@@ -2627,6 +2625,26 @@
       ]
     },
     {
+      "id": "1k61qurc79w",
+      "name": "HANABIE. @ Zepp Kuala Lumpur — Kuala Lumpur, Malaysia — Feb 1 2027",
+      "date": "2027-02-01",
+      "venue": "Zepp Kuala Lumpur",
+      "city": "Kuala Lumpur",
+      "country": "Malaysia",
+      "bands": [
+        "HANABIE."
+      ],
+      "description": "HANABIE. bring their Harajuku core to Zepp Kuala Lumpur on the band's Asia Tour 2027. 7:30 PM. Source: https://www.fantopia.io/shows/malaysia/hanabie-asia-tour-2027-kuala-lumpur.html",
+      "ticketUrl": "https://www.fantopia.io/shows/malaysia/hanabie-asia-tour-2027-kuala-lumpur.html",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurc79w",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "86bd79g6b",
       "name": "Caskets + Nerv + Point North @ The Orpheum — Tampa, FL — Feb 2 2027",
       "date": "2027-02-02",
@@ -2646,6 +2664,26 @@
       "clickupUrl": "https://app.clickup.com/t/86bd79g6b",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurc79x",
+      "name": "HANABIE. @ Kreta Ayer People's Theatre — Singapore, Singapore — Feb 2 2027",
+      "date": "2027-02-02",
+      "venue": "Kreta Ayer People's Theatre",
+      "city": "Singapore",
+      "country": "Singapore",
+      "bands": [
+        "HANABIE."
+      ],
+      "description": "HANABIE. play Singapore the night after Kuala Lumpur on their Asia Tour 2027, presented by LAMC. Source: https://morethangoodhooks.com/2026/12/16/hanabie-live-in-indonesia-malaysia-singapore-january-february-2027/",
+      "ticketUrl": "https://morethangoodhooks.com/2026/12/16/hanabie-live-in-indonesia-malaysia-singapore-january-february-2027/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurc79x",
+      "buckets": [
+        "japanese-metal"
       ]
     },
     {
@@ -2874,6 +2912,26 @@
       ]
     },
     {
+      "id": "1k61qurc79z",
+      "name": "GALNERYUS @ Fabrique — São Paulo, Brazil — Feb 5 2027",
+      "date": "2027-02-05",
+      "venue": "Fabrique",
+      "city": "São Paulo",
+      "country": "Brazil",
+      "bands": [
+        "GALNERYUS"
+      ],
+      "description": "Japanese power metal veterans GALNERYUS open The Cry Echoes Through The Sky Latin America Tour 2027 in São Paulo. Source: https://aniplaylist.com/tour/galneryus-the-cry-echoes-through-the-sky-latin-america-tour-2027",
+      "ticketUrl": "https://aniplaylist.com/tour/galneryus-the-cry-echoes-through-the-sky-latin-america-tour-2027",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurc79z",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "86bd325jg",
       "name": "📀 As I Lay Dying — As I Lay Dying — RELEASE — Feb 5 2027",
       "date": "2027-02-05",
@@ -2965,6 +3023,26 @@
       "clickupUrl": "https://app.clickup.com/t/86bbeb6gk",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurc76f",
+      "name": "Rock Alarm Festival 2027 @ ESC Park Rangsit — Bangkok, Thailand — Feb 6 2027",
+      "date": "2027-02-06",
+      "venue": "ESC Park Rangsit",
+      "city": "Bangkok",
+      "country": "Thailand",
+      "bands": [
+        "Rock Alarm Festival 2027"
+      ],
+      "description": "Thailand's biggest dedicated rock/metal festival, ESC Park Rangsit (~1hr outside Bangkok). 2027 field-trip candidate (Asian-metal / scene-as-economy angle).",
+      "ticketUrl": "https://www.loudersound.com/bands-artists/music-festivals/rock-alarm-isnt-just-thailands-biggest-rock-festival-its-a-destination-rock-and-metal-event-like-no-other",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurc76f",
+      "buckets": [
+        "key-festivals"
       ]
     },
     {
@@ -3171,6 +3249,26 @@
       ]
     },
     {
+      "id": "1k61qurc7a0",
+      "name": "GALNERYUS @ Galpón B — Buenos Aires, Argentina — Feb 9 2027",
+      "date": "2027-02-09",
+      "venue": "Galpón B",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "bands": [
+        "GALNERYUS"
+      ],
+      "description": "GALNERYUS bring The Cry Echoes Through The Sky Latin America Tour 2027 to Buenos Aires. 7 PM. Source: https://www.passline.com/eventos/galneryus-the-cry-echoes-through-the-sky-latin-america-tour-2027-9-de-febrero",
+      "ticketUrl": "https://www.passline.com/eventos/galneryus-the-cry-echoes-through-the-sky-latin-america-tour-2027-9-de-febrero",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurc7a0",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "1k61qurc55y",
       "name": "📀 komsume — Tenka Ippin — RELEASE — Feb 10 2027",
       "date": "2027-02-10",
@@ -3242,6 +3340,26 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bbvpdxr",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurc7a1",
+      "name": "GALNERYUS @ Club Chocolate — Santiago, Chile — Feb 10 2027",
+      "date": "2027-02-10",
+      "venue": "Club Chocolate",
+      "city": "Santiago",
+      "country": "Chile",
+      "bands": [
+        "GALNERYUS"
+      ],
+      "description": "GALNERYUS play Santiago the night after Buenos Aires on their Latin America Tour 2027. All ages. Source: https://www.ritstore.agency/ja/event-details/galneryus-en-chile-2027",
+      "ticketUrl": "https://www.ritstore.agency/ja/event-details/galneryus-en-chile-2027",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurc7a1",
       "buckets": [
         "japanese-metal"
       ]
@@ -3360,6 +3478,27 @@
       "clickupUrl": "https://app.clickup.com/t/86bbr72up",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurc79y",
+      "name": "HANABIE. @ Bukurock Festival Makuhari 2027 (Makuhari Messe) — Chiba, Japan — Feb 11 2027",
+      "date": "2027-02-11",
+      "venue": "Bukurock Festival Makuhari 2027 (Makuhari Messe)",
+      "city": "Chiba",
+      "country": "Japan",
+      "bands": [
+        "HANABIE."
+      ],
+      "description": "HANABIE. are on the bill for the one day Bukurock Festival at Makuhari Messe, alongside 10-FEET, ROTTENGRAFFTY and Backdrop Cinderella. Source: https://x.com/bukurocknafr/status/2111049531613909359",
+      "ticketUrl": "https://x.com/bukurocknafr/status/2111049531613909359",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurc79y",
+      "buckets": [
+        "japanese-metal",
+        "key-festivals"
       ]
     },
     {
@@ -3543,6 +3682,44 @@
       ]
     },
     {
+      "id": "1k61qurc7aa",
+      "name": "Insomniac @ The Ox — Gainesville, FL — Feb 12 2027",
+      "date": "2027-02-12",
+      "venue": "The Ox",
+      "city": "Gainesville",
+      "state": "FL",
+      "bands": [
+        "Insomniac"
+      ],
+      "description": "Insomniac head north to Gainesville the night after Propaganda on their winter 2027 tour. Source: https://nextmosh.com/insomniac-announce-winter-2027-tour-dates/",
+      "ticketUrl": "https://nextmosh.com/insomniac-announce-winter-2027-tour-dates/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurc7aa",
+      "buckets": []
+    },
+    {
+      "id": "1k61qurc7a2",
+      "name": "GALNERYUS @ Centro de Convenciones Barranco — Lima, Peru — Feb 12 2027",
+      "date": "2027-02-12",
+      "venue": "Centro de Convenciones Barranco",
+      "city": "Lima",
+      "country": "Peru",
+      "bands": [
+        "GALNERYUS"
+      ],
+      "description": "GALNERYUS make their Lima debut on The Cry Echoes Through The Sky Latin America Tour 2027. 8 PM. Source: https://www.tuentrada.com.pe/galneryus-en-lima/",
+      "ticketUrl": "https://www.tuentrada.com.pe/galneryus-en-lima/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurc7a2",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "1k61qurbx4a",
       "name": "Violent Vickie + Deep Red + Brother Ghost @ Propaganda — Lake Worth, FL — Feb 12 2027",
       "date": "2027-02-12",
@@ -3701,6 +3878,26 @@
       "clickupUrl": "https://app.clickup.com/t/86bbeb6fq",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurc7ab",
+      "name": "Insomniac @ Handlebar — Pensacola, FL — Feb 13 2027",
+      "date": "2027-02-13",
+      "venue": "Handlebar",
+      "city": "Pensacola",
+      "state": "FL",
+      "bands": [
+        "Insomniac"
+      ],
+      "description": "Insomniac play Pensacola the night after Gainesville on their winter 2027 tour. Source: https://nextmosh.com/insomniac-announce-winter-2027-tour-dates/",
+      "ticketUrl": "https://nextmosh.com/insomniac-announce-winter-2027-tour-dates/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurc7ab",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -4159,6 +4356,26 @@
       "clickupUrl": "https://app.clickup.com/t/86bbz5a14",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurc7a3",
+      "name": "FLOW @ The Beacham — Orlando, FL — Feb 19 2027",
+      "date": "2027-02-19",
+      "venue": "The Beacham",
+      "city": "Orlando",
+      "state": "FL",
+      "bands": [
+        "FLOW"
+      ],
+      "description": "Japanese rock band FLOW, known for a long run of anime themes, play Orlando the night before Fort Lauderdale on the Once In A Century world tour. 7 PM. Source: https://www.animenewsnetwork.com/news/2026-11-10/rock-band-flow-announce-u.s-dates-for-new-2027-world-tour/.243689",
+      "ticketUrl": "https://www.animenewsnetwork.com/news/2026-11-10/rock-band-flow-announce-u.s-dates-for-new-2027-world-tour/.243689",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurc7a3",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -4734,6 +4951,27 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bd7e1rd",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurc7a9",
+      "name": "Nickelback + Don Broco @ Hard Rock Live — Hollywood, FL — Feb 26 2027",
+      "date": "2027-02-26",
+      "venue": "Hard Rock Live",
+      "city": "Hollywood",
+      "state": "FL",
+      "bands": [
+        "Nickelback",
+        "Don Broco"
+      ],
+      "description": "Nickelback bring the Everything Under The Sun Tour to Hard Rock Live, with Don Broco in support. 6:30 PM. Source:…",
+      "ticketUrl": "https://casino.hardrock.com/hollywood/newsroom/2026/10/nickelbacks-everything-under-the-sun-tour-is-coming-to-hard-rock-live-at-seminole-hard-rock-hotel-and-casino-in-hollywood-fla-friday-feb-26-2027-at-630-pm",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurc7a9",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -5405,6 +5643,27 @@
       ]
     },
     {
+      "id": "1k61qurc7a5",
+      "name": "Public Image Ltd + Plague Vendor @ The Ranch Concert Hall & Saloon — Fort Myers, FL — Mar 9 2027",
+      "date": "2027-03-09",
+      "venue": "The Ranch Concert Hall & Saloon",
+      "city": "Fort Myers",
+      "state": "FL",
+      "bands": [
+        "Public Image Ltd",
+        "Plague Vendor"
+      ],
+      "description": "John Lydon's Public Image Ltd play Fort Myers between St. Petersburg and Fort Lauderdale, with Plague Vendor opening. 8 PM. Source: https://www.jambase.com/band/public-image-ltd",
+      "ticketUrl": "https://www.jambase.com/band/public-image-ltd",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurc7a5",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "1k61qurbuq4",
       "name": "Arch Enemy @ Montevideo Music Box — Montevideo, Uruguay — Mar 9 2027",
       "date": "2027-03-09",
@@ -5651,6 +5910,27 @@
       ]
     },
     {
+      "id": "1k61qurc7a6",
+      "name": "Public Image Ltd + Plague Vendor @ The Plaza Live — Orlando, FL — Mar 12 2027",
+      "date": "2027-03-12",
+      "venue": "The Plaza Live",
+      "city": "Orlando",
+      "state": "FL",
+      "bands": [
+        "Public Image Ltd",
+        "Plague Vendor"
+      ],
+      "description": "John Lydon's Public Image Ltd bring their Florida run to Orlando, with Plague Vendor opening. 8 PM. Source: https://www.jambase.com/band/public-image-ltd",
+      "ticketUrl": "https://www.jambase.com/band/public-image-ltd",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurc7a6",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "1k61qura1bc",
       "name": "Siaynoq @ Conduit — Winter Park (Orlando), FL — Mar 12 2027",
       "date": "2027-03-12",
@@ -5832,6 +6112,27 @@
       "clickupUrl": "https://app.clickup.com/t/86bbu78nr",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurc7a7",
+      "name": "Public Image Ltd + Plague Vendor @ Ponte Vedra Concert Hall — Ponte Vedra Beach, FL — Mar 13 2027",
+      "date": "2027-03-13",
+      "venue": "Ponte Vedra Concert Hall",
+      "city": "Ponte Vedra Beach",
+      "state": "FL",
+      "bands": [
+        "Public Image Ltd",
+        "Plague Vendor"
+      ],
+      "description": "Public Image Ltd close their five night Florida run just outside Jacksonville, with Plague Vendor opening. 7:30 PM. Source: https://www.jambase.com/band/public-image-ltd",
+      "ticketUrl": "https://www.jambase.com/band/public-image-ltd",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurc7a7",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -6792,6 +7093,28 @@
       ]
     },
     {
+      "id": "1k61qurc7a8",
+      "name": "Amira Elfeky + My Upside Down + Meghan Curtin @ The Social — Orlando, FL — Mar 24 2027",
+      "date": "2027-03-24",
+      "venue": "The Social",
+      "city": "Orlando",
+      "state": "FL",
+      "bands": [
+        "Amira Elfeky",
+        "My Upside Down",
+        "Meghan Curtin"
+      ],
+      "description": "Alt metal singer Amira Elfeky closes the 28 date tour for her debut album It Was Only a Dream in Orlando. Source: https://www.revolvermag.com/events/amira-elfeky-announces-it-was-only-a-dream-north-american-headline-tour",
+      "ticketUrl": "https://www.revolvermag.com/events/amira-elfeky-announces-it-was-only-a-dream-north-american-headline-tour",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurc7a8",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "1k61qura0v8",
       "name": "JILUKA + The Last Ten Seconds of Life + Traitors @ Vinyl Music Hall — Pensacola, FL — Mar 24 2027",
       "date": "2027-03-24",
@@ -7652,6 +7975,27 @@
       ]
     },
     {
+      "id": "1k61qurc79k",
+      "name": "ZILQY + DEVILOOF @ Electric Lady Land — Nagoya, Japan — Apr 3 2027",
+      "date": "2027-04-03",
+      "venue": "Electric Lady Land",
+      "city": "Nagoya",
+      "country": "Japan",
+      "bands": [
+        "ZILQY",
+        "DEVILOOF"
+      ],
+      "description": "ZILQY open the six date Duality tour in Nagoya. The External Riot nights bring a guest band, and deathcore crew DEVILOOF take the first one. 5 PM. Source: https://www.zilqy.com/news/1023/",
+      "ticketUrl": "https://www.zilqy.com/news/1023/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurc79k",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "86bd4yfb5",
       "name": "Týr + Dynazty + Dominum + Edge of Paradise @ Trees — Dallas, TX — Apr 3 2027",
       "date": "2027-04-03",
@@ -7711,6 +8055,26 @@
       "clickupUrl": "https://app.clickup.com/t/1k61qurbuqk",
       "buckets": [
         "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurc79m",
+      "name": "ZILQY @ Electric Lady Land — Nagoya, Japan — Apr 4 2027",
+      "date": "2027-04-04",
+      "venue": "Electric Lady Land",
+      "city": "Nagoya",
+      "country": "Japan",
+      "bands": [
+        "ZILQY"
+      ],
+      "description": "Second Nagoya night of ZILQY's Duality tour, an Internal Riot headline set with no guest band. 5 PM. Source: https://www.zilqy.com/news/1023/",
+      "ticketUrl": "https://www.zilqy.com/news/1023/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurc79m",
+      "buckets": [
+        "japanese-metal"
       ]
     },
     {
@@ -8047,6 +8411,27 @@
       ]
     },
     {
+      "id": "1k61qurc79n",
+      "name": "ZILQY + Sable Hills @ Yogibo META VALLEY — Osaka, Japan — Apr 10 2027",
+      "date": "2027-04-10",
+      "venue": "Yogibo META VALLEY",
+      "city": "Osaka",
+      "country": "Japan",
+      "bands": [
+        "ZILQY",
+        "Sable Hills"
+      ],
+      "description": "ZILQY's Duality tour reaches Osaka with Sable Hills, the metalcore band that became the first Japanese winner of the Wacken Metal Battle. 5 PM. Source: https://www.zilqy.com/news/1023/",
+      "ticketUrl": "https://www.zilqy.com/news/1023/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurc79n",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "1k61qurc4hz",
       "name": "Wacken Metal Battle USA 2027: Florida Final @ Brass Mug — Tampa, FL — Apr 10 2027",
       "date": "2027-04-10",
@@ -8147,6 +8532,26 @@
       "clickupUrl": "https://app.clickup.com/t/86bc2zkdk",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurc79p",
+      "name": "ZILQY @ Yogibo META VALLEY — Osaka, Japan — Apr 11 2027",
+      "date": "2027-04-11",
+      "venue": "Yogibo META VALLEY",
+      "city": "Osaka",
+      "country": "Japan",
+      "bands": [
+        "ZILQY"
+      ],
+      "description": "Second Osaka night of ZILQY's Duality tour, an Internal Riot headline set with no guest band. 5 PM. Source: https://www.zilqy.com/news/1023/",
+      "ticketUrl": "https://www.zilqy.com/news/1023/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurc79p",
+      "buckets": [
+        "japanese-metal"
       ]
     },
     {
@@ -9117,6 +9522,27 @@
       ]
     },
     {
+      "id": "1k61qurc79q",
+      "name": "ZILQY + KOIAI @ LIQUIDROOM — Tokyo, Japan — Apr 28 2027",
+      "date": "2027-04-28",
+      "venue": "LIQUIDROOM",
+      "city": "Tokyo",
+      "country": "Japan",
+      "bands": [
+        "ZILQY",
+        "KOIAI"
+      ],
+      "description": "Two watch list bands on one Tokyo bill: ZILQY bring KOIAI to Ebisu for the last External Riot night of the Duality tour. 7 PM. Source: https://www.zilqy.com/news/1023/",
+      "ticketUrl": "https://www.zilqy.com/news/1023/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurc79q",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "1k61qurby22",
       "name": "A Day To Remember's Big Ole Boat Show 2027 @ PortMiami (Norwegian Jewel) — Miami, FL — Apr 28-May 2 2027",
       "date": "2027-04-28",
@@ -9274,6 +9700,26 @@
       "clickupUrl": "https://app.clickup.com/t/86bc4ytjv",
       "buckets": [
         "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurc79r",
+      "name": "ZILQY @ Shibuya CLUB QUATTRO — Tokyo, Japan — Apr 30 2027",
+      "date": "2027-04-30",
+      "venue": "Shibuya CLUB QUATTRO",
+      "city": "Tokyo",
+      "country": "Japan",
+      "bands": [
+        "ZILQY"
+      ],
+      "description": "Final night of ZILQY's Duality tour, an Internal Riot headline set in Shibuya. 7 PM. Source: https://www.zilqy.com/news/1023/",
+      "ticketUrl": "https://www.zilqy.com/news/1023/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurc79r",
+      "buckets": [
+        "japanese-metal"
       ]
     },
     {
@@ -9928,6 +10374,26 @@
       ]
     },
     {
+      "id": "1k61qurc79t",
+      "name": "JILUKA @ The Wall Live House — Taipei, Taiwan — May 7 2027",
+      "date": "2027-05-07",
+      "venue": "The Wall Live House",
+      "city": "Taipei",
+      "country": "Taiwan",
+      "bands": [
+        "JILUKA"
+      ],
+      "description": "JILUKA take the HAXARD world tour to Taipei, the first of two Asia dates announced on December 19. Source: https://jiluka-web.com/2027wt-hxd-asia/",
+      "ticketUrl": "https://jiluka-web.com/2027wt-hxd-asia/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurc79t",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "1k61qurc4j4",
       "name": "Otep @ Come and Take It Live — Austin, TX — May 7 2027",
       "date": "2027-05-07",
@@ -10069,6 +10535,26 @@
       "clickupUrl": "https://app.clickup.com/t/86bcvja68",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurc79u",
+      "name": "JILUKA @ Mr. Fox Live House — Bangkok, Thailand — May 9 2027",
+      "date": "2027-05-09",
+      "venue": "Mr. Fox Live House",
+      "city": "Bangkok",
+      "country": "Thailand",
+      "bands": [
+        "JILUKA"
+      ],
+      "description": "JILUKA bring the HAXARD world tour to Bangkok, two nights after Taipei. Source: https://jiluka-web.com/2027wt-hxd-asia/",
+      "ticketUrl": "https://jiluka-web.com/2027wt-hxd-asia/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurc79u",
+      "buckets": [
+        "japanese-metal"
       ]
     },
     {
@@ -10252,6 +10738,26 @@
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/1k61qurbunq",
       "buckets": []
+    },
+    {
+      "id": "1k61qurc79v",
+      "name": "Broken By The Scream @ Three Links Deep Ellum — Dallas, TX — May 12 2027",
+      "date": "2027-05-12",
+      "venue": "Three Links Deep Ellum",
+      "city": "Dallas",
+      "state": "TX",
+      "bands": [
+        "Broken By The Scream"
+      ],
+      "description": "Dallas joins Broken By The Scream's first North American run, The Integration Game World Tour 2027, the night after Oklahoma City. 7 PM, all ages. Source: https://www.livenation.com/venue/KovZpZA6klvA/three-links-deep-ellum-events",
+      "ticketUrl": "https://www.livenation.com/venue/KovZpZA6klvA/three-links-deep-ellum-events",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurc79v",
+      "buckets": [
+        "japanese-metal"
+      ]
     },
     {
       "id": "1k61qurc4j3",
