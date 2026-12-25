@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:20:00.000Z",
+  "generatedAt": "2026-12-25T13:20:00.000Z",
   "labels": [
     {
       "id": "napalm",
@@ -91,6 +91,10 @@
     {
       "id": "masterworks",
       "name": "Masterworks"
+    },
+    {
+      "id": "bar",
+      "name": "BAR"
     }
   ],
   "entries": [
@@ -793,6 +797,15 @@
       "headline": "Tokyo metal band releases its first career-spanning best-of, NEMOPHILA BEST, with 15 remastered tracks running from debut album REVIVE to the latest EP.",
       "type": "Album",
       "releaseDate": "2027-02-17"
+    },
+    {
+      "kind": "pick",
+      "date": "2027-02-10",
+      "label": "bar",
+      "artist": "komsume",
+      "headline": "Kobe three-piece rock band releases its first full album, Tenka Ippin, with twelve tracks led by the single \"orion.\"",
+      "type": "Album",
+      "releaseDate": "2027-02-10"
     }
   ]
 }
