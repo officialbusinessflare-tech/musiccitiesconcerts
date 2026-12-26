@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-25T07:01:36.076Z",
+  "fetchedAt": "2026-12-26T07:01:34.158Z",
   "channels": {
     "tmc": {
       "handle": "@themusiccitiespodcast",
       "channelId": "UCAvi7dTuTLh9RWp55ikyglg",
       "title": "The Music Cities ",
       "subscriberCount": 160000,
-      "videoCount": 379,
+      "videoCount": 380,
       "recentLongform": [
         {
           "id": "E41M0ML9lsU",
@@ -350,6 +350,40 @@
         }
       ],
       "recentShorts": [
+        {
+          "id": "WYDkhlj7Z4E",
+          "title": "Sabaton's Christmas Truce live | Merry Christmas from The Music Cities",
+          "publishedAt": "2026-12-25T18:06:36Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/WYDkhlj7Z4E/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/WYDkhlj7Z4E/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/WYDkhlj7Z4E/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/WYDkhlj7Z4E/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/WYDkhlj7Z4E/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "duration": "PT48S",
+          "durationSeconds": 48
+        },
         {
           "id": "DuzjlrwaRBQ",
           "title": "Connecting with people and delivering happiness | Himari Tsukishiro of Isiliel",
@@ -801,40 +835,6 @@
           },
           "duration": "PT47S",
           "durationSeconds": 47
-        },
-        {
-          "id": "ucZ0KgiUN-Q",
-          "title": "HAGANE: Small Room or Festival, Same Show | 会場の大きさは関係ない",
-          "publishedAt": "2026-11-28T12:04:50Z",
-          "thumbnails": {
-            "default": {
-              "url": "https://i.ytimg.com/vi/ucZ0KgiUN-Q/default.jpg",
-              "width": 120,
-              "height": 90
-            },
-            "medium": {
-              "url": "https://i.ytimg.com/vi/ucZ0KgiUN-Q/mqdefault.jpg",
-              "width": 320,
-              "height": 180
-            },
-            "high": {
-              "url": "https://i.ytimg.com/vi/ucZ0KgiUN-Q/hqdefault.jpg",
-              "width": 480,
-              "height": 360
-            },
-            "standard": {
-              "url": "https://i.ytimg.com/vi/ucZ0KgiUN-Q/sddefault.jpg",
-              "width": 640,
-              "height": 480
-            },
-            "maxres": {
-              "url": "https://i.ytimg.com/vi/ucZ0KgiUN-Q/maxresdefault.jpg",
-              "width": 1280,
-              "height": 720
-            }
-          },
-          "duration": "PT1M14S",
-          "durationSeconds": 74
         }
       ]
     },
