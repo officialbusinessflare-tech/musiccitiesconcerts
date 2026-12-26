@@ -1,0 +1,248 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import SceneNav from '../../components/SceneNav.astro';
+import Footer from '../../components/Footer.astro';
+
+/**
+ * /reviews/sabaton — Sabaton at the War Memorial Auditorium, Fort Lauderdale, December 12, 2026. Concert review.
+ * Text from Kevin Crowder's recorded review. Photos by Kevin Crowder.
+ */
+const SHARE = '/assets/reviews/sabaton/review-01-joakim-points.jpg';
+const CANONICAL = 'https://musiccitiesconcerts.com/reviews/sabaton';
+const SB = '/assets/reviews/sabaton';
+
+const gallery = [
+{"n": "01", "caption": "Joakim Brod\u00e9n", "alt": "Joakim Brod\u00e9n, Sabaton at the War Memorial Auditorium, Fort Lauderdale, December 12, 2026", "w": 2000, "h": 2000},
+{"n": "02", "caption": "Joakim Brod\u00e9n and the rifle mic stands", "alt": "Joakim Brod\u00e9n and the rifle mic stands, Sabaton at the War Memorial Auditorium, Fort Lauderdale, December 12, 2026", "w": 1991, "h": 2000},
+{"n": "03", "caption": "Joakim Brod\u00e9n", "alt": "Joakim Brod\u00e9n, Sabaton at the War Memorial Auditorium, Fort Lauderdale, December 12, 2026", "w": 1997, "h": 2000},
+{"n": "04", "caption": "Joakim Brod\u00e9n", "alt": "Joakim Brod\u00e9n, Sabaton at the War Memorial Auditorium, Fort Lauderdale, December 12, 2026", "w": 2000, "h": 2000},
+{"n": "05", "caption": "Joakim Brod\u00e9n with Hannes Van Dahl behind him", "alt": "Joakim Brod\u00e9n with Hannes Van Dahl behind him, Sabaton at the War Memorial Auditorium, Fort Lauderdale, December 12, 2026", "w": 2000, "h": 1546},
+{"n": "06", "caption": "Joakim Brod\u00e9n", "alt": "Joakim Brod\u00e9n, Sabaton at the War Memorial Auditorium, Fort Lauderdale, December 12, 2026", "w": 2000, "h": 2000},
+{"n": "07", "caption": "Joakim Brod\u00e9n", "alt": "Joakim Brod\u00e9n, Sabaton at the War Memorial Auditorium, Fort Lauderdale, December 12, 2026", "w": 2000, "h": 1744},
+{"n": "08", "caption": "Joakim Brod\u00e9n", "alt": "Joakim Brod\u00e9n, Sabaton at the War Memorial Auditorium, Fort Lauderdale, December 12, 2026", "w": 2000, "h": 2000},
+{"n": "09", "caption": "Joakim Brod\u00e9n with the guitar line", "alt": "Joakim Brod\u00e9n with the guitar line, Sabaton at the War Memorial Auditorium, Fort Lauderdale, December 12, 2026", "w": 2000, "h": 1858},
+{"n": "10", "caption": "Sabaton across the stage", "alt": "Sabaton across the stage, Sabaton at the War Memorial Auditorium, Fort Lauderdale, December 12, 2026", "w": 2000, "h": 1126},
+{"n": "11", "caption": "Sabaton on bass", "alt": "Sabaton on bass, Sabaton at the War Memorial Auditorium, Fort Lauderdale, December 12, 2026", "w": 2000, "h": 2000},
+{"n": "12", "caption": "Hannes Van Dahl behind the kit", "alt": "Hannes Van Dahl behind the kit, Sabaton at the War Memorial Auditorium, Fort Lauderdale, December 12, 2026", "w": 2000, "h": 2000},
+{"n": "13", "caption": "Sabaton on the front of the stage", "alt": "Sabaton on the front of the stage, Sabaton at the War Memorial Auditorium, Fort Lauderdale, December 12, 2026", "w": 2000, "h": 1416},
+{"n": "14", "caption": "Joakim Brod\u00e9n and the guitar line", "alt": "Joakim Brod\u00e9n and the guitar line, Sabaton at the War Memorial Auditorium, Fort Lauderdale, December 12, 2026", "w": 2000, "h": 2000},
+{"n": "15", "caption": "Joakim Brod\u00e9n under the Sabaton backdrop", "alt": "Joakim Brod\u00e9n under the Sabaton backdrop, Sabaton at the War Memorial Auditorium, Fort Lauderdale, December 12, 2026", "w": 2000, "h": 1126},
+{"n": "16", "caption": "The tank and the drum riser", "alt": "The tank and the drum riser, Sabaton at the War Memorial Auditorium, Fort Lauderdale, December 12, 2026", "w": 2000, "h": 1592}
+];
+---
+
+<BaseLayout
+  title="Sabaton in a Hall Named for the War Dead | The Music Cities"
+  description="Sabaton closed Legends On Tour at the War Memorial Auditorium in Fort Lauderdale on December 12, 2026. A band about remembering soldiers, in a hall named for them."
+  ogImage={SHARE}
+  canonical={CANONICAL}
+>
+  <Header />
+  <SceneNav />
+
+  <article class="rev">
+    <section class="rev-hero">
+      <div class="container">
+        <p class="rev-hero__eyebrow">Concert Review</p>
+        <h1 class="rev-hero__title">Sabaton in a Hall Named for the War Dead</h1>
+        <p class="rev-hero__byline">Kevin Crowder, The Music Cities&trade; &middot; December 26, 2026</p>
+      </div>
+    </section>
+
+    <main class="rev-main">
+      <div class="container rev-wrap">
+        <div class="rev-body">
+          <p>There is no better room in South Florida for Sabaton than one called the War Memorial Auditorium. On Saturday night, December 12, the Swedish band that has spent more than twenty years turning forgotten battles into songs closed out its Legends On Tour run in Fort Lauderdale, in a building whose name is itself an act of remembering.</p>
+          <figure class="rev-photo">
+            <img src={`${SB}/review-01-joakim-points.jpg`} alt="Joakim Brodén pointing out into the War Memorial Auditorium" width="2000" height="1982" loading="lazy" decoding="async" />
+            <figcaption>Joakim Brodén. Photo: Kevin Crowder, The Music Cities™</figcaption>
+          </figure>
+          <p>Fort Lauderdale waited ten months for this show. The date was originally February 9, until the whole North American run was postponed so bassist Pär Sundström could recover from serious inflammation in his arms. When it finally came, it was the last night of the tour.</p>
+          <p>Back in May, on Memorial Day weekend, I made the case on The Music Cities™ that Sabaton is proof that history only disappears when people decide they don&#x27;t want to keep it. Iron Maiden gave our generation the survey course in military history; Sabaton gave us the whole PhD. Seeing them live is where that argument stops being an argument. When a room full of people who never lived through these battles screams their names back at the stage, you are watching memory being kept, on purpose, by a crowd that chose to be there.</p>
+          <div class="rev-video">
+            <iframe src="https://www.youtube-nocookie.com/embed/nd0xX8lgjjk" title="Sabaton in a Hall Named for the War Dead | Fort Lauderdale Live Review (The Music Cities)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+          <h2 class="rev-h2">Three Sabaton shows, one very different room</h2>
+          <p>This was my third Sabaton show of 2026. I bought the shirt I&#x27;m wearing in the video when they headlined the main stage on the last night of Wacken Open Air in Germany in August, and I saw them again on the opening day of Louder Than Life in Louisville, the heaviest day of the festival, on a bill with Iron Maiden, Anthrax, Megadeth, Suicidal Tendencies, Metal Church and Pantera. Both of those were festival sets, built to reach the back of a huge crowd. Fort Lauderdale was the opposite: a headline show in a theater sized hall, up close, on the last night of the tour.</p>
+          <figure class="rev-photo">
+            <img src={`${SB}/review-03-crowd.jpg`} alt="The crowd on the floor of the War Memorial Auditorium, horns up" width="2000" height="1126" loading="lazy" decoding="async" />
+            <figcaption>Every generation on the floor of the War Memorial.</figcaption>
+          </figure>
+          <p>The War Memorial made it easy. Getting to the bathrooms, the merch, the bars and the food was simple all night. Metal crowds are always good, but this one was especially relaxed and multigenerational. The hall holds somewhere around a thousand to twelve hundred people, and there isn&#x27;t a bad place in it, whether you stand on the floor or sit up on the mezzanine, which isn&#x27;t deep, so you always have a great view.</p>
+          <h2 class="rev-h2">The openers</h2>
+          <p>Wings of Steel opened the night with about half an hour of traditional heavy metal that sounds like a vinyl record from 1984 that arrived in 2026 without a scratch on it. The Los Angeles band plays the new wave of traditional heavy metal straight: soaring vocals, twin guitars and choruses made for raised fists. From the photo pit they were engaging, photogenic and charismatic, straight out of the 1980s LA scene in look, feel and sound.</p>
+          <p>Pop Evil followed with a set of about nine songs built on big hooks, very different from Wings of Steel or Sabaton. Some people questioned whether they fit a power metal bill, but there is a real tie: Pop Evil recorded &quot;Templars&quot; with Sabaton for the deluxe edition of Legends. I like seeing different kinds of metal on the same tour. I don&#x27;t want to see only power metal or only death metal. Bands learn far more on the road with a band like Sabaton than they do touring with bands from their own subgenre, and that mixing is what leads to innovation and keeps the music from going stale, which a lot of it has in the West.</p>
+          <h2 class="rev-h2">Operation Sabaton</h2>
+          <p>Sabaton don&#x27;t put on a concert so much as run an operation. Hannes Van Dahl plays from a drum riser built into a tank, the band is in camouflage, the stage is dressed in army gear and the microphone stands are rifles. At other stops on this run the tank fired pyro and the fire cannons went off, but that isn&#x27;t allowed at the War Memorial, which put all the weight back on the band and the songs. In a lesser band, a production like this could look silly, as if the band were winking at it. Sabaton never wink. They play the war and the history completely straight, and that is why it works. The tank and the pyro are fun, but they are not the foundation.</p>
+          <figure class="rev-photo">
+            <img src={`${SB}/review-02-tank-stage.jpg`} alt="Sabaton&#x27;s stage with the tank drum riser and the Legends backdrop" width="2000" height="1304" loading="lazy" decoding="async" />
+            <figcaption>The tank, the backdrop and the band.</figcaption>
+          </figure>
+          <p>The set leaned on Legends, the 2025 album built around history&#x27;s conquerors and great commanders, alongside the songs the crowd came to scream. &quot;Ghost Division&quot; opened, as it has all tour, a charge that tells you exactly what kind of night it will be. From there the set crossed eras the way their catalog does: Caesar in &quot;Crossing the Rubicon,&quot; Genghis Khan in &quot;Hordes of Khan,&quot; Napoleon in &quot;I, Emperor,&quot; with an actual Napoleon in the crowd whom Joakim Brodén found and played to, and &quot;Templars.&quot;</p>
+          <h2 class="rev-h2">The Last Stand</h2>
+          <p>I was in the photo pit for &quot;The Last Stand,&quot; the song whose story I told on the channel in May: 189 Swiss Guards on the steps of St. Peter&#x27;s in 1527, holding off a mutinous army of around twenty thousand so Pope Clement VII could escape, with only 42 surviving. The Swiss Guard still swears in its new recruits every May 6, on the anniversary, and still guards the Vatican.</p>
+          <figure class="rev-photo">
+            <img src={`${SB}/review-04-joakim-guitar.jpg`} alt="Joakim Brodén and a guitarist at the front of the stage" width="2000" height="1368" loading="lazy" decoding="async" />
+            <figcaption>From the photo pit.</figcaption>
+          </figure>
+          <p>Hearing that song live, in a hall named for the war dead, made the whole thesis of that episode physical and present. Being engaged with the song means being engaged with the history. The memory is kept alive because somebody decides to keep it alive, which is what Sabaton does, and for four minutes a room full of people in Fort Lauderdale decided to keep it too.</p>
+          <h2 class="rev-h2">Christmas Truce, and the rest of the night</h2>
+          <p>The highlight for me was &quot;Christmas Truce.&quot; It didn&#x27;t stand out like this at the festivals, and maybe that was the enclosed room, maybe the energy of the last stop of the tour, maybe that it was two weeks before Christmas. It isn&#x27;t a ballad or a hushed song, but it is as close as Sabaton gets: the 1914 ceasefire when soldiers on both sides of the Western Front put down their weapons for one night, climbed out of the trenches and came together.</p>
+          <figure class="rev-photo">
+            <img src={`${SB}/review-05-red-silhouette.jpg`} alt="Joakim Brodén in silhouette under red light" width="2000" height="2000" loading="lazy" decoding="async" />
+            <figcaption>Joakim Brodén in the red light.</figcaption>
+          </figure>
+          <p>&quot;The Red Baron&quot; and &quot;Night Witches&quot; carried the middle of the set. &quot;The Attack of the Dead Men&quot; was the most striking visual of the night, a World War I mustard gas attack rolling across the stage with Joakim walking through it, the way the fighter plane appears over the stage when Iron Maiden plays &quot;Aces High.&quot; Then came my favorite Sabaton song, &quot;Bismarck,&quot; about the sinking of the battleship, and &quot;Primo Victoria,&quot; the D-Day song that broke the band open and is still the moment the whole room becomes one voice.</p>
+          <p>Joakim Brodén is one of the best frontmen in metal at making a space of any size feel connected. He connects with the audience and with his bandmates, tells jokes, ribs the rest of the band, and finds individual people in the crowd to play to, like the Napoleon for &quot;I, Emperor&quot; and the fans dressed as Templars. After the injury that cost them the February date and others, this did not sound like a band running out of gas at the end of a tour. It sounded like a unit at its best at the end of a long run.</p>
+          <h2 class="rev-h2">The last night of the tour</h2>
+          <p>At the start of the show Joakim said he expected a little mischief on the last night, and he got it during &quot;Bismarck,&quot; when Wings of Steel came out ready to survive the sinking ship, in inflatable inner tubes, snorkels and masks, and paraded around the stage. It caught Sabaton off guard, and the band loved it.</p>
+          <figure class="rev-photo">
+            <img src={`${SB}/review-06-beach-balls.jpg`} alt="Joakim Brodén with a beach ball on the last night of the tour" width="2000" height="2000" loading="lazy" decoding="async" />
+            <figcaption>Last night of the tour.</figcaption>
+          </figure>
+          <p>They ended where they should have, with &quot;Swedish Pagans&quot; turning the room into one chant and &quot;To Hell and Back&quot; sending everyone out into the Fort Lauderdale night. Last shows of a tour carry their own energy, and a band that lost months of this run to an injury treated the final date as something to earn.</p>
+          <h2 class="rev-h2">What your city throws away</h2>
+          <p>The argument I made in May still stands, and Saturday night in Fort Lauderdale proved it again. Every one of our cities is sitting on its own history that it quietly decided nobody cares about. Cities forget the pioneers and the people who did the work. In economic development we joke about the six phases of a project, and the last one is praise for the non participants. You could add, in parentheses, forgetting the people who actually did the work.</p>
+          <figure class="rev-photo">
+            <img src={`${SB}/review-07-from-the-back.jpg`} alt="The view of the stage from the back of the War Memorial Auditorium" width="2000" height="1371" loading="lazy" decoding="async" />
+            <figcaption>The view from the back of the room.</figcaption>
+          </figure>
+          <p>Sabaton built a global career on one of the least commercial subjects imaginable for music, because they took it seriously and built it for the people who were always going to take it seriously too. A crowd in a war memorial hall in South Florida, singing about a last stand on the steps of St. Peter&#x27;s five hundred years ago, is what keeping history alive looks like. The dead don&#x27;t disappear just because time passes, and neither do the living who have moved on to something else. Too often, we let them.</p>
+
+          <h2 class="rev-h2">The set</h2>
+          <ol class="rev-set">
+            <li>Ghost Division</li>
+            <li>Yamato</li>
+            <li>The Red Baron</li>
+            <li>The Last Stand</li>
+            <li>Stormtroopers</li>
+            <li>Christmas Truce</li>
+            <li>Soldier of Heaven</li>
+            <li>Crossing the Rubicon</li>
+            <li>Night Witches</li>
+            <li>I, Emperor</li>
+            <li>The Attack of the Dead Men</li>
+            <li>Bismarck</li>
+            <li>Berserker</li>
+            <li>Hordes of Khan</li>
+            <li>Templars</li>
+            <li>Primo Victoria</li>
+            <li>Swedish Pagans</li>
+            <li>To Hell and Back</li>
+          </ol>
+
+          <section class="dfg" aria-labelledby="gallery">
+            <h2 class="rev-h2" id="gallery">Photos from the pit</h2>
+            <div class="dfg-grid">
+              {gallery.map((p, i) => (
+                <button class="dfg-item" type="button" data-i={i} data-full={`${SB}/full-${p.n}.jpg`} data-cap={p.caption} aria-label={p.caption}>
+                  <img src={`${SB}/thumb-${p.n}.jpg`} alt={p.alt} width={p.w} height={p.h} loading="lazy" decoding="async" />
+                </button>
+              ))}
+            </div>
+            <p class="dfg-credit">Photos: Kevin Crowder, The Music Cities&trade;</p>
+          </section>
+        </div>
+      </div>
+    </main>
+  </article>
+
+  <!-- Lightbox -->
+  <div class="dfg-lb" id="dfg-lb" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button class="dfg-lb__close" type="button" aria-label="Close">&times;</button>
+    <button class="dfg-lb__nav dfg-lb__prev" type="button" aria-label="Previous photo">&#8249;</button>
+    <figure class="dfg-lb__fig">
+      <img class="dfg-lb__img" id="dfg-lb-img" src="" alt="" />
+      <figcaption class="dfg-lb__cap" id="dfg-lb-cap"></figcaption>
+    </figure>
+    <button class="dfg-lb__nav dfg-lb__next" type="button" aria-label="Next photo">&#8250;</button>
+  </div>
+
+  <Footer />
+
+  <style>
+    .rev-hero { border-bottom: 1px solid #262626; padding: 2rem 0 1.6rem; }
+    .rev-hero__eyebrow { margin: 0 0 0.45rem; color: #e11d2a; font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase; }
+    .rev-hero__title { margin: 0 0 0.5rem; font-size: clamp(1.8rem, 5vw, 2.9rem); line-height: 1.07; }
+    .rev-hero__byline { margin: 0; color: #c9c5b8; font-weight: 600; font-size: 0.98rem; }
+    .rev-wrap { padding: 2rem 0 3rem; }
+    .rev-body { min-width: 0; max-width: 46rem; margin-inline: auto; }
+    .rev-body p { line-height: 1.75; color: #d9d4ca; margin: 0 0 1.15rem; font-size: 1.06rem; }
+    .rev-body a { color: #e6e2da; }
+    .rev-body a:hover { color: #fff; }
+    .rev-h2 { margin: 2.3rem 0 0.9rem; font-size: 1.4rem; line-height: 1.2; }
+    .rev-set { margin: 0 0 1.15rem; padding: 0 0 0 1.3rem; color: #e6e2da; line-height: 1.7; }
+    .rev-set li { padding: 0.12rem 0; }
+    .rev-photo { margin: 1.6rem 0; }
+    .rev-photo img { width: 100%; height: auto; border-radius: 10px; border: 1px solid #262626; display: block; }
+    .rev-photo figcaption { color: #8a8279; font-size: 0.85rem; margin-top: 0.4rem; }
+    .rev-video { position: relative; aspect-ratio: 16 / 9; margin: 1.6rem 0; border-radius: 10px; overflow: hidden; border: 1px solid #262626; }
+    .rev-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .rev-srclist { margin: 0; padding: 0 0 0 1.2rem; color: #b7b2a9; line-height: 1.7; font-size: 0.95rem; }
+
+    /* gallery */
+    .dfg { margin-top: 2.4rem; }
+    .dfg-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.6rem; align-items: start; }
+    .dfg-item { padding: 0; border: 1px solid #262626; border-radius: 8px; overflow: hidden; background: #0c0c0c; cursor: zoom-in; display: block; }
+    .dfg-item img { width: 100%; height: auto; display: block; }
+    .dfg-item:hover { border-color: #e11d2a; }
+    .dfg-item:focus-visible { outline: 2px solid #e11d2a; outline-offset: 2px; }
+    .dfg-credit { color: #8a8279; font-size: 0.85rem; margin: 0.9rem 0 0; }
+    @media (max-width: 820px) { .dfg-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 520px) { .dfg-grid { grid-template-columns: 1fr; } }
+
+    /* lightbox */
+    .dfg-lb { position: fixed; inset: 0; z-index: 1000; background: rgba(0,0,0,0.94); display: flex; align-items: center; justify-content: center; }
+    .dfg-lb[hidden] { display: none; }
+    .dfg-lb__fig { margin: 0; max-width: 94vw; max-height: 92vh; display: flex; flex-direction: column; align-items: center; }
+    .dfg-lb__img { max-width: 94vw; max-height: 85vh; width: auto; height: auto; object-fit: contain; border-radius: 6px; }
+    .dfg-lb__cap { color: #e6e2da; font-size: 0.92rem; margin-top: 0.7rem; text-align: center; max-width: 70ch; padding: 0 1rem; }
+    .dfg-lb__close { position: absolute; top: 0.8rem; right: 1rem; background: none; border: 0; color: #fff; font-size: 2.4rem; line-height: 1; cursor: pointer; padding: 0.2rem 0.6rem; }
+    .dfg-lb__nav { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(0,0,0,0.4); border: 0; color: #fff; font-size: 3rem; line-height: 1; cursor: pointer; padding: 0.5rem 1rem; border-radius: 8px; }
+    .dfg-lb__nav:hover { background: rgba(225,29,42,0.7); }
+    .dfg-lb__prev { left: 0.6rem; }
+    .dfg-lb__next { right: 0.6rem; }
+    @media (max-width: 600px) { .dfg-lb__nav { font-size: 2.2rem; padding: 0.4rem 0.6rem; } .dfg-lb__close { font-size: 2rem; } }
+  </style>
+
+  <script is:inline>
+    (function () {
+      var items = Array.prototype.slice.call(document.querySelectorAll('.dfg-item'));
+      if (!items.length) return;
+      var lb = document.getElementById('dfg-lb');
+      var img = document.getElementById('dfg-lb-img');
+      var cap = document.getElementById('dfg-lb-cap');
+      var btnClose = lb.querySelector('.dfg-lb__close');
+      var btnPrev = lb.querySelector('.dfg-lb__prev');
+      var btnNext = lb.querySelector('.dfg-lb__next');
+      var photos = items.map(function (el) { return { full: el.getAttribute('data-full'), cap: el.getAttribute('data-cap') }; });
+      var cur = 0;
+      function show(i) {
+        cur = (i + photos.length) % photos.length;
+        img.src = photos[cur].full;
+        img.alt = photos[cur].cap;
+        cap.textContent = photos[cur].cap;
+      }
+      function open(i) { show(i); lb.hidden = false; lb.setAttribute('aria-hidden', 'false'); document.body.style.overflow = 'hidden'; }
+      function close() { lb.hidden = true; lb.setAttribute('aria-hidden', 'true'); img.src = ''; document.body.style.overflow = ''; }
+      items.forEach(function (el, i) { el.addEventListener('click', function () { open(i); }); });
+      btnClose.addEventListener('click', close);
+      btnPrev.addEventListener('click', function (e) { e.stopPropagation(); show(cur - 1); });
+      btnNext.addEventListener('click', function (e) { e.stopPropagation(); show(cur + 1); });
+      lb.addEventListener('click', function (e) { if (e.target === lb || e.target === img.parentNode) close(); });
+      document.addEventListener('keydown', function (e) {
+        if (lb.hidden) return;
+        if (e.key === 'Escape') close();
+        else if (e.key === 'ArrowLeft') show(cur - 1);
+        else if (e.key === 'ArrowRight') show(cur + 1);
+      });
+      var sx = 0;
+      lb.addEventListener('touchstart', function (e) { sx = e.changedTouches[0].clientX; }, { passive: true });
+      lb.addEventListener('touchend', function (e) {
+        var dx = e.changedTouches[0].clientX - sx;
+        if (Math.abs(dx) > 40) { show(cur + (dx < 0 ? 1 : -1)); }
+      }, { passive: true });
+    })();
+  </script>
+</BaseLayout>
