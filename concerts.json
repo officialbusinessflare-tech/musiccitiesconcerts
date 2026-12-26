@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T07:01:24.796Z",
+  "generatedAt": "2026-12-26T07:01:23.707Z",
   "entries": [
     {
       "id": "1k61qurc560",
@@ -338,6 +338,28 @@
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86ban5v9w",
       "buckets": []
+    },
+    {
+      "id": "1k61qurcaqj",
+      "name": "Josey Scott + 12 Stones + Love The Hate @ Club LA — Destin, FL — Dec 31 2026",
+      "date": "2026-12-31",
+      "venue": "Club LA",
+      "city": "Destin",
+      "state": "FL",
+      "bands": [
+        "Josey Scott",
+        "12 Stones",
+        "Love The Hate"
+      ],
+      "description": "Josey Scott, the original voice of Saliva, headlines New Year's Eve on the Panhandle. Full bill: Josey Scott, 12 Stones, Love The Hate, Password Reset and B-Rad Band. Doors 7 PM, show 7:45 PM, 16 and over. Source:…",
+      "ticketUrl": "https://www.rockdestin.com/tm-event/josey-scott-original-voice-of-saliva/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcaqj",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
     },
     {
       "id": "86bd5v06g",
@@ -1644,6 +1666,66 @@
       ]
     },
     {
+      "id": "1k61qurcaqh",
+      "name": "Des Rocs @ The Orpheum — Tampa, FL — Jan 21 2027",
+      "date": "2027-01-21",
+      "venue": "The Orpheum",
+      "city": "Tampa",
+      "state": "FL",
+      "bands": [
+        "Des Rocs"
+      ],
+      "description": "Des Rocs bring the To Hell and Back tour to Tampa the night after Conduit. 7 PM. Source: https://www.ticketweb.com/event/des-rocs-to-hell-and-the-orpheum-tickets/14367144",
+      "ticketUrl": "https://www.ticketweb.com/event/des-rocs-to-hell-and-the-orpheum-tickets/14367144",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcaqh",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcaqe",
+      "name": "Everclear @ Club LA — Destin, FL — Jan 21 2027",
+      "date": "2027-01-21",
+      "venue": "Club LA",
+      "city": "Destin",
+      "state": "FL",
+      "bands": [
+        "Everclear"
+      ],
+      "description": "Everclear start their January Florida run on the Panhandle, with St. Petersburg, Fort Lauderdale and Orlando to follow. Source: https://www.livenation.com/artist/K8vZ9171480/everclear-events",
+      "ticketUrl": "https://www.livenation.com/artist/K8vZ9171480/everclear-events",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcaqe",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurcaqb",
+      "name": "King's X @ Bilheimer Capitol Theatre — Clearwater, FL — Jan 21 2027",
+      "date": "2027-01-21",
+      "venue": "Bilheimer Capitol Theatre",
+      "city": "Clearwater",
+      "state": "FL",
+      "bands": [
+        "King's X"
+      ],
+      "description": "King's X open their January Florida run in downtown Clearwater, the night before Fort Lauderdale. 8 PM. Source: https://www.setlist.fm/setlists/kings-x-bd6a1a6.html",
+      "ticketUrl": "https://www.setlist.fm/setlists/kings-x-bd6a1a6.html",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcaqb",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "1k61qurbcv7",
       "name": "Poison Ruïn + Rigorous Institution @ Churchill's Pub — Miami, FL — Jan 21 2027",
       "date": "2027-01-21",
@@ -1780,6 +1862,26 @@
       ]
     },
     {
+      "id": "1k61qurcaqf",
+      "name": "Everclear @ Ferg's Pavilion — St. Petersburg, FL — Jan 22 2027",
+      "date": "2027-01-22",
+      "venue": "Ferg's Pavilion",
+      "city": "St. Petersburg",
+      "state": "FL",
+      "bands": [
+        "Everclear"
+      ],
+      "description": "Everclear play Ferg's the night before Culture Room. 7 PM. Source: https://www.livenation.com/artist/K8vZ9171480/everclear-events",
+      "ticketUrl": "https://www.livenation.com/artist/K8vZ9171480/everclear-events",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcaqf",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bd7mkmd",
       "name": "Adjust The Sails + Thoughts on Bowling @ Churchill's Pub — Miami, FL — Jan 22 2027",
       "date": "2027-01-22",
@@ -1855,6 +1957,26 @@
       "clickupUrl": "https://app.clickup.com/t/86bbu78zn",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcaqk",
+      "name": "Sludge Mother @ Las Rosas — Miami, FL — Jan 23 2027",
+      "date": "2027-01-23",
+      "venue": "Las Rosas",
+      "city": "Miami",
+      "state": "FL",
+      "bands": [
+        "Sludge Mother"
+      ],
+      "description": "Los Angeles grunge outfit Sludge Mother bring fuzz and heavy riffs in the Soundgarden and Alice in Chains tradition to Las Rosas. More bands to be announced. Doors 8 PM, show 9 PM, 18 and over. Source:…",
+      "ticketUrl": "https://dice.fm/event/3ko3dl-sludge-mother-at-las-rosas-23rd-jan-las-rosas-miami-tickets",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcaqk",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -1997,6 +2119,84 @@
       "buckets": [
         "japanese-metal"
       ]
+    },
+    {
+      "id": "1k61qurcarg",
+      "name": "TRiDENT @ MOONDOG — Taipei, Taiwan — Jan 24 2027",
+      "date": "2027-01-24",
+      "venue": "MOONDOG",
+      "city": "Taipei",
+      "country": "Taiwan",
+      "bands": [
+        "TRiDENT"
+      ],
+      "description": "TRiDENT add Taipei to the Yeeet! tour. It is one of their last shows: the band go on hiatus after the February 13 LIQUIDROOM date in Tokyo. Source: https://gekirock.com/news/2026/12/trident_20270213.php",
+      "ticketUrl": "https://gekirock.com/news/2026/12/trident_20270213.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcarg",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcar9",
+      "name": "ShipRocked 2027 @ PortMiami (Carnival Horizon) — Miami, FL — Jan 24-30 2027",
+      "date": "2027-01-24",
+      "venue": "PortMiami (Carnival Horizon)",
+      "city": "Miami",
+      "country": "FL — Jan 24-30 2027",
+      "bands": [
+        "ShipRocked 2027"
+      ],
+      "description": "The rock cruise sails from Miami to Roatan and Cozumel with Papa Roach, Ice Nine Kills, Nothing More, Highly Suspect, Badflower, Set It Off, Upon A Burning Body, Vana, Wargasm, Caskets, Des Rocs, Sludge Mother and more. A free pre party concert takes place January 23 at The…",
+      "ticketUrl": "https://blabbermouth.net/news/shiprocked-2027-cruise-lineup-includes-papa-roach-ice-nine-kills-nothing-more-highly-suspect-and-more",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcar9",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcaqg",
+      "name": "Everclear @ House of Blues — Lake Buena Vista (Orlando), FL — Jan 24 2027",
+      "date": "2027-01-24",
+      "venue": "House of Blues",
+      "city": "Lake Buena Vista (Orlando)",
+      "state": "FL",
+      "bands": [
+        "Everclear"
+      ],
+      "description": "Everclear finish their four date Florida run at House of Blues Orlando, presented by WJRR. Source: https://www.livenation.com/artist/K8vZ9171480/everclear-events",
+      "ticketUrl": "https://www.livenation.com/artist/K8vZ9171480/everclear-events",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcaqg",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcaqc",
+      "name": "King's X @ Mount Dora Music Hall — Mount Dora, FL — Jan 24 2027",
+      "date": "2027-01-24",
+      "venue": "Mount Dora Music Hall",
+      "city": "Mount Dora",
+      "state": "FL",
+      "bands": [
+        "King's X"
+      ],
+      "description": "King's X bring the harmonies and the groove to a small Central Florida room, two nights after Fort Lauderdale. Doors 7 PM, show 8 PM. Source: https://oazis.app/en/event/king-s-x-mount-dora",
+      "ticketUrl": "https://oazis.app/en/event/king-s-x-mount-dora",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcaqc",
+      "buckets": []
     },
     {
       "id": "1k61qurc4hh",
@@ -2143,6 +2343,46 @@
       "clickupUrl": "https://app.clickup.com/t/86bbu790v",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcard",
+      "name": "West Bound + Rogues of Chaos + Zander Demos @ Whisky a Go Go — West Hollywood, CA — Jan 25 2027",
+      "date": "2027-01-25",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "West Bound",
+        "Rogues of Chaos",
+        "Zander Demos"
+      ],
+      "description": "Hard rock on the Sunset Strip with West Bound, fronted by Chas West. Full bill: West Bound, Rogues of Chaos, Zander Demos and Renegade Cartel. 7 PM. Source: https://www.whiskyagogo.com/",
+      "ticketUrl": "https://www.whiskyagogo.com/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcard",
+      "buckets": []
+    },
+    {
+      "id": "1k61qurcaqd",
+      "name": "King's X @ Jack Rabbits — Jacksonville, FL — Jan 25 2027",
+      "date": "2027-01-25",
+      "venue": "Jack Rabbits",
+      "city": "Jacksonville",
+      "state": "FL",
+      "bands": [
+        "King's X"
+      ],
+      "description": "King's X close their January Florida run at Jack Rabbits. Source: https://seatgeek.com/king-s-x-tickets/parking-tickets",
+      "ticketUrl": "https://seatgeek.com/king-s-x-tickets/parking-tickets",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcaqd",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -2440,6 +2680,28 @@
       "clickupUrl": "https://app.clickup.com/t/86bbu7949",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcaqm",
+      "name": "Coke Bust + Day By Day + Wrong Intentions @ Churchill's Pub — Miami, FL — Jan 30 2027",
+      "date": "2027-01-30",
+      "venue": "Churchill's Pub",
+      "city": "Miami",
+      "state": "FL",
+      "bands": [
+        "Coke Bust",
+        "Day By Day",
+        "Wrong Intentions"
+      ],
+      "description": "D.C. fastcore veterans Coke Bust return to Little Haiti. Full bill: Coke Bust, Day By Day, Wrong Intentions, Metbago N.T., Idol Cleanse and Vertical Burial. 8 PM, $20 at the door. Source: https://ma.to/event/coke-bust-churchills-pub-30-jan-2027",
+      "ticketUrl": "https://ma.to/event/coke-bust-churchills-pub-30-jan-2027",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcaqm",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -2770,6 +3032,27 @@
       ]
     },
     {
+      "id": "1k61qurcare",
+      "name": "📀 LOVEBITES — Promised Land: Live at Budokan 2026 (Blu-ray, DVD, CD) — RELEASE — Feb 3 2027",
+      "date": "2027-02-03",
+      "venue": "Promised Land: Live at Budokan 2026 (Blu-ray",
+      "city": "DVD",
+      "country": "CD) — RELEASE",
+      "bands": [
+        "LOVEBITES"
+      ],
+      "description": "LOVEBITES' first Nippon Budokan headline show, the sold out March 29, 2026 concert, arrives on Blu-ray, DVD and CD on February 3, 2027. The band take the year off from live shows while they write new music, so this is the way to see them in 2027. Source:…",
+      "ticketUrl": "https://lovebites.jp/news/",
+      "priority": "normal",
+      "isRelease": true,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcare",
+      "buckets": [
+        "japanese-metal",
+        "album-releases"
+      ]
+    },
+    {
       "id": "86bd7mkw4",
       "name": "Wolves In the Throne Room + Spirit Possession + Stygian Bough @ Come and Take It Live — Austin, TX — Feb 3 2027",
       "date": "2027-02-03",
@@ -3026,6 +3309,46 @@
       ]
     },
     {
+      "id": "1k61qurcarh",
+      "name": "SAKI @ Shibuya REX — Tokyo, Japan — Feb 6 2027",
+      "date": "2027-02-06",
+      "venue": "Shibuya REX",
+      "city": "Tokyo",
+      "country": "Japan",
+      "bands": [
+        "SAKI"
+      ],
+      "description": "Re;PLUVIA, the first solo show of 2027 from guitarist SAKI, formerly of Mary's Blood and NEMOPHILA, with Hana of Gacharic Spin on guitar. Source: https://spice.eplus.jp/articles/349426",
+      "ticketUrl": "https://spice.eplus.jp/articles/349426",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcarh",
+      "buckets": []
+    },
+    {
+      "id": "1k61qurcaqn",
+      "name": "Adelitas Way + Magdalene Rose + Scarhaven @ Tuffy's Music Box — Sanford, FL — Feb 6 2027",
+      "date": "2027-02-06",
+      "venue": "Tuffy's Music Box",
+      "city": "Sanford",
+      "state": "FL",
+      "bands": [
+        "Adelitas Way",
+        "Magdalene Rose",
+        "Scarhaven"
+      ],
+      "description": "Las Vegas hard rockers Adelitas Way play downtown Sanford with Magdalene Rose and Scarhaven. 18 and over. Source: https://www.axs.com/events/1722613/adelitas-way-tickets",
+      "ticketUrl": "https://www.axs.com/events/1722613/adelitas-way-tickets",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcaqn",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "1k61qurc76f",
       "name": "Rock Alarm Festival 2027 @ ESC Park Rangsit — Bangkok, Thailand — Feb 6 2027",
       "date": "2027-02-06",
@@ -3147,6 +3470,47 @@
       "clickupUrl": "https://app.clickup.com/t/86bbvpdx7",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcaqp",
+      "name": "Adelitas Way + Magdalene Rose + Scarhaven @ The Ranch Concert Hall & Saloon — Fort Myers, FL — Feb 7 2027",
+      "date": "2027-02-07",
+      "venue": "The Ranch Concert Hall & Saloon",
+      "city": "Fort Myers",
+      "state": "FL",
+      "bands": [
+        "Adelitas Way",
+        "Magdalene Rose",
+        "Scarhaven"
+      ],
+      "description": "Adelitas Way take the same bill to Southwest Florida the night after Sanford. 18 and over. Source: https://seatgeek.com/adelitas-way-tickets",
+      "ticketUrl": "https://seatgeek.com/adelitas-way-tickets",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcaqp",
+      "buckets": []
+    },
+    {
+      "id": "1k61qurcan9",
+      "name": "Great White + Quiet Riot @ SeaWorld Orlando (Bayside Stadium) — Orlando, FL — Feb 7 2027",
+      "date": "2027-02-07",
+      "venue": "SeaWorld Orlando (Bayside Stadium)",
+      "city": "Orlando",
+      "state": "FL",
+      "bands": [
+        "Great White",
+        "Quiet Riot"
+      ],
+      "description": "Two Sunset Strip veterans share a Sunday bill at Bayside Stadium during the Seven Seas Food Festival. The show is included with park admission. Source: https://unitedparks.com/media/press-releases/2027-seaworld-concert-series/",
+      "ticketUrl": "https://unitedparks.com/media/press-releases/2027-seaworld-concert-series/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcan9",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -3345,6 +3709,26 @@
       ]
     },
     {
+      "id": "1k61qurcaqq",
+      "name": "April Wine @ Florida Theatre — Jacksonville, FL — Feb 10 2027",
+      "date": "2027-02-10",
+      "venue": "Florida Theatre",
+      "city": "Jacksonville",
+      "state": "FL",
+      "bands": [
+        "April Wine"
+      ],
+      "description": "Canadian hard rock veterans April Wine open a four night Florida run in Jacksonville. Source: https://www.aprilwine.ca/shows/",
+      "ticketUrl": "https://www.aprilwine.ca/shows/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcaqq",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "1k61qurc7a1",
       "name": "GALNERYUS @ Club Chocolate — Santiago, Chile — Feb 10 2027",
       "date": "2027-02-10",
@@ -3476,6 +3860,26 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bbr72up",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcaqr",
+      "name": "April Wine @ Lillian S. Wells Hall at The Parker — Fort Lauderdale, FL — Feb 11 2027",
+      "date": "2027-02-11",
+      "venue": "Lillian S. Wells Hall at The Parker",
+      "city": "Fort Lauderdale",
+      "state": "FL",
+      "bands": [
+        "April Wine"
+      ],
+      "description": "April Wine play The Parker on night two of their Florida run. Source: https://www.aprilwine.ca/shows/",
+      "ticketUrl": "https://www.aprilwine.ca/shows/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcaqr",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -3682,6 +4086,26 @@
       ]
     },
     {
+      "id": "1k61qurcaqt",
+      "name": "April Wine @ The Plaza Live — Orlando, FL — Feb 12 2027",
+      "date": "2027-02-12",
+      "venue": "The Plaza Live",
+      "city": "Orlando",
+      "state": "FL",
+      "bands": [
+        "April Wine"
+      ],
+      "description": "April Wine reach Orlando on night three of their Florida run. 8 PM. Source: https://www.aprilwine.ca/shows/",
+      "ticketUrl": "https://www.aprilwine.ca/shows/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcaqt",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "1k61qurc7aa",
       "name": "Insomniac @ The Ox — Gainesville, FL — Feb 12 2027",
       "date": "2027-02-12",
@@ -3876,6 +4300,26 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bbeb6fq",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcaqu",
+      "name": "April Wine @ Bilheimer Capitol Theatre — Clearwater, FL — Feb 13 2027",
+      "date": "2027-02-13",
+      "venue": "Bilheimer Capitol Theatre",
+      "city": "Clearwater",
+      "state": "FL",
+      "bands": [
+        "April Wine"
+      ],
+      "description": "April Wine close their Florida run in downtown Clearwater. 8 PM. Source: https://www.aprilwine.ca/shows/",
+      "ticketUrl": "https://www.aprilwine.ca/shows/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcaqu",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -4077,6 +4521,28 @@
       ]
     },
     {
+      "id": "1k61qurcana",
+      "name": "Opal In Sky + Cyborg Octopus + Fervence @ Handlebar — Pensacola, FL — Feb 16 2027",
+      "date": "2027-02-16",
+      "venue": "Handlebar",
+      "city": "Pensacola",
+      "state": "FL",
+      "bands": [
+        "Opal In Sky",
+        "Cyborg Octopus",
+        "Fervence"
+      ],
+      "description": "Canadian metal duo Opal In Sky open a four night Florida swing in Pensacola on their Coming to America tour. Source: https://themosh.net/opal-in-sky-february-us-tour-cyborg-octopus-fervence/",
+      "ticketUrl": "https://themosh.net/opal-in-sky-february-us-tour-cyborg-octopus-fervence/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcana",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "1k61qurc4hc",
       "name": "Kaonashi + Vanna @ The Orpheum — Tampa, FL — Feb 16 2027",
       "date": "2027-02-16",
@@ -4151,6 +4617,28 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/1k61qurb5gr",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcanb",
+      "name": "Opal In Sky + Cyborg Octopus + Fervence @ The Orpheum — Tampa, FL — Feb 17 2027",
+      "date": "2027-02-17",
+      "venue": "The Orpheum",
+      "city": "Tampa",
+      "state": "FL",
+      "bands": [
+        "Opal In Sky",
+        "Cyborg Octopus",
+        "Fervence"
+      ],
+      "description": "Canadian metal duo Opal In Sky bring the Coming to America tour to Tampa with Cyborg Octopus and Fervence. 7 PM. Source: https://opalinsky.ca/pages/tickets",
+      "ticketUrl": "https://opalinsky.ca/pages/tickets",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcanb",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -4232,6 +4720,50 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/1k61qurb5gu",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcarw",
+      "name": "Eluveitie + Nini Music + Illumishade @ The Rave II — Milwaukee, WI — Feb 18 2027",
+      "date": "2027-02-18",
+      "venue": "The Rave II",
+      "city": "Milwaukee",
+      "state": "WI",
+      "bands": [
+        "Eluveitie",
+        "Nini Music",
+        "Illumishade"
+      ],
+      "description": "Taiwan's Nini Music joins Eluveitie's 25th anniversary North American tour, starting in Milwaukee. Source: https://metalnewswire.com/eluveitie-announce-north-american-tour/",
+      "ticketUrl": "https://metalnewswire.com/eluveitie-announce-north-american-tour/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcarw",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcanc",
+      "name": "Opal In Sky + Cyborg Octopus + Fervence @ Conduit — Winter Park (Orlando), FL — Feb 18 2027",
+      "date": "2027-02-18",
+      "venue": "Conduit",
+      "city": "Winter Park (Orlando)",
+      "state": "FL",
+      "bands": [
+        "Opal In Sky",
+        "Cyborg Octopus",
+        "Fervence"
+      ],
+      "description": "Opal In Sky play the Orlando area the night after Tampa on their Coming to America tour. Source: https://themosh.net/opal-in-sky-february-us-tour-cyborg-octopus-fervence/",
+      "ticketUrl": "https://themosh.net/opal-in-sky-february-us-tour-cyborg-octopus-fervence/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcanc",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -4356,6 +4888,50 @@
       "clickupUrl": "https://app.clickup.com/t/86bbz5a14",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcarx",
+      "name": "Eluveitie + Nini Music + Illumishade @ Varsity Theater — Minneapolis, MN — Feb 19 2027",
+      "date": "2027-02-19",
+      "venue": "Varsity Theater",
+      "city": "Minneapolis",
+      "state": "MN",
+      "bands": [
+        "Eluveitie",
+        "Nini Music",
+        "Illumishade"
+      ],
+      "description": "Nini Music with Eluveitie and Illumishade in Minneapolis. Source: https://metalnewswire.com/eluveitie-announce-north-american-tour/",
+      "ticketUrl": "https://metalnewswire.com/eluveitie-announce-north-american-tour/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcarx",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcand",
+      "name": "Opal In Sky + Cyborg Octopus + Fervence @ The Albatross — Jacksonville, FL — Feb 19 2027",
+      "date": "2027-02-19",
+      "venue": "The Albatross",
+      "city": "Jacksonville",
+      "state": "FL",
+      "bands": [
+        "Opal In Sky",
+        "Cyborg Octopus",
+        "Fervence"
+      ],
+      "description": "Opal In Sky close their Florida swing in Jacksonville with Cyborg Octopus and Fervence. Source: https://themosh.net/opal-in-sky-february-us-tour-cyborg-octopus-fervence/",
+      "ticketUrl": "https://themosh.net/opal-in-sky-february-us-tour-cyborg-octopus-fervence/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcand",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -4523,6 +5099,26 @@
       ]
     },
     {
+      "id": "1k61qurcaqv",
+      "name": "Green Jelly @ Brass Mug — Tampa, FL — Feb 20 2027",
+      "date": "2027-02-20",
+      "venue": "Brass Mug",
+      "city": "Tampa",
+      "state": "FL",
+      "bands": [
+        "Green Jelly"
+      ],
+      "description": "Green Jelly's Tampa stop, listed with a new date of February 20 at the Brass Mug. 6:30 PM. Source: https://www.ticketmaster.com/brass-mug-tickets-tampa/venue/107615",
+      "ticketUrl": "https://www.ticketmaster.com/brass-mug-tickets-tampa/venue/107615",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcaqv",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "1k61qurbcv5",
       "name": "Iron Reagan + Creeping Death + Inhuman Condition + Crud @ Ferg's — St. Petersburg, FL — Feb 20 2027",
       "date": "2027-02-20",
@@ -4625,6 +5221,48 @@
       "clickupUrl": "https://app.clickup.com/t/86bd8kbe1",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcary",
+      "name": "Eluveitie + Nini Music + Illumishade @ Park Theatre — Winnipeg, MB — Feb 21 2027",
+      "date": "2027-02-21",
+      "venue": "Park Theatre",
+      "city": "Winnipeg",
+      "state": "MB",
+      "bands": [
+        "Eluveitie",
+        "Nini Music",
+        "Illumishade"
+      ],
+      "description": "Nini Music with Eluveitie and Illumishade, first of four Canadian dates. Source: https://metalnewswire.com/eluveitie-announce-north-american-tour/",
+      "ticketUrl": "https://metalnewswire.com/eluveitie-announce-north-american-tour/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcary",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcara",
+      "name": "Rock Legends Cruise XIV @ PortMiami (Independence of the Seas) — Miami, FL — Feb 21-25 2027",
+      "date": "2027-02-21",
+      "venue": "PortMiami (Independence of the Seas)",
+      "city": "Miami",
+      "country": "FL — Feb 21-25 2027",
+      "bands": [
+        "Rock Legends Cruise XIV"
+      ],
+      "description": "Classic rock at sea, sailing from Miami to Costa Maya. Foreigner headline with original singer Lou Gramm as special guest, opening the 50th anniversary year of their debut album. Source:…",
+      "ticketUrl": "https://blabbermouth.net/news/foreigner-with-special-guest-lou-gramm-to-headline-rock-legends-cruise-xiv-in-2027",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcara",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -4731,6 +5369,48 @@
       ]
     },
     {
+      "id": "1k61qurcarz",
+      "name": "Eluveitie + Nini Music + Illumishade @ The Starlite Room — Edmonton, AB — Feb 23 2027",
+      "date": "2027-02-23",
+      "venue": "The Starlite Room",
+      "city": "Edmonton",
+      "state": "AB",
+      "bands": [
+        "Eluveitie",
+        "Nini Music",
+        "Illumishade"
+      ],
+      "description": "Nini Music with Eluveitie and Illumishade in Edmonton. Source: https://metalnewswire.com/eluveitie-announce-north-american-tour/",
+      "ticketUrl": "https://metalnewswire.com/eluveitie-announce-north-american-tour/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcarz",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcarf",
+      "name": "METALVERSE @ Spotify O-EAST — Tokyo, Japan — Feb 23 2027",
+      "date": "2027-02-23",
+      "venue": "Spotify O-EAST",
+      "city": "Tokyo",
+      "country": "Japan",
+      "bands": [
+        "METALVERSE"
+      ],
+      "description": "METALVERSE #5 HUMAN SHIFT, the next solo show from the BABYMETAL universe project, on a national holiday in Shibuya. Source: https://en.gekirock.com/news/2026/09/metalversehumanshift.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/09/metalverse_human_shift.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcarf",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "86bd7mkwm",
       "name": "Firewind + Powerglove @ Come and Take It Live — Austin, TX — Feb 23 2027",
       "date": "2027-02-23",
@@ -4749,6 +5429,28 @@
       "clickupUrl": "https://app.clickup.com/t/86bd7mkwm",
       "buckets": [
         "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurcat0",
+      "name": "Eluveitie + Nini Music + Illumishade @ Arrowhead — Calgary, AB — Feb 24 2027",
+      "date": "2027-02-24",
+      "venue": "Arrowhead",
+      "city": "Calgary",
+      "state": "AB",
+      "bands": [
+        "Eluveitie",
+        "Nini Music",
+        "Illumishade"
+      ],
+      "description": "Nini Music with Eluveitie and Illumishade in Calgary. Source: https://metalnewswire.com/eluveitie-announce-north-american-tour/",
+      "ticketUrl": "https://metalnewswire.com/eluveitie-announce-north-american-tour/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcat0",
+      "buckets": [
+        "japanese-metal"
       ]
     },
     {
@@ -4829,6 +5531,27 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bbpafnj",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcane",
+      "name": "Agonal Gasps + The March Violets @ New World Music Hall — Tampa, FL — Feb 25 2027",
+      "date": "2027-02-25",
+      "venue": "New World Music Hall",
+      "city": "Tampa",
+      "state": "FL",
+      "bands": [
+        "Agonal Gasps",
+        "The March Violets"
+      ],
+      "description": "Leeds goth originals The March Violets and Dusty Gannon's Agonal Gasps play Tampa between Orlando and Miami. 7 PM. Source: https://www.ticketweb.com/event/agonal-gasps-x-the-march-new-world-music-hall-tickets/14379894",
+      "ticketUrl": "https://www.ticketweb.com/event/agonal-gasps-x-the-march-new-world-music-hall-tickets/14379894",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcane",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -4953,6 +5676,28 @@
       "clickupUrl": "https://app.clickup.com/t/86bd7e1rd",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcat1",
+      "name": "Eluveitie + Nini Music + Illumishade @ Rickshaw Theatre — Vancouver, BC — Feb 26 2027",
+      "date": "2027-02-26",
+      "venue": "Rickshaw Theatre",
+      "city": "Vancouver",
+      "state": "BC",
+      "bands": [
+        "Eluveitie",
+        "Nini Music",
+        "Illumishade"
+      ],
+      "description": "Nini Music with Eluveitie and Illumishade in Vancouver. Source: https://metalnewswire.com/eluveitie-announce-north-american-tour/",
+      "ticketUrl": "https://metalnewswire.com/eluveitie-announce-north-american-tour/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcat1",
+      "buckets": [
+        "japanese-metal"
       ]
     },
     {
@@ -5120,6 +5865,49 @@
       ]
     },
     {
+      "id": "1k61qurcat2",
+      "name": "Eluveitie + Nini Music + Illumishade @ El Corazon — Seattle, WA — Feb 27 2027",
+      "date": "2027-02-27",
+      "venue": "El Corazon",
+      "city": "Seattle",
+      "state": "WA",
+      "bands": [
+        "Eluveitie",
+        "Nini Music",
+        "Illumishade"
+      ],
+      "description": "Nini Music with Eluveitie and Illumishade in Seattle. Source: https://ninimusic.me/tour-1",
+      "ticketUrl": "https://ninimusic.me/tour-1",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcat2",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcanf",
+      "name": "The March Violets + Dusty Gannon and the Agonal Gasps @ The Albatross — Jacksonville, FL — Feb 27 2027",
+      "date": "2027-02-27",
+      "venue": "The Albatross",
+      "city": "Jacksonville",
+      "state": "FL",
+      "bands": [
+        "The March Violets",
+        "Dusty Gannon and the Agonal Gasps"
+      ],
+      "description": "The March Violets and Dusty Gannon and the Agonal Gasps bring their coheadlining tour to Jacksonville the night after Miami. Source: https://blacksunshinebooking.com/events/",
+      "ticketUrl": "https://blacksunshinebooking.com/events/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcanf",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "1k61qurc4hx",
       "name": "Wacken Metal Battle USA 2027: Tampa Round 1 @ Brass Mug — Tampa, FL — Feb 27 2027",
       "date": "2027-02-27",
@@ -5197,6 +5985,28 @@
       "clickupUrl": "https://app.clickup.com/t/86bd79g6d",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcat3",
+      "name": "Eluveitie + Nini Music + Illumishade @ Hawthorne Theatre — Portland, OR — Feb 28 2027",
+      "date": "2027-02-28",
+      "venue": "Hawthorne Theatre",
+      "city": "Portland",
+      "state": "OR",
+      "bands": [
+        "Eluveitie",
+        "Nini Music",
+        "Illumishade"
+      ],
+      "description": "Nini Music with Eluveitie and Illumishade in Portland. Source: https://ninimusic.me/tour-1",
+      "ticketUrl": "https://ninimusic.me/tour-1",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcat3",
+      "buckets": [
+        "japanese-metal"
       ]
     },
     {
@@ -5322,6 +6132,28 @@
       ]
     },
     {
+      "id": "1k61qurcat4",
+      "name": "Eluveitie + Nini Music + Illumishade @ Ace of Spades — Sacramento, CA — Mar 2 2027",
+      "date": "2027-03-02",
+      "venue": "Ace of Spades",
+      "city": "Sacramento",
+      "state": "CA",
+      "bands": [
+        "Eluveitie",
+        "Nini Music",
+        "Illumishade"
+      ],
+      "description": "Nini Music with Eluveitie and Illumishade in Sacramento. Source: https://ninimusic.me/tour-1",
+      "ticketUrl": "https://ninimusic.me/tour-1",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcat4",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "1k61qurbupz",
       "name": "Arch Enemy @ Auditorio La Isla — Mérida, Mexico — Mar 2 2027",
       "date": "2027-03-02",
@@ -5338,6 +6170,28 @@
       "clickupUrl": "https://app.clickup.com/t/1k61qurbupz",
       "buckets": [
         "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurcat5",
+      "name": "Eluveitie + Nini Music + Illumishade @ The Regency Ballroom — San Francisco, CA — Mar 3 2027",
+      "date": "2027-03-03",
+      "venue": "The Regency Ballroom",
+      "city": "San Francisco",
+      "state": "CA",
+      "bands": [
+        "Eluveitie",
+        "Nini Music",
+        "Illumishade"
+      ],
+      "description": "Nini Music with Eluveitie and Illumishade in San Francisco. Source: https://ninimusic.me/tour-1",
+      "ticketUrl": "https://ninimusic.me/tour-1",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcat5",
+      "buckets": [
+        "japanese-metal"
       ]
     },
     {
@@ -5418,6 +6272,68 @@
       ]
     },
     {
+      "id": "1k61qurcaqw",
+      "name": "The Toasters @ West End Trading Co — Sanford, FL — Mar 5 2027",
+      "date": "2027-03-05",
+      "venue": "West End Trading Co",
+      "city": "Sanford",
+      "state": "FL",
+      "bands": [
+        "The Toasters"
+      ],
+      "description": "New York ska institution The Toasters mark 46 years with a four night Florida run, starting in Sanford. Source: https://readjunk.com/news/music/the-toasters-announce-spring-2027-tour-dates/",
+      "ticketUrl": "https://readjunk.com/news/music/the-toasters-announce-spring-2027-tour-dates/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcaqw",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcanj",
+      "name": "DONEFOR + ALYK @ Pineapples — Melbourne, FL — Mar 5 2027",
+      "date": "2027-03-05",
+      "venue": "Pineapples",
+      "city": "Melbourne",
+      "state": "FL",
+      "bands": [
+        "DONEFOR",
+        "ALYK"
+      ],
+      "description": "Fort Myers metal band DONEFOR return to Melbourne on the Evolve Tour with special guest ALYK. 7 PM. Source: https://doneforband.com/",
+      "ticketUrl": "https://doneforband.com/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcanj",
+      "buckets": []
+    },
+    {
+      "id": "1k61qurcang",
+      "name": "From First To Last + I Set My Friends On Fire + Shyeye + Mella @ House of Blues — Lake Buena Vista (Orlando), FL — Mar 5 2027",
+      "date": "2027-03-05",
+      "venue": "House of Blues",
+      "city": "Lake Buena Vista (Orlando)",
+      "state": "FL",
+      "bands": [
+        "From First To Last",
+        "I Set My Friends On Fire",
+        "Shyeye",
+        "Mella"
+      ],
+      "description": "Post hardcore veterans From First To Last open their March 2027 tour in Orlando, with Miami's own I Set My Friends On Fire in support. 6 PM. Source: https://lambgoat.com/news/56286/from-first-to-last-announce-march-2027-tour-with-i-set-my-friends-on-fire-shyeye-and-mella/",
+      "ticketUrl": "https://lambgoat.com/news/56286/from-first-to-last-announce-march-2027-tour-with-i-set-my-friends-on-fire-shyeye-and-mella/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcang",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bd7mknz",
       "name": "As I Lay Dying + Immortal Disfigurement @ Whisky a Go Go — West Hollywood, CA — Mar 5 2027",
       "date": "2027-03-05",
@@ -5477,6 +6393,70 @@
       "clickupUrl": "https://app.clickup.com/t/86bc4ytyh",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcaqx",
+      "name": "The Toasters @ Brass Mug — Tampa, FL — Mar 6 2027",
+      "date": "2027-03-06",
+      "venue": "Brass Mug",
+      "city": "Tampa",
+      "state": "FL",
+      "bands": [
+        "The Toasters"
+      ],
+      "description": "The Toasters bring 46 years of ska to the Brass Mug. Source: https://readjunk.com/news/music/the-toasters-announce-spring-2027-tour-dates/",
+      "ticketUrl": "https://readjunk.com/news/music/the-toasters-announce-spring-2027-tour-dates/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcaqx",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcank",
+      "name": "DONEFOR + ALYK @ Magnanimous Brewing — Tampa, FL — Mar 6 2027",
+      "date": "2027-03-06",
+      "venue": "Magnanimous Brewing",
+      "city": "Tampa",
+      "state": "FL",
+      "bands": [
+        "DONEFOR",
+        "ALYK"
+      ],
+      "description": "DONEFOR bring the Evolve Tour to Tampa with ALYK, the night after Melbourne. 7 PM. Source: https://doneforband.com/",
+      "ticketUrl": "https://doneforband.com/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcank",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcanh",
+      "name": "From First To Last + I Set My Friends On Fire + Shyeye + Mella @ Heartwood Soundstage — Gainesville, FL — Mar 6 2027",
+      "date": "2027-03-06",
+      "venue": "Heartwood Soundstage",
+      "city": "Gainesville",
+      "state": "FL",
+      "bands": [
+        "From First To Last",
+        "I Set My Friends On Fire",
+        "Shyeye",
+        "Mella"
+      ],
+      "description": "From First To Last play Gainesville the night after Orlando, the second and last Florida stop of their March 2027 tour. Source: https://lambgoat.com/news/56286/from-first-to-last-announce-march-2027-tour-with-i-set-my-friends-on-fire-shyeye-and-mella/",
+      "ticketUrl": "https://lambgoat.com/news/56286/from-first-to-last-announce-march-2027-tour-with-i-set-my-friends-on-fire-shyeye-and-mella/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcanh",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -5541,6 +6521,26 @@
       ]
     },
     {
+      "id": "1k61qurcaqy",
+      "name": "The Toasters @ Propaganda — Lake Worth, FL — Mar 7 2027",
+      "date": "2027-03-07",
+      "venue": "Propaganda",
+      "city": "Lake Worth",
+      "state": "FL",
+      "bands": [
+        "The Toasters"
+      ],
+      "description": "The Toasters play their South Florida date at Propaganda. 7 PM. Source: https://www.livenation.com/artist/K8vZ917Gq7f/the-toasters-events",
+      "ticketUrl": "https://www.livenation.com/artist/K8vZ917Gq7f/the-toasters-events",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcaqy",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bbu78jf",
       "name": "Public Image Ltd @ Jannus Live — St. Petersburg, FL — Mar 8 2027",
       "date": "2027-03-08",
@@ -5555,6 +6555,26 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bbu78jf",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcaqz",
+      "name": "The Toasters @ Jack Rabbits — Jacksonville, FL — Mar 8 2027",
+      "date": "2027-03-08",
+      "venue": "Jack Rabbits",
+      "city": "Jacksonville",
+      "state": "FL",
+      "bands": [
+        "The Toasters"
+      ],
+      "description": "The Toasters close their Florida run in Jacksonville before heading up the coast. Source: https://readjunk.com/news/music/the-toasters-announce-spring-2027-tour-dates/",
+      "ticketUrl": "https://readjunk.com/news/music/the-toasters-announce-spring-2027-tour-dates/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcaqz",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -5910,6 +6930,28 @@
       ]
     },
     {
+      "id": "1k61qurcanm",
+      "name": "DONEFOR + ALYK + LANiiDAE @ Will's Pub — Orlando, FL — Mar 12 2027",
+      "date": "2027-03-12",
+      "venue": "Will's Pub",
+      "city": "Orlando",
+      "state": "FL",
+      "bands": [
+        "DONEFOR",
+        "ALYK",
+        "LANiiDAE"
+      ],
+      "description": "DONEFOR play Orlando on the Evolve Tour with ALYK and LANiiDAE. 7:30 PM. Source: https://doneforband.com/",
+      "ticketUrl": "https://doneforband.com/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcanm",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "1k61qurc7a6",
       "name": "Public Image Ltd + Plague Vendor @ The Plaza Live — Orlando, FL — Mar 12 2027",
       "date": "2027-03-12",
@@ -6112,6 +7154,28 @@
       "clickupUrl": "https://app.clickup.com/t/86bbu78nr",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcat6",
+      "name": "Eluveitie + Nini Music + Illumishade @ Oriental Theater — Denver, CO — Mar 13 2027",
+      "date": "2027-03-13",
+      "venue": "Oriental Theater",
+      "city": "Denver",
+      "state": "CO",
+      "bands": [
+        "Eluveitie",
+        "Nini Music",
+        "Illumishade"
+      ],
+      "description": "Nini Music with Eluveitie and Illumishade in Denver. Source: https://ninimusic.me/tour-1",
+      "ticketUrl": "https://ninimusic.me/tour-1",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcat6",
+      "buckets": [
+        "japanese-metal"
       ]
     },
     {
@@ -6324,6 +7388,28 @@
       "clickupUrl": "https://app.clickup.com/t/86bbu78jr",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcat7",
+      "name": "Eluveitie + Nini Music + Illumishade @ The Complex — Salt Lake City, UT — Mar 14 2027",
+      "date": "2027-03-14",
+      "venue": "The Complex",
+      "city": "Salt Lake City",
+      "state": "UT",
+      "bands": [
+        "Eluveitie",
+        "Nini Music",
+        "Illumishade"
+      ],
+      "description": "Nini Music with Eluveitie and Illumishade in Salt Lake City. Source: https://www.concertarchives.org/bands/eluveitie",
+      "ticketUrl": "https://www.concertarchives.org/bands/eluveitie",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcat7",
+      "buckets": [
+        "japanese-metal"
       ]
     },
     {
@@ -6854,6 +7940,49 @@
       ]
     },
     {
+      "id": "1k61qurcax3",
+      "name": "SiM @ Megaport Festival 2027 (Pier-2 Art Center) — Kaohsiung, Taiwan — Mar 20-21 2027",
+      "date": "2027-03-20",
+      "venue": "Megaport Festival 2027 (Pier-2 Art Center)",
+      "city": "Kaohsiung",
+      "country": "Taiwan — Mar 20-21 2027",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM are confirmed for Megaport Festival 2027 (大港開唱), Taiwan's flagship rock festival at the Pier-2 Art Center on the Kaohsiung harbourfront, alongside The HU, THE ORAL CIGARETTES, Hump Back and Tempalay. The 2027 edition is sold out. Day split not yet announced. Japanese act…",
+      "ticketUrl": "https://megaportfest.com/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcax3",
+      "buckets": [
+        "japanese-metal",
+        "key-festivals"
+      ]
+    },
+    {
+      "id": "1k61qurcar0",
+      "name": "Destroy Boys + Illuminati Hotties + The Rat Utopia Experiment @ The Beacham — Orlando, FL — Mar 20 2027",
+      "date": "2027-03-20",
+      "venue": "The Beacham",
+      "city": "Orlando",
+      "state": "FL",
+      "bands": [
+        "Destroy Boys",
+        "Illuminati Hotties",
+        "The Rat Utopia Experiment"
+      ],
+      "description": "Sacramento punks Destroy Boys tour behind FOIE GRAS, out March 5 on Epitaph, with Orlando as the only Florida stop. 6 PM. Source: https://destroydestroyboys.com/tour",
+      "ticketUrl": "https://destroydestroyboys.com/tour",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcar0",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "1k61qurc4hy",
       "name": "Wacken Metal Battle USA 2027: Tampa Round 2 @ Brass Mug — Tampa, FL — Mar 20 2027",
       "date": "2027-03-20",
@@ -7236,6 +8365,29 @@
       ]
     },
     {
+      "id": "1k61qurcar1",
+      "name": "Melrose Avenue + Nate Vickers + Bailey Spinn + vämpp @ The Orpheum — Tampa, FL — Mar 25 2027",
+      "date": "2027-03-25",
+      "venue": "The Orpheum",
+      "city": "Tampa",
+      "state": "FL",
+      "bands": [
+        "Melrose Avenue",
+        "Nate Vickers",
+        "Bailey Spinn",
+        "vämpp"
+      ],
+      "description": "Australian metalcore band Melrose Avenue open the Florida leg of The 50 Shades of G'Day Tour in Tampa. 6 PM. Source: https://venunite.com/events/melrose-avenue-28",
+      "ticketUrl": "https://venunite.com/events/melrose-avenue-28",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcar1",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bd7mkp9",
       "name": "L.A.'s Wasted Youth + D.I. + Weedreaper @ Whisky a Go Go — West Hollywood, CA — Mar 25 2027",
       "date": "2027-03-25",
@@ -7375,6 +8527,29 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bd55prr",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcar2",
+      "name": "Melrose Avenue + Nate Vickers + Bailey Spinn + vämpp @ The Albatross — Jacksonville, FL — Mar 26 2027",
+      "date": "2027-03-26",
+      "venue": "The Albatross",
+      "city": "Jacksonville",
+      "state": "FL",
+      "bands": [
+        "Melrose Avenue",
+        "Nate Vickers",
+        "Bailey Spinn",
+        "vämpp"
+      ],
+      "description": "Melrose Avenue play The Albatross between Tampa and West Palm Beach. 6 PM. Source: https://blacksunshinebooking.com/events/",
+      "ticketUrl": "https://blacksunshinebooking.com/events/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcar2",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -7521,6 +8696,26 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bd55pru",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcann",
+      "name": "Blue Öyster Cult @ SeaWorld Orlando (Bayside Stadium) — Orlando, FL — Mar 27 2027",
+      "date": "2027-03-27",
+      "venue": "SeaWorld Orlando (Bayside Stadium)",
+      "city": "Orlando",
+      "state": "FL",
+      "bands": [
+        "Blue Öyster Cult"
+      ],
+      "description": "Blue Öyster Cult play Bayside Stadium on a Saturday during the Seven Seas Food Festival. The show is included with park admission. Source: https://unitedparks.com/media/press-releases/2027-seaworld-concert-series/",
+      "ticketUrl": "https://unitedparks.com/media/press-releases/2027-seaworld-concert-series/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcann",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -7688,6 +8883,29 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bc4ytd2",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurcarc",
+      "name": "Melrose Avenue + Nate Vickers + Bailey Spinn + vämpp @ Come and Take It Live — Austin, TX — Mar 29 2027",
+      "date": "2027-03-29",
+      "venue": "Come and Take It Live",
+      "city": "Austin",
+      "state": "TX",
+      "bands": [
+        "Melrose Avenue",
+        "Nate Vickers",
+        "Bailey Spinn",
+        "vämpp"
+      ],
+      "description": "Melrose Avenue bring The 50 Shades of G'Day Tour to Austin straight after three Florida nights. Source: https://themosh.net/melrose-avenue-2027-50-shades-of-gday-tour/",
+      "ticketUrl": "https://themosh.net/melrose-avenue-2027-50-shades-of-gday-tour/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcarc",
       "buckets": [
         "interesting-elsewhere"
       ]
@@ -8778,6 +9996,27 @@
       ]
     },
     {
+      "id": "1k61qurcanp",
+      "name": "Our Lady Peace + Sponge @ The Ritz Ybor — Tampa, FL — Apr 15 2027",
+      "date": "2027-04-15",
+      "venue": "The Ritz Ybor",
+      "city": "Tampa",
+      "state": "FL",
+      "bands": [
+        "Our Lady Peace",
+        "Sponge"
+      ],
+      "description": "Our Lady Peace play Ybor City the night before their Fort Lauderdale show, with Sponge on the bill. 8 PM. Source: https://www.axs.com/artists/200814/our-lady-peace-tickets",
+      "ticketUrl": "https://www.axs.com/artists/200814/our-lady-peace-tickets",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcanp",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "1k61qurbund",
       "name": "Mike Watt + The Missingmen @ New World Brewery — Tampa, FL — Apr 15 2027",
       "date": "2027-04-15",
@@ -8942,6 +10181,27 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/1k61qurbune",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcarb",
+      "name": "Creed's Summer of '99 & Beyond Cruise 2027 @ PortMiami (Norwegian Joy) — Miami, FL — Apr 17-21 2027",
+      "date": "2027-04-17",
+      "venue": "PortMiami (Norwegian Joy)",
+      "city": "Miami",
+      "country": "FL — Apr 17-21 2027",
+      "bands": [
+        "Creed's Summer of '99",
+        "Beyond Cruise 2027"
+      ],
+      "description": "Creed's fifth festival cruise sails from Miami to Great Stirrup Cay with two Creed pool deck sets, plus Breaking Benjamin, Sevendust, Zach Myers of Shinedown, Hoobastank, Our Lady Peace, Hinder, Fuel, Drowning Pool, Fastball, Sponge, The Flys and Ashes of Billy. Hosted by Eddie…",
+      "ticketUrl": "https://loudwire.com/creed-2027-cruise-lineup-summer-99-beyond/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcarb",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -9382,6 +10642,27 @@
       "buckets": []
     },
     {
+      "id": "1k61qurcarj",
+      "name": "SAKI + Fuki @ PLANT — Sapporo, Japan — Apr 24 2027",
+      "date": "2027-04-24",
+      "venue": "PLANT",
+      "city": "Sapporo",
+      "country": "Japan",
+      "bands": [
+        "SAKI",
+        "Fuki"
+      ],
+      "description": "Opening night of CANTATRIX, SAKI's biggest solo tour yet and her first solo dates in Hokkaido. Fuki of Unlucky Morpheus is guest vocalist. Doors 3 PM, show 3:30 PM. Source: https://youngguitar.jp/news/saki-2027-solo-tour",
+      "ticketUrl": "https://youngguitar.jp/news/saki-2027-solo-tour",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcarj",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "1k61qurbupc",
       "name": "The HU + Apocalyptica + SKÁLD @ Arcada Theatre — St. Charles, IL — Apr 24 2027",
       "date": "2027-04-24",
@@ -9400,6 +10681,27 @@
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/1k61qurbupc",
       "buckets": []
+    },
+    {
+      "id": "1k61qurcark",
+      "name": "SAKI + Fuki @ PLANT — Sapporo, Japan — Apr 25 2027",
+      "date": "2027-04-25",
+      "venue": "PLANT",
+      "city": "Sapporo",
+      "country": "Japan",
+      "bands": [
+        "SAKI",
+        "Fuki"
+      ],
+      "description": "Second Sapporo night of SAKI's CANTATRIX tour, with Fuki of Unlucky Morpheus as guest vocalist. Doors 2 PM, show 2:30 PM. Source: https://youngguitar.jp/news/saki-2027-solo-tour",
+      "ticketUrl": "https://youngguitar.jp/news/saki-2027-solo-tour",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcark",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
     },
     {
       "id": "1k61qurbupd",
@@ -10129,6 +11431,28 @@
       ]
     },
     {
+      "id": "1k61qurcar3",
+      "name": "The Chats + Chain Whip + Gymshorts @ Miami Beach Bandshell — Miami Beach, FL — May 5 2027",
+      "date": "2027-05-05",
+      "venue": "Miami Beach Bandshell",
+      "city": "Miami Beach",
+      "state": "FL",
+      "bands": [
+        "The Chats",
+        "Chain Whip",
+        "Gymshorts"
+      ],
+      "description": "Australian punks The Chats start a five night Florida run by the ocean, touring new album Half Cut. Source: https://consequence.net/2026/11/the-chats-2027-north-american-tour/",
+      "ticketUrl": "https://consequence.net/2026/11/the-chats-2027-north-american-tour/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcar3",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "1k61qurc4hw",
       "name": "Flyleaf @ House of Blues — Lake Buena Vista (Orlando), FL — May 5 2027",
       "date": "2027-05-05",
@@ -10312,6 +11636,26 @@
       ]
     },
     {
+      "id": "1k61qurcar4",
+      "name": "The Chats + Chain Whip + Gymshorts @ The Ranch Concert Hall & Saloon — Fort Myers, FL — May 6 2027",
+      "date": "2027-05-06",
+      "venue": "The Ranch Concert Hall & Saloon",
+      "city": "Fort Myers",
+      "state": "FL",
+      "bands": [
+        "The Chats",
+        "Chain Whip",
+        "Gymshorts"
+      ],
+      "description": "The Chats play Fort Myers on night two of their Florida run. 7 PM. Source: https://consequence.net/2026/11/the-chats-2027-north-american-tour/",
+      "ticketUrl": "https://consequence.net/2026/11/the-chats-2027-north-american-tour/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcar4",
+      "buckets": []
+    },
+    {
       "id": "1k61qurbupq",
       "name": "The HU + Apocalyptica + SKÁLD @ MTELUS — Montreal, QC — May 6 2027",
       "date": "2027-05-06",
@@ -10374,6 +11718,46 @@
       ]
     },
     {
+      "id": "1k61qurcar8",
+      "name": "Powerman 5000 @ The Ranch Concert Hall & Saloon — Fort Myers, FL — May 7 2027",
+      "date": "2027-05-07",
+      "venue": "The Ranch Concert Hall & Saloon",
+      "city": "Fort Myers",
+      "state": "FL",
+      "bands": [
+        "Powerman 5000"
+      ],
+      "description": "Powerman 5000 play Fort Myers during Welcome to Rockville week. Source: https://www.axs.com/events/1722587/powerman-500-tickets",
+      "ticketUrl": "https://www.axs.com/events/1722587/powerman-500-tickets",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcar8",
+      "buckets": []
+    },
+    {
+      "id": "1k61qurcar5",
+      "name": "The Chats + Chain Whip + Gymshorts @ Jannus Live — St. Petersburg, FL — May 7 2027",
+      "date": "2027-05-07",
+      "venue": "Jannus Live",
+      "city": "St. Petersburg",
+      "state": "FL",
+      "bands": [
+        "The Chats",
+        "Chain Whip",
+        "Gymshorts"
+      ],
+      "description": "The Chats bring the Florida run to Jannus Live. Doors 7 PM. Source: https://consequence.net/2026/11/the-chats-2027-north-american-tour/",
+      "ticketUrl": "https://consequence.net/2026/11/the-chats-2027-north-american-tour/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcar5",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "1k61qurc79t",
       "name": "JILUKA @ The Wall Live House — Taipei, Taiwan — May 7 2027",
       "date": "2027-05-07",
@@ -10432,6 +11816,47 @@
       "clickupUrl": "https://app.clickup.com/t/1k61qurc56b",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcarm",
+      "name": "SAKI + Maki Oyama @ ell.FITS ALL — Nagoya, Japan — May 8 2027",
+      "date": "2027-05-08",
+      "venue": "ell.FITS ALL",
+      "city": "Nagoya",
+      "country": "Japan",
+      "bands": [
+        "SAKI",
+        "Maki Oyama"
+      ],
+      "description": "SAKI's CANTATRIX tour reaches Nagoya with Maki Oyama as guest vocalist. Doors 3 PM, show 3:30 PM. Source: https://youngguitar.jp/news/saki-2027-solo-tour",
+      "ticketUrl": "https://youngguitar.jp/news/saki-2027-solo-tour",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcarm",
+      "buckets": []
+    },
+    {
+      "id": "1k61qurcar6",
+      "name": "The Chats + Chain Whip + Gymshorts @ Cafe DaVinci — DeLand, FL — May 8 2027",
+      "date": "2027-05-08",
+      "venue": "Cafe DaVinci",
+      "city": "DeLand",
+      "state": "FL",
+      "bands": [
+        "The Chats",
+        "Chain Whip",
+        "Gymshorts"
+      ],
+      "description": "The Chats play DeLand on night four of their Florida run. Source: https://consequence.net/2026/11/the-chats-2027-north-american-tour/",
+      "ticketUrl": "https://consequence.net/2026/11/the-chats-2027-north-american-tour/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcar6",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -10536,6 +11961,26 @@
       "buckets": [
         "florida-metal-scene"
       ]
+    },
+    {
+      "id": "1k61qurcar7",
+      "name": "The Chats + Chain Whip + Gymshorts @ Colonial Oak Music Park — St. Augustine, FL — May 9 2027",
+      "date": "2027-05-09",
+      "venue": "Colonial Oak Music Park",
+      "city": "St. Augustine",
+      "state": "FL",
+      "bands": [
+        "The Chats",
+        "Chain Whip",
+        "Gymshorts"
+      ],
+      "description": "The Chats finish five straight nights in Florida outdoors in St. Augustine. Source: https://consequence.net/2026/11/the-chats-2027-north-american-tour/",
+      "ticketUrl": "https://consequence.net/2026/11/the-chats-2027-north-american-tour/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcar7",
+      "buckets": []
     },
     {
       "id": "1k61qurc79u",
@@ -11300,6 +12745,25 @@
       ]
     },
     {
+      "id": "1k61qurcarn",
+      "name": "SAKI + Maki Oyama @ Rockateria — Sendai, Japan — May 22 2027",
+      "date": "2027-05-22",
+      "venue": "Rockateria",
+      "city": "Sendai",
+      "country": "Japan",
+      "bands": [
+        "SAKI",
+        "Maki Oyama"
+      ],
+      "description": "SAKI's CANTATRIX tour plays Sendai with Maki Oyama as guest vocalist. Doors 3 PM, show 3:30 PM. Source: https://youngguitar.jp/news/saki-2027-solo-tour",
+      "ticketUrl": "https://youngguitar.jp/news/saki-2027-solo-tour",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcarn",
+      "buckets": []
+    },
+    {
       "id": "1k61qurbunx",
       "name": "Judas Priest + In This Moment @ Vibrant Arena — Moline, IL — May 23 2027",
       "date": "2027-05-23",
@@ -11575,6 +13039,25 @@
       ]
     },
     {
+      "id": "1k61qurcarp",
+      "name": "SAKI + Maki Oyama @ LIVEHOUSE OP's — Fukuoka, Japan — Jun 5 2027",
+      "date": "2027-06-05",
+      "venue": "LIVEHOUSE OP's",
+      "city": "Fukuoka",
+      "country": "Japan",
+      "bands": [
+        "SAKI",
+        "Maki Oyama"
+      ],
+      "description": "SAKI's CANTATRIX tour plays Fukuoka with Maki Oyama as guest vocalist. Source: https://youngguitar.jp/news/saki-2027-solo-tour",
+      "ticketUrl": "https://youngguitar.jp/news/saki-2027-solo-tour",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcarp",
+      "buckets": []
+    },
+    {
       "id": "1k61qurc4j5",
       "name": "Otep @ Whisky a Go Go — West Hollywood, CA — Jun 6 2027",
       "date": "2027-06-06",
@@ -11811,6 +13294,25 @@
       "buckets": [
         "key-festivals"
       ]
+    },
+    {
+      "id": "1k61qurcarq",
+      "name": "SAKI + Fuki @ OSAKA MUSE — Osaka, Japan — Jun 12 2027",
+      "date": "2027-06-12",
+      "venue": "OSAKA MUSE",
+      "city": "Osaka",
+      "country": "Japan",
+      "bands": [
+        "SAKI",
+        "Fuki"
+      ],
+      "description": "SAKI's CANTATRIX tour plays Osaka with Fuki of Unlucky Morpheus as guest vocalist. Doors 3 PM, show 3:30 PM. Source: https://youngguitar.jp/news/saki-2027-solo-tour",
+      "ticketUrl": "https://youngguitar.jp/news/saki-2027-solo-tour",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcarq",
+      "buckets": []
     },
     {
       "id": "86bcrmhk0",
@@ -12051,6 +13553,27 @@
       "buckets": []
     },
     {
+      "id": "1k61qurcarr",
+      "name": "SAKI + Fuki @ Shinjuku ReNY — Tokyo, Japan — Jun 19 2027",
+      "date": "2027-06-19",
+      "venue": "Shinjuku ReNY",
+      "city": "Tokyo",
+      "country": "Japan",
+      "bands": [
+        "SAKI",
+        "Fuki"
+      ],
+      "description": "Tour final of SAKI's CANTATRIX run, with Fuki of Unlucky Morpheus as guest vocalist. Doors 3 PM, show 3:45 PM. Source: https://youngguitar.jp/news/saki-2027-solo-tour",
+      "ticketUrl": "https://youngguitar.jp/news/saki-2027-solo-tour",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcarr",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "1k61qurc4j1",
       "name": "Wacken Metal Battle USA 2027: National Final at Tampa Metal Meeting @ Brass Mug — Tampa, FL — Jun 19 2027",
       "date": "2027-06-19",
@@ -12102,6 +13625,46 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bd9jrwe",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurcax5",
+      "name": "Arch Enemy @ Nummirock — Nummijärvi (Kauhajoki), Finland — Jun 23-26 2027",
+      "date": "2027-06-23",
+      "venue": "Nummirock",
+      "city": "Nummijärvi (Kauhajoki)",
+      "country": "Finland — Jun 23-26 2027",
+      "bands": [
+        "Arch Enemy"
+      ],
+      "description": "Arch Enemy, now fronted by Lauren Hart, headline Friday at Finland's Nummirock, their first Nummirock appearance in more than a decade. Kreator headline Thursday and Amon Amarth close Saturday.",
+      "ticketUrl": "https://www.nummirock.fi/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcax5",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurcax4",
+      "name": "Kreator @ Nummirock — Nummijärvi (Kauhajoki), Finland — Jun 23-26 2027",
+      "date": "2027-06-23",
+      "venue": "Nummirock",
+      "city": "Nummijärvi (Kauhajoki)",
+      "country": "Finland — Jun 23-26 2027",
+      "bands": [
+        "Kreator"
+      ],
+      "description": "Kreator headline Thursday at Nummirock, the world's oldest continuously running metal festival, their only Finnish show of summer 2027 and their first Nummirock in 21 years. Arch Enemy headline Friday and Amon Amarth close Saturday. Part of the Summer Krushers 2027 European run.",
+      "ticketUrl": "https://www.nummirock.fi/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcax4",
       "buckets": [
         "interesting-elsewhere"
       ]
@@ -12660,6 +14223,66 @@
       "clickupUrl": "https://app.clickup.com/t/86bcb0z99",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcart",
+      "name": "Gacharic Spin @ ESAKA MUSE — Osaka, Japan — Oct 16 2027",
+      "date": "2027-10-16",
+      "venue": "ESAKA MUSE",
+      "city": "Osaka",
+      "country": "Japan",
+      "bands": [
+        "Gacharic Spin"
+      ],
+      "description": "First of three autumn 2027 dates announced by Gacharic Spin. Details to follow. Source: https://www.gacharicspin.com/live.html",
+      "ticketUrl": "https://www.gacharicspin.com/live.html",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcart",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcaru",
+      "name": "Gacharic Spin @ Electric Lady Land — Nagoya, Japan — Oct 17 2027",
+      "date": "2027-10-17",
+      "venue": "Electric Lady Land",
+      "city": "Nagoya",
+      "country": "Japan",
+      "bands": [
+        "Gacharic Spin"
+      ],
+      "description": "Gacharic Spin play Nagoya on the second of three autumn 2027 dates. Details to follow. Source: https://www.gacharicspin.com/live.html",
+      "ticketUrl": "https://www.gacharicspin.com/live.html",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcaru",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcarv",
+      "name": "Gacharic Spin @ EX THEATER ROPPONGI — Tokyo, Japan — Oct 24 2027",
+      "date": "2027-10-24",
+      "venue": "EX THEATER ROPPONGI",
+      "city": "Tokyo",
+      "country": "Japan",
+      "bands": [
+        "Gacharic Spin"
+      ],
+      "description": "Gacharic Spin return to EX THEATER for the last of three autumn 2027 dates. Details to follow. Source: https://www.gacharicspin.com/live.html",
+      "ticketUrl": "https://www.gacharicspin.com/live.html",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcarv",
+      "buckets": [
+        "japanese-metal"
       ]
     }
   ]
