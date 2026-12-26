@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T13:20:00.000Z",
+  "generatedAt": "2026-12-26T13:20:00.000Z",
   "labels": [
     {
       "id": "napalm",
@@ -95,6 +95,11 @@
     {
       "id": "bar",
       "name": "BAR"
+    },
+    {
+      "id": "victor",
+      "name": "Victor Entertainment",
+      "url": "https://www.jvcmusic.co.jp"
     }
   ],
   "entries": [
@@ -806,6 +811,15 @@
       "headline": "Kobe three-piece rock band releases its first full album, Tenka Ippin, with twelve tracks led by the single \"orion.\"",
       "type": "Album",
       "releaseDate": "2027-02-10"
+    },
+    {
+      "kind": "pick",
+      "date": "2027-02-03",
+      "label": "victor",
+      "artist": "LOVEBITES",
+      "headline": "Tokyo metal band's sold out first Nippon Budokan headline show arrives on Blu-ray, DVD and CD as Promised Land: Live at Budokan 2026.",
+      "type": "Album",
+      "releaseDate": "2027-02-03"
     }
   ]
 }
