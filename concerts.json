@@ -1,131 +1,6 @@
 {
-  "generatedAt": "2026-12-26T07:01:23.707Z",
+  "generatedAt": "2026-12-27T07:01:24.111Z",
   "entries": [
-    {
-      "id": "1k61qurc560",
-      "name": "Jaguardini + Orange Blackheart @ Churchill's Pub — Miami, FL — Dec 26 2026",
-      "date": "2026-12-26",
-      "venue": "Churchill's Pub",
-      "city": "Miami",
-      "state": "FL",
-      "bands": [
-        "Jaguardini",
-        "Orange Blackheart"
-      ],
-      "description": "Krampus Revenge 2, a post Christmas goth night in Little Haiti. Jaguardini builds darkwave out of vintage video game sounds, vocoder and guitar, and Orange Blackheart brings post punk and dark rockabilly, with DJ sets through the night. 9 PM, 18 and over, $10 at the door.…",
-      "ticketUrl": "https://shotgun.live/en/events/krampus-revenge-2",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/1k61qurc560",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bbz59r0",
-      "name": "HAGANE @ Kanazawa EIGHT HALL — Kanazawa, Japan — Dec 26 2026",
-      "date": "2026-12-26",
-      "venue": "Kanazawa EIGHT HALL",
-      "city": "Kanazawa",
-      "country": "Japan",
-      "bands": [
-        "HAGANE"
-      ],
-      "description": "HAGANE New Album Release Tour「Through the Night」",
-      "ticketUrl": "https://gekirock.com/news/2026/08/hagane_through_the_night_release.php",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bbz59r0",
-      "buckets": [
-        "japanese-metal"
-      ]
-    },
-    {
-      "id": "86bbwe8tg",
-      "name": "Gacharic Spin @ Electric Lady Land — Nagoya, Japan — Dec 26 2026",
-      "date": "2026-12-26",
-      "venue": "Electric Lady Land",
-      "city": "Nagoya",
-      "country": "Japan",
-      "bands": [
-        "Gacharic Spin"
-      ],
-      "description": "Gacharic Spin close out the year with a Nagoya/Osaka weekend — Electric Lady Land first, Umeda Banana Hall the next night.",
-      "ticketUrl": "https://concerts.hypebot.com/artist/g/1770014-gacharic-spin",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bbwe8tg",
-      "buckets": [
-        "japanese-metal"
-      ]
-    },
-    {
-      "id": "1k61qurbx42",
-      "name": "Made of Metal (Judas Priest Painkiller Tribute) + Eternal Steel + Faethom + Shadow Reborn @ Culture Room — Fort Lauderdale, FL — Dec 26 2026",
-      "date": "2026-12-26",
-      "venue": "Culture Room",
-      "city": "Fort Lauderdale",
-      "state": "FL",
-      "bands": [
-        "Made of Metal (Judas Priest Painkiller Tribute)",
-        "Eternal Steel",
-        "Faethom",
-        "Shadow Reborn"
-      ],
-      "description": "Metal. Source: https://www.ticketmaster.com/event/0D006570FA05B3D2 — added via South Florida venue sweep.",
-      "ticketUrl": "https://www.ticketmaster.com/event/0D006570FA05B3D2",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/1k61qurbx42",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "1k61qura1b1",
-      "name": "Czargard + Achroite + Iron Buddha @ Tenth Level Tavern — Oakland Park, FL — Dec 26 2026",
-      "date": "2026-12-26",
-      "venue": "Tenth Level Tavern",
-      "city": "Oakland Park",
-      "state": "FL",
-      "bands": [
-        "Czargard",
-        "Achroite",
-        "Iron Buddha"
-      ],
-      "description": "Czargard celebrate a new single with a hometown release show, with South Florida's Achroite and Iron Buddha rounding out a night of original metal in Oakland Park. Free entry with purchase of one drink.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/1k61qura1b1",
-      "buckets": [
-        "interesting-elsewhere"
-      ]
-    },
-    {
-      "id": "86bd43q1q",
-      "name": "A Very Metal Christmas @ Culture Room — Fort Lauderdale, FL — Dec 26 2026",
-      "date": "2026-12-26",
-      "venue": "Culture Room",
-      "city": "Fort Lauderdale",
-      "state": "FL",
-      "bands": [
-        "A Very Metal Christmas"
-      ],
-      "description": "A Very Metal Christmas at Culture Room.",
-      "ticketUrl": "https://www.cultureroom.net/",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd43q1q",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
     {
       "id": "86bbwe8tn",
       "name": "Gacharic Spin @ Umeda Banana Hall — Osaka, Japan — Dec 27 2026",
@@ -340,6 +215,29 @@
       "buckets": []
     },
     {
+      "id": "1k61qurcbdw",
+      "name": "Southwest Florida New Year's Rockin Eve: Godsmack + Nelly + Lil Jon + Randy Houser @ Charlotte County Fairgrounds — Port Charlotte, FL — Dec 31 2026",
+      "date": "2026-12-31",
+      "venue": "Charlotte County Fairgrounds",
+      "city": "Port Charlotte",
+      "state": "FL",
+      "bands": [
+        "Southwest Florida New Year's Rockin Eve: Godsmack",
+        "Nelly",
+        "Lil Jon",
+        "Randy Houser"
+      ],
+      "description": "Godsmack ring in 2027 at the fairgrounds in Port Charlotte, on a two stage New Year's Eve bill with Nelly, Lil Jon and Randy Houser. 2 PM. Source: https://www.godsmack.com/latest-news/2026/11/3/5fwchogghjtehq5vs5ajblbeb4ei3s",
+      "ticketUrl": "https://www.godsmack.com/latest-news/2026/11/3/5fwchogghjtehq5vs5ajblbeb4ei3s",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcbdw",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "1k61qurcaqj",
       "name": "Josey Scott + 12 Stones + Love The Hate @ Club LA — Destin, FL — Dec 31 2026",
       "date": "2026-12-31",
@@ -402,6 +300,22 @@
       "buckets": [
         "florida-metal-scene"
       ]
+    },
+    {
+      "id": "1k61qurcbq4",
+      "name": "X uploads: every past episode with Japanese subtitles (41 episodes, Jan 2 to Apr 6)",
+      "date": "2027-01-02",
+      "city": "Japanese subtitles (41 episodes",
+      "country": "Jan 2 to Apr 6)",
+      "bands": [
+        "X uploads: every past episode"
+      ],
+      "description": "Tokyo trip interviews are already on X. Queue for the rest, 7 AM ET: other Asian interviews Tue and Sat plus other episodes Thu through January, then Tue, Thu, Sat from February. Full list on War Room card x-uploads-japanese-subtitles.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcbq4",
+      "buckets": []
     },
     {
       "id": "86bd7mknc",
@@ -4086,6 +4000,28 @@
       ]
     },
     {
+      "id": "1k61qurcbdx",
+      "name": "I Set My Friends On Fire + No One Road + Duellona @ The Orpheum — Tampa, FL — Feb 12 2027",
+      "date": "2027-02-12",
+      "venue": "The Orpheum",
+      "city": "Tampa",
+      "state": "FL",
+      "bands": [
+        "I Set My Friends On Fire",
+        "No One Road",
+        "Duellona"
+      ],
+      "description": "I Set My Friends On Fire headline The Orpheum with No One Road and Duellona, three weeks before their Florida dates with From First To Last. 7 PM, all ages. Source: https://www.eventbrite.com/e/i-set-my-friends-on-fire-tickets-2005945581232",
+      "ticketUrl": "https://www.eventbrite.com/e/i-set-my-friends-on-fire-tickets-2005945581232",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcbdx",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "1k61qurcaqt",
       "name": "April Wine @ The Plaza Live — Orlando, FL — Feb 12 2027",
       "date": "2027-02-12",
@@ -5988,6 +5924,26 @@
       ]
     },
     {
+      "id": "1k61qurcbdy",
+      "name": "Skillet @ SeaWorld Orlando (Bayside Stadium) — Orlando, FL — Feb 28 2027",
+      "date": "2027-02-28",
+      "venue": "SeaWorld Orlando (Bayside Stadium)",
+      "city": "Orlando",
+      "state": "FL",
+      "bands": [
+        "Skillet"
+      ],
+      "description": "Skillet play a full length set at Bayside Stadium during the Seven Seas Food Festival, included with park admission. Source: https://unitedparks.com/media/press-releases/2027-seaworld-concert-series/",
+      "ticketUrl": "https://unitedparks.com/media/press-releases/2027-seaworld-concert-series/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcbdy",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "1k61qurcat3",
       "name": "Eluveitie + Nini Music + Illumishade @ Hawthorne Theatre — Portland, OR — Feb 28 2027",
       "date": "2027-02-28",
@@ -6663,6 +6619,26 @@
       ]
     },
     {
+      "id": "1k61qurcbe2",
+      "name": "JUPITER @ Kranhalle — Munich, Germany — Mar 9 2027",
+      "date": "2027-03-09",
+      "venue": "Kranhalle",
+      "city": "Munich",
+      "country": "Germany",
+      "bands": [
+        "JUPITER"
+      ],
+      "description": "Japanese symphonic metal band JUPITER open their short European run behind The Pantheon, their first album in seven years. 7 PM. Source: https://x.com/Jupiter_jp/status/2078434617569194320",
+      "ticketUrl": "https://x.com/Jupiter_jp/status/2078434617569194320",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcbe2",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "1k61qurc7a5",
       "name": "Public Image Ltd + Plague Vendor @ The Ranch Concert Hall & Saloon — Fort Myers, FL — Mar 9 2027",
       "date": "2027-03-09",
@@ -6807,6 +6783,26 @@
       "clickupUrl": "https://app.clickup.com/t/86bc4yu47",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcbe3",
+      "name": "JUPITER @ Musigburg — Aarburg, Switzerland — Mar 11 2027",
+      "date": "2027-03-11",
+      "venue": "Musigburg",
+      "city": "Aarburg",
+      "country": "Switzerland",
+      "bands": [
+        "JUPITER"
+      ],
+      "description": "JUPITER bring The Pantheon tour to Switzerland, two nights after Munich. 7 PM. Source: https://x.com/Jupiter_jp/status/2078434617569194320",
+      "ticketUrl": "https://x.com/Jupiter_jp/status/2078434617569194320",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcbe3",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -7155,6 +7151,24 @@
       "buckets": [
         "florida-metal-scene"
       ]
+    },
+    {
+      "id": "1k61qurcbe4",
+      "name": "JUPITER @ Badaboum — Paris, France — Mar 13 2027",
+      "date": "2027-03-13",
+      "venue": "Badaboum",
+      "city": "Paris",
+      "country": "France",
+      "bands": [
+        "JUPITER"
+      ],
+      "description": "JUPITER close the March leg of The Pantheon tour in Paris, four weeks before Epic Fest in Denmark. 7 PM. Source: https://x.com/Jupiter_jp/status/2078434617569194320",
+      "ticketUrl": "https://x.com/Jupiter_jp/status/2078434617569194320",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcbe4",
+      "buckets": []
     },
     {
       "id": "1k61qurcat6",
@@ -9957,6 +9971,26 @@
       ]
     },
     {
+      "id": "1k61qurcbe5",
+      "name": "Risky Melody @ The Underworld — London, UK — Apr 14 2027",
+      "date": "2027-04-14",
+      "venue": "The Underworld",
+      "city": "London",
+      "state": "UK",
+      "bands": [
+        "Risky Melody"
+      ],
+      "description": "All female Japanese melodic metal band Risky Melody play their first UK show, in Camden, on their second European tour. 6 PM doors. Source: https://risky-melody.com/new/europeantour2027",
+      "ticketUrl": "https://risky-melody.com/new/europeantour2027",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcbe5",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "1k61qurbup5",
       "name": "The HU + Apocalyptica + SKÁLD @ Vogue Theatre — Vancouver, BC — Apr 14 2027",
       "date": "2027-04-14",
@@ -10079,6 +10113,26 @@
       ]
     },
     {
+      "id": "1k61qurcbe6",
+      "name": "Risky Melody @ Kulturzentrum Faust — Hannover, Germany — Apr 16 2027",
+      "date": "2027-04-16",
+      "venue": "Kulturzentrum Faust",
+      "city": "Hannover",
+      "country": "Germany",
+      "bands": [
+        "Risky Melody"
+      ],
+      "description": "Risky Melody bring their second European tour to Hannover. Source: https://risky-melody.com/new/europeantour2027",
+      "ticketUrl": "https://risky-melody.com/new/europeantour2027",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcbe6",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "1k61qurbxkt",
       "name": "Starset + Set It Off + Anberlin + Zero 9:36 @ Hard Rock Live — Orlando, FL — Apr 16 2027",
       "date": "2027-04-16",
@@ -10181,6 +10235,46 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/1k61qurbune",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcbe7",
+      "name": "Risky Melody @ Wild at Heart — Berlin, Germany — Apr 17 2027",
+      "date": "2027-04-17",
+      "venue": "Wild at Heart",
+      "city": "Berlin",
+      "country": "Germany",
+      "bands": [
+        "Risky Melody"
+      ],
+      "description": "Risky Melody play Berlin on their second European tour. Source: https://risky-melody.com/new/europeantour2027",
+      "ticketUrl": "https://risky-melody.com/new/europeantour2027",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcbe7",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurcbdz",
+      "name": "Skillet @ Busch Gardens Tampa Bay — Tampa, FL — Apr 17 2027",
+      "date": "2027-04-17",
+      "venue": "Busch Gardens Tampa Bay",
+      "city": "Tampa",
+      "state": "FL",
+      "bands": [
+        "Skillet"
+      ],
+      "description": "Skillet return to Florida for the Food, Wine & Music Festival at Busch Gardens Tampa Bay, included with park admission. Source: https://unitedparks.com/media/press-releases/2027-busch-gardens-concert-series/",
+      "ticketUrl": "https://unitedparks.com/media/press-releases/2027-busch-gardens-concert-series/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcbdz",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -10370,6 +10464,24 @@
       "buckets": []
     },
     {
+      "id": "1k61qurcbe8",
+      "name": "Risky Melody @ Café V lese — Prague, Czech Republic — Apr 19 2027",
+      "date": "2027-04-19",
+      "venue": "Café V lese",
+      "city": "Prague",
+      "country": "Czech Republic",
+      "bands": [
+        "Risky Melody"
+      ],
+      "description": "Risky Melody make their Prague debut. Source: https://risky-melody.com/new/europeantour2027",
+      "ticketUrl": "https://risky-melody.com/new/europeantour2027",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcbe8",
+      "buckets": []
+    },
+    {
       "id": "1k61qurc252",
       "name": "Korpiklaani + Trollfest + Nine Treasures @ Come and Take It Live — Austin, TX — Apr 19 2027",
       "date": "2027-04-19",
@@ -10459,6 +10571,24 @@
       ]
     },
     {
+      "id": "1k61qurcbe9",
+      "name": "Risky Melody @ Analog Music Hall — Budapest, Hungary — Apr 21 2027",
+      "date": "2027-04-21",
+      "venue": "Analog Music Hall",
+      "city": "Budapest",
+      "country": "Hungary",
+      "bands": [
+        "Risky Melody"
+      ],
+      "description": "Risky Melody make their Budapest debut. Source: https://risky-melody.com/new/europeantour2027",
+      "ticketUrl": "https://risky-melody.com/new/europeantour2027",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcbe9",
+      "buckets": []
+    },
+    {
       "id": "1k61qurby21",
       "name": "Four Year Strong @ House of Blues — Lake Buena Vista (Orlando), FL — Apr 21 2027",
       "date": "2027-04-21",
@@ -10541,6 +10671,24 @@
       ]
     },
     {
+      "id": "1k61qurcbea",
+      "name": "Risky Melody @ Explosiv — Graz, Austria — Apr 22 2027",
+      "date": "2027-04-22",
+      "venue": "Explosiv",
+      "city": "Graz",
+      "country": "Austria",
+      "bands": [
+        "Risky Melody"
+      ],
+      "description": "Risky Melody bring their second European tour to Graz. Source: https://risky-melody.com/new/europeantour2027",
+      "ticketUrl": "https://risky-melody.com/new/europeantour2027",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcbea",
+      "buckets": []
+    },
+    {
       "id": "1k61qurc249",
       "name": "The Damned + Glen Matlock & the Maestros @ Jannus Live — St. Petersburg, FL — Apr 22 2027",
       "date": "2027-04-22",
@@ -10600,6 +10748,26 @@
       ]
     },
     {
+      "id": "1k61qurcbeb",
+      "name": "Risky Melody @ Zauberberg — Passau, Germany — Apr 23 2027",
+      "date": "2027-04-23",
+      "venue": "Zauberberg",
+      "city": "Passau",
+      "country": "Germany",
+      "bands": [
+        "Risky Melody"
+      ],
+      "description": "Risky Melody play Passau, the night after Graz. Source: https://risky-melody.com/new/europeantour2027",
+      "ticketUrl": "https://risky-melody.com/new/europeantour2027",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcbeb",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "1k61qurc24a",
       "name": "The Damned + Glen Matlock & the Maestros @ Revolution Live — Fort Lauderdale, FL — Apr 23 2027",
       "date": "2027-04-23",
@@ -10642,6 +10810,28 @@
       "buckets": []
     },
     {
+      "id": "1k61qurcbe0",
+      "name": "Warrant + Great White + White Lion @ Busch Gardens Tampa Bay — Tampa, FL — Apr 24 2027",
+      "date": "2027-04-24",
+      "venue": "Busch Gardens Tampa Bay",
+      "city": "Tampa",
+      "state": "FL",
+      "bands": [
+        "Warrant",
+        "Great White",
+        "White Lion"
+      ],
+      "description": "Three Sunset Strip era names on one bill at the Food, Wine & Music Festival, included with park admission. Source: https://unitedparks.com/media/press-releases/2027-busch-gardens-concert-series/",
+      "ticketUrl": "https://unitedparks.com/media/press-releases/2027-busch-gardens-concert-series/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcbe0",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "1k61qurcarj",
       "name": "SAKI + Fuki @ PLANT — Sapporo, Japan — Apr 24 2027",
       "date": "2027-04-24",
@@ -10681,6 +10871,26 @@
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/1k61qurbupc",
       "buckets": []
+    },
+    {
+      "id": "1k61qurcbec",
+      "name": "Risky Melody @ Station Live Club — Milan, Italy — Apr 25 2027",
+      "date": "2027-04-25",
+      "venue": "Station Live Club",
+      "city": "Milan",
+      "country": "Italy",
+      "bands": [
+        "Risky Melody"
+      ],
+      "description": "Risky Melody take their second European tour to Milan. Source: https://risky-melody.com/new/europeantour2027",
+      "ticketUrl": "https://risky-melody.com/new/europeantour2027",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcbec",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
     },
     {
       "id": "1k61qurcark",
@@ -10761,6 +10971,26 @@
       "clickupUrl": "https://app.clickup.com/t/1k61qurc246",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcbed",
+      "name": "Risky Melody @ Das Rind — Rüsselsheim (Frankfurt), Germany — Apr 27 2027",
+      "date": "2027-04-27",
+      "venue": "Das Rind",
+      "city": "Rüsselsheim (Frankfurt)",
+      "country": "Germany",
+      "bands": [
+        "Risky Melody"
+      ],
+      "description": "Final night of Risky Melody's second European tour, just outside Frankfurt. Source: https://risky-melody.com/new/europeantour2027",
+      "ticketUrl": "https://risky-melody.com/new/europeantour2027",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcbed",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -11307,6 +11537,26 @@
       "clickupUrl": "https://app.clickup.com/t/1k61qurb57k",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcbdv",
+      "name": "Flyleaf @ House of Blues — Lake Buena Vista (Orlando), FL — May 4 2027",
+      "date": "2027-05-04",
+      "venue": "House of Blues",
+      "city": "Lake Buena Vista (Orlando)",
+      "state": "FL",
+      "bands": [
+        "Flyleaf"
+      ],
+      "description": "Flyleaf with Lacey Sturm add a first Orlando night ahead of the May 5 date already on the board, part of the final US leg of their 20th anniversary tour. Source: https://www.flyleafmusic.com/",
+      "ticketUrl": "https://www.flyleafmusic.com/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcbdv",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -12762,6 +13012,26 @@
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/1k61qurcarn",
       "buckets": []
+    },
+    {
+      "id": "1k61qurcbe1",
+      "name": "Flyleaf @ Busch Gardens Tampa Bay — Tampa, FL — May 23 2027",
+      "date": "2027-05-23",
+      "venue": "Busch Gardens Tampa Bay",
+      "city": "Tampa",
+      "state": "FL",
+      "bands": [
+        "Flyleaf"
+      ],
+      "description": "Flyleaf close out the Food, Wine & Music Festival at Busch Gardens Tampa Bay, included with park admission. Source: https://unitedparks.com/media/press-releases/2027-busch-gardens-concert-series/",
+      "ticketUrl": "https://unitedparks.com/media/press-releases/2027-busch-gardens-concert-series/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcbe1",
+      "buckets": [
+        "florida-metal-scene"
+      ]
     },
     {
       "id": "1k61qurbunx",
