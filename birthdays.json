@@ -1,17 +1,6 @@
 {
-  "generatedAt": "2026-12-27T07:01:24.111Z",
+  "generatedAt": "2026-12-28T07:01:27.702Z",
   "entries": [
-    {
-      "id": "86bard4v8",
-      "name": "Matsuri Birthday HANABIE.",
-      "person": "Matsuri",
-      "affiliation": "HANABIE.",
-      "rawDate": "2026-12-27",
-      "month": 12,
-      "day": 27,
-      "description": "RECURRING ANNUAL — December 27\n\nBand & role: HANABIE. — guitar, clean vocals, songwriter (original member)\nCountry of origin: Japan (Tokyo)\nBorn: December 27, 1999\nSource: Jpop Wiki, Kpop Profiles",
-      "clickupUrl": "https://app.clickup.com/t/86bard4v8"
-    },
     {
       "id": "86baazewc",
       "name": "Haruna Birthday Lovebites",
@@ -594,6 +583,17 @@
       "day": 26,
       "description": "RECURRING ANNUAL — December 26\n\nBand & role: HANABIE. — bass\nCountry of origin: Japan (Tokyo)\nBorn: December 26, 1999\nSource: Kpop Profiles, HANABIE. Wikipedia",
       "clickupUrl": "https://app.clickup.com/t/86bard4vd"
+    },
+    {
+      "id": "86bard4v8",
+      "name": "Matsuri Birthday HANABIE.",
+      "person": "Matsuri",
+      "affiliation": "HANABIE.",
+      "rawDate": "2026-12-27",
+      "month": 12,
+      "day": 27,
+      "description": "RECURRING ANNUAL — December 27\n\nBand & role: HANABIE. — guitar, clean vocals, songwriter (original member)\nCountry of origin: Japan (Tokyo)\nBorn: December 27, 1999\nSource: Jpop Wiki, Kpop Profiles",
+      "clickupUrl": "https://app.clickup.com/t/86bard4v8"
     },
     {
       "id": "86bba6j59",
