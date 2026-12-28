@@ -1,46 +1,6 @@
 {
-  "generatedAt": "2026-12-27T07:01:24.111Z",
+  "generatedAt": "2026-12-28T07:01:27.702Z",
   "entries": [
-    {
-      "id": "86bbwe8tn",
-      "name": "Gacharic Spin @ Umeda Banana Hall — Osaka, Japan — Dec 27 2026",
-      "date": "2026-12-27",
-      "venue": "Umeda Banana Hall",
-      "city": "Osaka",
-      "country": "Japan",
-      "bands": [
-        "Gacharic Spin"
-      ],
-      "description": "Year-end Osaka show at Umeda Banana Hall, night two of Gacharic Spin's December Kansai/Chubu weekend.",
-      "ticketUrl": "https://concerts.hypebot.com/artist/g/1770014-gacharic-spin",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bbwe8tn",
-      "buckets": [
-        "japanese-metal"
-      ]
-    },
-    {
-      "id": "86bd5hkqn",
-      "name": "Lynch Mob + Rev It Up + Fire N Ice @ Whisky a Go Go — West Hollywood, CA — Dec 27 2026",
-      "date": "2026-12-27",
-      "venue": "Whisky a Go Go",
-      "city": "West Hollywood",
-      "state": "CA",
-      "bands": [
-        "Lynch Mob",
-        "Rev It Up",
-        "Fire N Ice"
-      ],
-      "description": "George Lynch's Lynch Mob with Rev It Up, Fire 'N Ice, Out-Law and Rock City Tribe. Doors 6 PM.",
-      "ticketUrl": "https://www.whiskyagogo.com/calendar/",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd5hkqn",
-      "buckets": []
-    },
     {
       "id": "86bd79g6a",
       "name": "Sevendust @ The Ranch Concert Hall & Saloon — Fort Myers, FL — Dec 28 2026",
@@ -57,6 +17,20 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bd79g6a",
+      "buckets": []
+    },
+    {
+      "id": "1k61qurcca0",
+      "name": "Weekly LinkedIn newsletters: Street Economics® and The Music Cities™",
+      "date": "2026-12-28",
+      "bands": [
+        "Weekly LinkedIn newsletters: Street Economics® and The Music Cities™"
+      ],
+      "description": "One issue of each newsletter per week on Kevin's personal LinkedIn. Claude writes both every Saturday at 10:23 AM ET (scheduled task trig_01DqX5421SPEx2nMJs1qgaVn) and replaces the War Room card \"LinkedIn newsletters: this week's issues\"; Kevin pastes and publishes.",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcca0",
       "buckets": []
     },
     {
@@ -97,6 +71,20 @@
       "buckets": [
         "florida-metal-scene"
       ]
+    },
+    {
+      "id": "1k61qurcc6a",
+      "name": "George Lynch interview ask (A Night of Dokken, Boca Raton Jan 2)",
+      "date": "2026-12-29",
+      "bands": [
+        "George Lynch interview ask (A Night of Dokken, Boca Raton Jan 2)"
+      ],
+      "description": "Kevin wants an interview with George Lynch. His A Night of Dokken tour plays Florida Dec 31 to Jan 6.",
+      "priority": "high",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcc6a",
+      "buckets": []
     },
     {
       "id": "1k61qura1b6",
@@ -801,6 +789,27 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bd1pukq",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcc45",
+      "name": "Leæther Strip + Damascus Knives @ New World Music Hall — Tampa, FL — Jan 13 2027",
+      "date": "2027-01-13",
+      "venue": "New World Music Hall",
+      "city": "Tampa",
+      "state": "FL",
+      "bands": [
+        "Leæther Strip",
+        "Damascus Knives"
+      ],
+      "description": "Danish industrial and EBM veteran Leæther Strip plays a Wednesday night in Tampa with Damascus Knives in support. 7 PM, 18 and up. Source: https://www.ticketweb.com/event/leather-strip-damascus-knives-and-new-world-music-hall-tickets/14393684",
+      "ticketUrl": "https://www.ticketweb.com/event/leather-strip-damascus-knives-and-new-world-music-hall-tickets/14393684",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcc45",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -6516,6 +6525,26 @@
       ]
     },
     {
+      "id": "1k61qurcc4a",
+      "name": "D'ESPAIRSRAY @ Tavastia — Helsinki, Finland — Mar 8 2027",
+      "date": "2027-03-08",
+      "venue": "Tavastia",
+      "city": "Helsinki",
+      "country": "Finland",
+      "bands": [
+        "D'ESPAIRSRAY"
+      ],
+      "description": "Reunited visual kei heavyweights D'ESPAIRSRAY open their first European tour since 2010 in Helsinki. Source: https://despairsray.com/contents/419083",
+      "ticketUrl": "https://despairsray.com/contents/419083",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcc4a",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "1k61qurcaqz",
       "name": "The Toasters @ Jack Rabbits — Jacksonville, FL — Mar 8 2027",
       "date": "2027-03-08",
@@ -6722,6 +6751,26 @@
       ]
     },
     {
+      "id": "1k61qurcc4b",
+      "name": "D'ESPAIRSRAY @ Proxima — Warsaw, Poland — Mar 10 2027",
+      "date": "2027-03-10",
+      "venue": "Proxima",
+      "city": "Warsaw",
+      "country": "Poland",
+      "bands": [
+        "D'ESPAIRSRAY"
+      ],
+      "description": "D'ESPAIRSRAY bring the REVENANT world tour to Warsaw. The show has moved from Niebo Club to Proxima. Source: https://www.cdjapan.co.jp/feature/J-POP-Goes-Global-2027",
+      "ticketUrl": "https://www.cdjapan.co.jp/feature/J-POP-Goes-Global-2027",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcc4b",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "86bd4yf9h",
       "name": "Týr + Dynazty + Dominum + Edge of Paradise @ Middle East Downstairs — Boston, MA — Mar 10 2027",
       "date": "2027-03-10",
@@ -6783,6 +6832,26 @@
       "clickupUrl": "https://app.clickup.com/t/86bc4yu47",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcc4c",
+      "name": "D'ESPAIRSRAY @ Hole44 — Berlin, Germany — Mar 11 2027",
+      "date": "2027-03-11",
+      "venue": "Hole44",
+      "city": "Berlin",
+      "country": "Germany",
+      "bands": [
+        "D'ESPAIRSRAY"
+      ],
+      "description": "First of two German nights on D'ESPAIRSRAY's REVENANT world tour. Source: https://despairsray.com/contents/419083",
+      "ticketUrl": "https://despairsray.com/contents/419083",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcc4c",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -7150,6 +7219,26 @@
       "clickupUrl": "https://app.clickup.com/t/86bbu78nr",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcc4d",
+      "name": "D'ESPAIRSRAY @ Club Volta — Köln, Germany — Mar 13 2027",
+      "date": "2027-03-13",
+      "venue": "Club Volta",
+      "city": "Köln",
+      "country": "Germany",
+      "bands": [
+        "D'ESPAIRSRAY"
+      ],
+      "description": "D'ESPAIRSRAY's REVENANT world tour plays a Saturday night in Cologne. Source: https://jrocknews.com/tour/despairsray-world-tour-2027-revenant-2",
+      "ticketUrl": "https://jrocknews.com/tour/despairsray-world-tour-2027-revenant-2",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcc4d",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -7571,6 +7660,24 @@
       "buckets": [
         "interesting-elsewhere"
       ]
+    },
+    {
+      "id": "1k61qurcc4e",
+      "name": "D'ESPAIRSRAY @ Backstage By The Mill — Paris, France — Mar 15 2027",
+      "date": "2027-03-15",
+      "venue": "Backstage By The Mill",
+      "city": "Paris",
+      "country": "France",
+      "bands": [
+        "D'ESPAIRSRAY"
+      ],
+      "description": "Paris closes D'ESPAIRSRAY's first European tour since 2010. Source: https://jrocknews.com/tour/despairsray-world-tour-2027-revenant-2",
+      "ticketUrl": "https://jrocknews.com/tour/despairsray-world-tour-2027-revenant-2",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcc4e",
+      "buckets": []
     },
     {
       "id": "1k61qur9zmf",
@@ -8379,6 +8486,26 @@
       ]
     },
     {
+      "id": "1k61qurcc46",
+      "name": "Silent Civilian + Skrapegoat + LOX-LM @ Mango Rita's — Fort Myers, FL — Mar 25 2027",
+      "date": "2027-03-25",
+      "venue": "Mango Rita's",
+      "city": "Fort Myers",
+      "state": "FL",
+      "bands": [
+        "Silent Civilian",
+        "Skrapegoat",
+        "LOX-LM"
+      ],
+      "description": "Spineshank singer Jonny Santos brings Silent Civilian back to Florida, opening a four night run for the 20th anniversary of Rebirth of the Temple. Source: https://metalanarchy.com/2026/12/15/silent-civilian-announce-second-leg-of-their-rebirth-of-the-temple-20th-anniversary-tour/",
+      "ticketUrl": "https://metalanarchy.com/2026/12/15/silent-civilian-announce-second-leg-of-their-rebirth-of-the-temple-20th-anniversary-tour/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcc46",
+      "buckets": []
+    },
+    {
       "id": "1k61qurcar1",
       "name": "Melrose Avenue + Nate Vickers + Bailey Spinn + vämpp @ The Orpheum — Tampa, FL — Mar 25 2027",
       "date": "2027-03-25",
@@ -8544,6 +8671,26 @@
       "buckets": [
         "florida-metal-scene"
       ]
+    },
+    {
+      "id": "1k61qurcc47",
+      "name": "Silent Civilian + Skrapegoat + LOX-LM @ Wynfields — Satellite Beach, FL — Mar 26 2027",
+      "date": "2027-03-26",
+      "venue": "Wynfields",
+      "city": "Satellite Beach",
+      "state": "FL",
+      "bands": [
+        "Silent Civilian",
+        "Skrapegoat",
+        "LOX-LM"
+      ],
+      "description": "Silent Civilian take the Rebirth of the Temple 20th anniversary tour to the Space Coast, the night before Orlando. Source: https://metalanarchy.com/2026/12/15/silent-civilian-announce-second-leg-of-their-rebirth-of-the-temple-20th-anniversary-tour/",
+      "ticketUrl": "https://metalanarchy.com/2026/12/15/silent-civilian-announce-second-leg-of-their-rebirth-of-the-temple-20th-anniversary-tour/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcc47",
+      "buckets": []
     },
     {
       "id": "1k61qurcar2",
@@ -8857,6 +9004,28 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/1k61qurc564",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcc48",
+      "name": "Silent Civilian + Skrapegoat + LOX-LM @ The Orpheum — Tampa, FL — Mar 28 2027",
+      "date": "2027-03-28",
+      "venue": "The Orpheum",
+      "city": "Tampa",
+      "state": "FL",
+      "bands": [
+        "Silent Civilian",
+        "Skrapegoat",
+        "LOX-LM"
+      ],
+      "description": "Tampa closes the Florida run of Silent Civilian's Rebirth of the Temple 20th anniversary tour, with Skrapegoat and LOX-LM in support. 7 PM. Source: https://www.axs.com/events/1753948/silent-civilian-tickets",
+      "ticketUrl": "https://www.axs.com/events/1753948/silent-civilian-tickets",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcc48",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -9764,6 +9933,26 @@
       "clickupUrl": "https://app.clickup.com/t/86bc2zkdk",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcc49",
+      "name": "JUPITER @ VooDoo Club — Warsaw, Poland — Apr 11 2027",
+      "date": "2027-04-11",
+      "venue": "VooDoo Club",
+      "city": "Warsaw",
+      "country": "Poland",
+      "bands": [
+        "JUPITER"
+      ],
+      "description": "JUPITER add a Warsaw headline night two days after Epic Fest in Denmark, returning to the city where they played their first show overseas in 2014. 8 PM. Source: https://www.rokku-sokuho.com/jupiter-adds-warsaw-date-and-more-to-2027-european-tour/",
+      "ticketUrl": "https://www.rokku-sokuho.com/jupiter-adds-warsaw-date-and-more-to-2027-european-tour/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcc49",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
