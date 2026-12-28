@@ -1,13 +1,47 @@
 {
-  "fetchedAt": "2026-12-27T07:01:34.766Z",
+  "fetchedAt": "2026-12-28T07:01:37.924Z",
   "channels": {
     "tmc": {
       "handle": "@themusiccitiespodcast",
       "channelId": "UCAvi7dTuTLh9RWp55ikyglg",
       "title": "The Music Cities ",
       "subscriberCount": 160000,
-      "videoCount": 382,
+      "videoCount": 386,
       "recentLongform": [
+        {
+          "id": "e4JYK8of7cM",
+          "title": "Sally: The Reaction | The Guitarist Who Breaks the Rules |  インタビュー リアクション",
+          "publishedAt": "2026-12-27T17:10:54Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/e4JYK8of7cM/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/e4JYK8of7cM/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/e4JYK8of7cM/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/e4JYK8of7cM/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/e4JYK8of7cM/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "duration": "PT21M21S",
+          "durationSeconds": 1281
+        },
         {
           "id": "bpU42BtetN0",
           "title": "Sabaton in a Hall Named for the War Dead | Fort Lauderdale Live Review",
@@ -313,77 +347,111 @@
           },
           "duration": "PT2M14S",
           "durationSeconds": 134
-        },
-        {
-          "id": "beQovKRFiek",
-          "title": "BRIDEAR: Every Member Wrote BORN AGAIN | BORN AGAINを超えて",
-          "publishedAt": "2026-12-01T00:12:29Z",
-          "thumbnails": {
-            "default": {
-              "url": "https://i.ytimg.com/vi/beQovKRFiek/default.jpg",
-              "width": 120,
-              "height": 90
-            },
-            "medium": {
-              "url": "https://i.ytimg.com/vi/beQovKRFiek/mqdefault.jpg",
-              "width": 320,
-              "height": 180
-            },
-            "high": {
-              "url": "https://i.ytimg.com/vi/beQovKRFiek/hqdefault.jpg",
-              "width": 480,
-              "height": 360
-            },
-            "standard": {
-              "url": "https://i.ytimg.com/vi/beQovKRFiek/sddefault.jpg",
-              "width": 640,
-              "height": 480
-            },
-            "maxres": {
-              "url": "https://i.ytimg.com/vi/beQovKRFiek/maxresdefault.jpg",
-              "width": 1280,
-              "height": 720
-            }
-          },
-          "duration": "PT2M20S",
-          "durationSeconds": 140
-        },
-        {
-          "id": "vtK5WR_Ic4U",
-          "title": "Sally Interview: RE:RAIGN, Lonesome Blue and Tokyo’s Guitar Scene | インタビュー：『RE:RAIGN』、東京のギターシーン",
-          "publishedAt": "2026-11-30T01:00:07Z",
-          "thumbnails": {
-            "default": {
-              "url": "https://i.ytimg.com/vi/vtK5WR_Ic4U/default.jpg",
-              "width": 120,
-              "height": 90
-            },
-            "medium": {
-              "url": "https://i.ytimg.com/vi/vtK5WR_Ic4U/mqdefault.jpg",
-              "width": 320,
-              "height": 180
-            },
-            "high": {
-              "url": "https://i.ytimg.com/vi/vtK5WR_Ic4U/hqdefault.jpg",
-              "width": 480,
-              "height": 360
-            },
-            "standard": {
-              "url": "https://i.ytimg.com/vi/vtK5WR_Ic4U/sddefault.jpg",
-              "width": 640,
-              "height": 480
-            },
-            "maxres": {
-              "url": "https://i.ytimg.com/vi/vtK5WR_Ic4U/maxresdefault.jpg",
-              "width": 1280,
-              "height": 720
-            }
-          },
-          "duration": "PT18M9S",
-          "durationSeconds": 1089
         }
       ],
       "recentShorts": [
+        {
+          "id": "pal67G2eHBk",
+          "title": "The Facebook pages that repost Japanese bands | Himari Tsukishiro of Isiliel",
+          "publishedAt": "2026-12-27T18:07:53Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/pal67G2eHBk/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/pal67G2eHBk/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/pal67G2eHBk/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/pal67G2eHBk/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/pal67G2eHBk/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "duration": "PT57S",
+          "durationSeconds": 57
+        },
+        {
+          "id": "_1f2hJ-xntE",
+          "title": "A J-Rock Band Built Across Four Countries | TSUKI STRUCK",
+          "publishedAt": "2026-12-27T18:07:49Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/_1f2hJ-xntE/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/_1f2hJ-xntE/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/_1f2hJ-xntE/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/_1f2hJ-xntE/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/_1f2hJ-xntE/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "duration": "PT45S",
+          "durationSeconds": 45
+        },
+        {
+          "id": "Pj9HlK8lxgA",
+          "title": "Every guitarist I met in Japan was at that level | Sally reaction",
+          "publishedAt": "2026-12-27T18:07:16Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/Pj9HlK8lxgA/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/Pj9HlK8lxgA/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/Pj9HlK8lxgA/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/Pj9HlK8lxgA/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/Pj9HlK8lxgA/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "duration": "PT33S",
+          "durationSeconds": 33
+        },
         {
           "id": "2lpGl2rYQkQ",
           "title": "Sena and Misaki on a Band Built Across Countries | TSUKI STRUCK",
@@ -762,79 +830,6 @@
           },
           "duration": "PT38S",
           "durationSeconds": 38
-        },
-        {
-          "id": "gSxwI1WPq4E",
-          "title": "Himari Tsukishiro: Recording with Fredrik Was Scary | 最後は「Epic!」",
-          "publishedAt": "2026-11-30T12:04:29Z",
-          "thumbnails": {
-            "default": {
-              "url": "https://i.ytimg.com/vi/gSxwI1WPq4E/default.jpg",
-              "width": 120,
-              "height": 90
-            },
-            "medium": {
-              "url": "https://i.ytimg.com/vi/gSxwI1WPq4E/mqdefault.jpg",
-              "width": 320,
-              "height": 180
-            },
-            "high": {
-              "url": "https://i.ytimg.com/vi/gSxwI1WPq4E/hqdefault.jpg",
-              "width": 480,
-              "height": 360
-            },
-            "standard": {
-              "url": "https://i.ytimg.com/vi/gSxwI1WPq4E/sddefault.jpg",
-              "width": 640,
-              "height": 480
-            },
-            "maxres": {
-              "url": "https://i.ytimg.com/vi/gSxwI1WPq4E/maxresdefault.jpg",
-              "width": 1280,
-              "height": 720
-            },
-            "qhd": {
-              "url": "https://i.ytimg.com/vi/gSxwI1WPq4E/qhddefault.jpg",
-              "width": 2560,
-              "height": 1440
-            }
-          },
-          "duration": "PT58S",
-          "durationSeconds": 58
-        },
-        {
-          "id": "aaCkmh5tJ3E",
-          "title": "Sally: Taught by My Father, a Late Bloomer | 遅咲きのギタリスト",
-          "publishedAt": "2026-11-30T00:07:40Z",
-          "thumbnails": {
-            "default": {
-              "url": "https://i.ytimg.com/vi/aaCkmh5tJ3E/default.jpg",
-              "width": 120,
-              "height": 90
-            },
-            "medium": {
-              "url": "https://i.ytimg.com/vi/aaCkmh5tJ3E/mqdefault.jpg",
-              "width": 320,
-              "height": 180
-            },
-            "high": {
-              "url": "https://i.ytimg.com/vi/aaCkmh5tJ3E/hqdefault.jpg",
-              "width": 480,
-              "height": 360
-            },
-            "standard": {
-              "url": "https://i.ytimg.com/vi/aaCkmh5tJ3E/sddefault.jpg",
-              "width": 640,
-              "height": 480
-            },
-            "maxres": {
-              "url": "https://i.ytimg.com/vi/aaCkmh5tJ3E/maxresdefault.jpg",
-              "width": 1280,
-              "height": 720
-            }
-          },
-          "duration": "PT1M11S",
-          "durationSeconds": 71
         }
       ]
     },
