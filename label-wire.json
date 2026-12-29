@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T13:20:00.000Z",
+  "generatedAt": "2026-12-29T13:20:00.000Z",
   "labels": [
     {
       "id": "napalm",
@@ -100,9 +100,37 @@
       "id": "victor",
       "name": "Victor Entertainment",
       "url": "https://www.jvcmusic.co.jp"
+    },
+    {
+      "id": "warnerjapan",
+      "name": "Warner Music Japan",
+      "url": "https://wmg.jp"
+    },
+    {
+      "id": "bmg",
+      "name": "BMG",
+      "url": "https://www.bmg.com"
     }
   ],
   "entries": [
+    {
+      "kind": "send",
+      "date": "2026-12-27",
+      "label": "independent",
+      "artist": "STRACH NA WRÓBLE",
+      "headline": "Warsaw grungecore band follows debut single \"Błoto\" with new Polish-language single \"Bezmiłość,\" out January 6, 2027.",
+      "type": "Single",
+      "releaseDate": "2027-01-06"
+    },
+    {
+      "kind": "send",
+      "date": "2026-12-26",
+      "label": "independent",
+      "artist": "MODERN SHOUTING",
+      "headline": "German electronicore project turns Modern Talking's \"Brother Louie\" into metal, following their take on \"Cheri Cheri Lady.\" Single out January 22, 2027.",
+      "type": "Single",
+      "releaseDate": "2027-01-22"
+    },
     {
       "kind": "send",
       "date": "2026-12-22",
@@ -820,6 +848,33 @@
       "headline": "Tokyo metal band's sold out first Nippon Budokan headline show arrives on Blu-ray, DVD and CD as Promised Land: Live at Budokan 2026.",
       "type": "Album",
       "releaseDate": "2027-02-03"
+    },
+    {
+      "kind": "pick",
+      "date": "2027-01-10",
+      "label": "warnerjapan",
+      "artist": "EAST OF EDEN",
+      "headline": "Japanese rock band's new single \"Vollmond,\" the opening theme for the anime Mercedes and the Waning Moon, arrives digitally January 10, with a limited CD and Blu-ray edition on March 3.",
+      "type": "Single",
+      "releaseDate": "2027-01-10"
+    },
+    {
+      "kind": "pick",
+      "date": "2027-01-27",
+      "label": "ponycanyon",
+      "artist": "BAND-MAID",
+      "headline": "Tokyo hard rock band releases new digital single \"BONDS.\"",
+      "type": "Single",
+      "releaseDate": "2027-01-27"
+    },
+    {
+      "kind": "pick",
+      "date": "2027-03-12",
+      "label": "bmg",
+      "artist": "BRUCE DICKINSON",
+      "headline": "Iron Maiden singer returns with eighth solo album PsychoGod, led by the single \"Speaking In Tongues.\"",
+      "type": "Album",
+      "releaseDate": "2027-03-12"
     }
   ]
 }
