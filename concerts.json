@@ -1,57 +1,6 @@
 {
-  "generatedAt": "2026-12-28T07:01:27.702Z",
+  "generatedAt": "2026-12-29T07:01:25.573Z",
   "entries": [
-    {
-      "id": "86bd79g6a",
-      "name": "Sevendust @ The Ranch Concert Hall & Saloon — Fort Myers, FL — Dec 28 2026",
-      "date": "2026-12-28",
-      "venue": "The Ranch Concert Hall & Saloon",
-      "city": "Fort Myers",
-      "state": "FL",
-      "bands": [
-        "Sevendust"
-      ],
-      "description": "Sevendust open their Florida holiday run at The Ranch in Fort Myers, the first of three straight Florida nights ahead of Ferg's in St. Pete and WJRR's Heavy New Year in Orlando.",
-      "ticketUrl": "https://numetalagenda.com/news/story/sevendust-announce-30-years-of-dust-anniversary-tour-with-soil-and-drift-mothership/",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd79g6a",
-      "buckets": []
-    },
-    {
-      "id": "1k61qurcca0",
-      "name": "Weekly LinkedIn newsletters: Street Economics® and The Music Cities™",
-      "date": "2026-12-28",
-      "bands": [
-        "Weekly LinkedIn newsletters: Street Economics® and The Music Cities™"
-      ],
-      "description": "One issue of each newsletter per week on Kevin's personal LinkedIn. Claude writes both every Saturday at 10:23 AM ET (scheduled task trig_01DqX5421SPEx2nMJs1qgaVn) and replaces the War Room card \"LinkedIn newsletters: this week's issues\"; Kevin pastes and publishes.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/1k61qurcca0",
-      "buckets": []
-    },
-    {
-      "id": "86bd5hkqp",
-      "name": "Enuff Z'Nuff + Pretty Boy Floyd @ Whisky a Go Go — West Hollywood, CA — Dec 28 2026",
-      "date": "2026-12-28",
-      "venue": "Whisky a Go Go",
-      "city": "West Hollywood",
-      "state": "CA",
-      "bands": [
-        "Enuff Z'Nuff",
-        "Pretty Boy Floyd"
-      ],
-      "description": "Enuff Z'Nuff and Pretty Boy Floyd with The Throbs and Red the Rose. Doors 6 PM.",
-      "ticketUrl": "https://www.whiskyagogo.com/calendar/",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd5hkqp",
-      "buckets": []
-    },
     {
       "id": "86bcrmhe8",
       "name": "Sevendust @ Ferg's Pavilion — St. Petersburg, FL — Dec 29 2026",
@@ -71,20 +20,6 @@
       "buckets": [
         "florida-metal-scene"
       ]
-    },
-    {
-      "id": "1k61qurcc6a",
-      "name": "George Lynch interview ask (A Night of Dokken, Boca Raton Jan 2)",
-      "date": "2026-12-29",
-      "bands": [
-        "George Lynch interview ask (A Night of Dokken, Boca Raton Jan 2)"
-      ],
-      "description": "Kevin wants an interview with George Lynch. His A Night of Dokken tour plays Florida Dec 31 to Jan 6.",
-      "priority": "high",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/1k61qurcc6a",
-      "buckets": []
     },
     {
       "id": "1k61qura1b6",
@@ -128,6 +63,28 @@
       "buckets": []
     },
     {
+      "id": "1k61qurcenm",
+      "name": "My Sister's House Benefit: Doolittle + Descry + Pure @ Conduit — Winter Park (Orlando), FL — Dec 30 2026",
+      "date": "2026-12-30",
+      "venue": "Conduit",
+      "city": "Winter Park (Orlando)",
+      "state": "FL",
+      "bands": [
+        "My Sister's House Benefit: Doolittle",
+        "Descry",
+        "Pure"
+      ],
+      "description": "The Orlando scene closes the year with a benefit for My Sister's House, the Winter Park room that hosts its own share of heavy shows. Doolittle, Descry, Pure, Love Lucerna and Paynes Prairie play. 7 PM, all ages. Source: https://www.conduitfl.com/",
+      "ticketUrl": "https://www.conduitfl.com/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcenm",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bd5hkqv",
       "name": "Faster Pussycat + Nasty Passion + Scotty Austin @ Whisky a Go Go — West Hollywood, CA — Dec 30 2026",
       "date": "2026-12-30",
@@ -168,22 +125,6 @@
       "buckets": [
         "florida-metal-scene"
       ]
-    },
-    {
-      "id": "86baqty65",
-      "name": "Yngwie Malmsteen — new solo album (TBD 2026) — verify title/date",
-      "date": "2026-12-31",
-      "venue": "new solo album (TBD 2026) — verify title/date",
-      "bands": [
-        "Yngwie Malmsteen"
-      ],
-      "description": "Yngwie confirmed at Monsters of Rock Brazil (April 2026) that he had just wrapped recording a new solo album. Described as \"very neoclassical,\" 46 min runtime (single vinyl LP), 4 vocal tracks + instrumentals, with current touring band (Nick Marino, Emilio Martinez, Kevin…",
-      "ticketUrl": "https://blabbermouth.net/news/yngwie-malmsteen-has-finished-recording-his-new-solo-album-its-gonna-be-very-neoclassical-he-says",
-      "priority": "low",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86baqty65",
-      "buckets": []
     },
     {
       "id": "86ban5v9w",
@@ -290,22 +231,6 @@
       ]
     },
     {
-      "id": "1k61qurcbq4",
-      "name": "X uploads: every past episode with Japanese subtitles (41 episodes, Jan 2 to Apr 6)",
-      "date": "2027-01-02",
-      "city": "Japanese subtitles (41 episodes",
-      "country": "Jan 2 to Apr 6)",
-      "bands": [
-        "X uploads: every past episode"
-      ],
-      "description": "Tokyo trip interviews are already on X. Queue for the rest, 7 AM ET: other Asian interviews Tue and Sat plus other episodes Thu through January, then Tue, Thu, Sat from February. Full list on War Room card x-uploads-japanese-subtitles.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/1k61qurcbq4",
-      "buckets": []
-    },
-    {
       "id": "86bd7mknc",
       "name": "Robby Krieger @ Whisky a Go Go — West Hollywood, CA — Jan 2 2027",
       "date": "2027-01-02",
@@ -387,6 +312,28 @@
       ]
     },
     {
+      "id": "1k61qurcenj",
+      "name": "Combust + Step 2 This + Lose Sight @ Hardlove Company — Jacksonville, FL — Jan 7 2027",
+      "date": "2027-01-07",
+      "venue": "Hardlove Company",
+      "city": "Jacksonville",
+      "state": "FL",
+      "bands": [
+        "Combust",
+        "Step 2 This",
+        "Lose Sight"
+      ],
+      "description": "New York hardcore crew Combust bring their January East Coast run to Jacksonville with Step 2 This and Lose Sight, one night before the FYA weekend opens in Orlando. Source: https://lambgoat.com/news/55668/combust-step-2-this-and-lose-sight-announce-early-january-east-coast-tour",
+      "ticketUrl": "https://lambgoat.com/news/55668/combust-step-2-this-and-lose-sight-announce-early-january-east-coast-tour",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcenj",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bcmjtx9",
       "name": "St. Paul & The Broken Bones @ Culture Room — Fort Lauderdale, FL — Jan 8 2027",
       "date": "2027-01-08",
@@ -446,6 +393,28 @@
       "buckets": [
         "florida-metal-scene",
         "key-festivals"
+      ]
+    },
+    {
+      "id": "1k61qurcenh",
+      "name": "All Out War + Outta Pocket + Combust @ The Abbey (FYA 13 Preshow) — Orlando, FL — Jan 8 2027",
+      "date": "2027-01-08",
+      "venue": "The Abbey (FYA 13 Preshow)",
+      "city": "Orlando",
+      "state": "FL",
+      "bands": [
+        "All Out War",
+        "Outta Pocket",
+        "Combust"
+      ],
+      "description": "The official warm up for FYA Fest weekend. Metallic hardcore veterans All Out War top the bill with Outta Pocket, Combust, Lose Sight, Negative Force, Zero Chill and a special guest still to be named. Doors 5:30 PM, 18+. Tickets:…",
+      "ticketUrl": "https://www.eventbrite.com/e/fya-13-preshow-tickets-2004084976112",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcenh",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -648,6 +617,25 @@
       "clickupUrl": "https://app.clickup.com/t/86baaae1w",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcep5",
+      "name": "📀 East Of Eden — Vollmond (single) — RELEASE — Jan 10 2027",
+      "date": "2027-01-10",
+      "venue": "Vollmond (single) — RELEASE",
+      "bands": [
+        "East Of Eden"
+      ],
+      "description": "East Of Eden's new single, the opening theme for the anime Mercedes and the Waning Moon, arrives digitally on January 10, 2027, the day the show premieres. A limited CD and Blu-ray edition follows on March 3. Source: https://gekirock.com/news/2026/12/eastofedenvollmondcd.php",
+      "ticketUrl": "https://gekirock.com/news/2026/12/east_of_eden_vollmond_cd.php",
+      "priority": "normal",
+      "isRelease": true,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcep5",
+      "buckets": [
+        "japanese-metal",
+        "album-releases"
       ]
     },
     {
@@ -1136,6 +1124,26 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bbz59u6",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcenr",
+      "name": "Lonesome_Blue @ Shibuya CLUB QUATTRO — Tokyo, Japan — Jan 16 2027",
+      "date": "2027-01-16",
+      "venue": "Shibuya CLUB QUATTRO",
+      "city": "Tokyo",
+      "country": "Japan",
+      "bands": [
+        "Lonesome_Blue"
+      ],
+      "description": "Lonesome_Blue headline their biggest solo show yet, Into the Blue Sky, with guitarist Sally in the lineup. Doors 4:30 PM, start 5:30 PM. Source: https://lonesomeblue.jp/news/261004/",
+      "ticketUrl": "https://lonesomeblue.jp/news/261004/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcenr",
       "buckets": [
         "japanese-metal"
       ]
@@ -2044,6 +2052,27 @@
       ]
     },
     {
+      "id": "1k61qurcenx",
+      "name": "The Ravens + Maximum the Hormone @ Nagoya DIAMOND HALL — Nagoya, Japan — Jan 24 2027",
+      "date": "2027-01-24",
+      "venue": "Nagoya DIAMOND HALL",
+      "city": "Nagoya",
+      "country": "Japan",
+      "bands": [
+        "The Ravens",
+        "Maximum the Hormone"
+      ],
+      "description": "Maximum the Hormone guest on The Ravens' tour at Nagoya's DIAMOND HALL. Source: https://www.55mth.com/pc/live/schedule.php",
+      "ticketUrl": "https://www.55mth.com/pc/live/schedule.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcenx",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "1k61qurcarg",
       "name": "TRiDENT @ MOONDOG — Taipei, Taiwan — Jan 24 2027",
       "date": "2027-01-24",
@@ -2384,6 +2413,25 @@
       ]
     },
     {
+      "id": "1k61qurcep6",
+      "name": "📀 BAND-MAID — BONDS (single) — RELEASE — Jan 27 2027",
+      "date": "2027-01-27",
+      "venue": "BONDS (single) — RELEASE",
+      "bands": [
+        "BAND-MAID"
+      ],
+      "description": "New BAND-MAID music in the year they step back from the stage. BONDS is out digitally on January 27, 2027. Source: https://www.rokku-sokuho.com/band-maid-announces-january-2027-release-of-bonds/",
+      "ticketUrl": "https://www.rokku-sokuho.com/band-maid-announces-january-2027-release-of-bonds/",
+      "priority": "normal",
+      "isRelease": true,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcep6",
+      "buckets": [
+        "japanese-metal",
+        "album-releases"
+      ]
+    },
+    {
       "id": "86bbu793e",
       "name": "SiM @ The Fleece — Bristol, UK — Jan 28 2027",
       "date": "2027-01-28",
@@ -2458,6 +2506,28 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bbwe8q9",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcenn",
+      "name": "Ukraine Benefit: No One Road + Lost Trees + Doolittle @ Conduit — Winter Park (Orlando), FL — Jan 29 2027",
+      "date": "2027-01-29",
+      "venue": "Conduit",
+      "city": "Winter Park (Orlando)",
+      "state": "FL",
+      "bands": [
+        "Ukraine Benefit: No One Road",
+        "Lost Trees",
+        "Doolittle"
+      ],
+      "description": "A five band local bill raising money for Ukraine, with No One Road, Lost Trees, Doolittle, Siryn and Severed Silence. 7 PM, 18+. Source: https://www.conduitfl.com/",
+      "ticketUrl": "https://www.conduitfl.com/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcenn",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -2601,6 +2671,47 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bbu7949",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcenu",
+      "name": "HANABIE. @ Origin Fest 2027 (Maguwoharjo Stadium) — Yogyakarta, Indonesia — Jan 30 2027",
+      "date": "2027-01-30",
+      "venue": "Origin Fest 2027 (Maguwoharjo Stadium)",
+      "city": "Yogyakarta",
+      "country": "Indonesia",
+      "bands": [
+        "HANABIE."
+      ],
+      "description": "HANABIE. open their Asia Tour 2027 at Origin Fest in Yogyakarta, ahead of Kuala Lumpur and Singapore. Source: https://morethangoodhooks.com/2026/12/16/hanabie-live-in-indonesia-malaysia-singapore-january-february-2027/",
+      "ticketUrl": "https://morethangoodhooks.com/2026/12/16/hanabie-live-in-indonesia-malaysia-singapore-january-february-2027/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcenu",
+      "buckets": [
+        "japanese-metal",
+        "key-festivals"
+      ]
+    },
+    {
+      "id": "1k61qurcent",
+      "name": "East Of Eden @ Hitomi Memorial Hall — Tokyo, Japan — Jan 30 2027",
+      "date": "2027-01-30",
+      "venue": "Hitomi Memorial Hall",
+      "city": "Tokyo",
+      "country": "Japan",
+      "bands": [
+        "East Of Eden"
+      ],
+      "description": "East Of Eden Premier Live 2027, a starry night: the band's largest headline show to date, at Showa Women's University's Hitomi Memorial Hall. Doors 5 PM, start 6 PM. Tickets: https://eplus.jp/sf/detail/3950350001",
+      "ticketUrl": "https://eplus.jp/sf/detail/3950350001",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcent",
       "buckets": [
         "japanese-metal"
       ]
@@ -3118,6 +3229,28 @@
       ]
     },
     {
+      "id": "1k61qurcenp",
+      "name": "Greta Van Fleet + Arc De Soleil + Edgehill @ Benchmark International Arena — Tampa, FL — Feb 5 2027",
+      "date": "2027-02-05",
+      "venue": "Benchmark International Arena",
+      "city": "Tampa",
+      "state": "FL",
+      "bands": [
+        "Greta Van Fleet",
+        "Arc De Soleil",
+        "Edgehill"
+      ],
+      "description": "Greta Van Fleet reach Tampa on the second night of the Into The Beginning arena tour, behind their fourth album Palace For The People. Arc De Soleil and Edgehill open. 7 PM. Source:…",
+      "ticketUrl": "https://blabbermouth.net/news/greta-van-fleet-announces-into-the-beginning-2027-north-american-and-european-tour",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcenp",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "1k61qurc79z",
       "name": "GALNERYUS @ Fabrique — São Paulo, Brazil — Feb 5 2027",
       "date": "2027-02-05",
@@ -3229,6 +3362,48 @@
       "clickupUrl": "https://app.clickup.com/t/86bbeb6gk",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcenq",
+      "name": "Greta Van Fleet + Arc De Soleil + Edgehill @ VyStar Veterans Memorial Arena — Jacksonville, FL — Feb 6 2027",
+      "date": "2027-02-06",
+      "venue": "VyStar Veterans Memorial Arena",
+      "city": "Jacksonville",
+      "state": "FL",
+      "bands": [
+        "Greta Van Fleet",
+        "Arc De Soleil",
+        "Edgehill"
+      ],
+      "description": "The second of two Florida arena nights on Greta Van Fleet's Into The Beginning tour, with Arc De Soleil and Edgehill. 7 PM. Tickets: https://www.livenation.com/event/1AeFZ_KGkDYUafX/greta-van-fleet-into-the-beginning",
+      "ticketUrl": "https://www.livenation.com/event/1AeFZ_KGkDYUafX/greta-van-fleet-into-the-beginning",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcenq",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurccy5",
+      "name": "NETH PRIERE CAIN @ Randal Club — Bratislava, Slovakia — Feb 6 2027",
+      "date": "2027-02-06",
+      "venue": "Randal Club",
+      "city": "Bratislava",
+      "country": "Slovakia",
+      "bands": [
+        "NETH PRIERE CAIN"
+      ],
+      "description": "Bratislava opens NETH PRIERE CAIN's first world tour, nine European nights for the Japanese visual kei band. Source: https://n-p-cain.com/",
+      "ticketUrl": "https://n-p-cain.com/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurccy5",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -3396,6 +3571,27 @@
       ]
     },
     {
+      "id": "1k61qurcepa",
+      "name": "Fake Names + Dealing With Damage @ Downstairs at The Dome — London, UK — Feb 7 2027",
+      "date": "2027-02-07",
+      "venue": "Damage @ Downstairs at The Dome",
+      "city": "London",
+      "state": "UK",
+      "bands": [
+        "Fake Names",
+        "Dealing"
+      ],
+      "description": "Fake Names bring their punk to Downstairs at The Dome with Dealing With Damage in support. Source: https://www.domelondon.co.uk/whatson",
+      "ticketUrl": "https://www.domelondon.co.uk/whatson",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcepa",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "1k61qurcaqp",
       "name": "Adelitas Way + Magdalene Rose + Scarhaven @ The Ranch Concert Hall & Saloon — Fort Myers, FL — Feb 7 2027",
       "date": "2027-02-07",
@@ -3477,6 +3673,26 @@
       ]
     },
     {
+      "id": "1k61qurccy6",
+      "name": "NETH PRIERE CAIN @ Hydrozagadka — Warsaw, Poland — Feb 8 2027",
+      "date": "2027-02-08",
+      "venue": "Hydrozagadka",
+      "city": "Warsaw",
+      "country": "Poland",
+      "bands": [
+        "NETH PRIERE CAIN"
+      ],
+      "description": "Japanese visual kei band NETH PRIERE CAIN reach Warsaw on their first European tour. Source: https://n-p-cain.com/",
+      "ticketUrl": "https://n-p-cain.com/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurccy6",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "86bd8y9f7",
       "name": "Knoll @ New World Brewery — Tampa, FL — Feb 9 2027",
       "date": "2027-02-09",
@@ -3533,6 +3749,46 @@
       "clickupUrl": "https://app.clickup.com/t/86bbvpdxh",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurceny",
+      "name": "JILUKA @ Spotify O-WEST — Tokyo, Japan — Feb 9 2027",
+      "date": "2027-02-09",
+      "venue": "Spotify O-WEST",
+      "city": "Tokyo",
+      "country": "Japan",
+      "bands": [
+        "JILUKA"
+      ],
+      "description": "JILUKA mark another year with JLK ANNIVERSARY 2027 in Shibuya, a month before their North American tour begins. Source: https://en.gekirock.com/news/2026/11/jilukajlk-anniversary2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/11/jiluka_jlk-anniversary_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurceny",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurccy7",
+      "name": "NETH PRIERE CAIN @ Bi Nuu — Berlin, Germany — Feb 9 2027",
+      "date": "2027-02-09",
+      "venue": "Bi Nuu",
+      "city": "Berlin",
+      "country": "Germany",
+      "bands": [
+        "NETH PRIERE CAIN"
+      ],
+      "description": "The first of two German nights on NETH PRIERE CAIN's first European tour. Source: https://n-p-cain.com/",
+      "ticketUrl": "https://n-p-cain.com/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurccy7",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -3785,6 +4041,26 @@
       "clickupUrl": "https://app.clickup.com/t/86bbr72up",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurccy8",
+      "name": "NETH PRIERE CAIN @ Artheater — Cologne, Germany — Feb 11 2027",
+      "date": "2027-02-11",
+      "venue": "Artheater",
+      "city": "Cologne",
+      "country": "Germany",
+      "bands": [
+        "NETH PRIERE CAIN"
+      ],
+      "description": "NETH PRIERE CAIN play Cologne, the second German stop on their first European tour. Source: https://n-p-cain.com/",
+      "ticketUrl": "https://n-p-cain.com/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurccy8",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -4348,6 +4624,26 @@
       ]
     },
     {
+      "id": "1k61qurccy9",
+      "name": "NETH PRIERE CAIN @ EKKO — Utrecht, Netherlands — Feb 14 2027",
+      "date": "2027-02-14",
+      "venue": "EKKO",
+      "city": "Utrecht",
+      "country": "Netherlands",
+      "bands": [
+        "NETH PRIERE CAIN"
+      ],
+      "description": "Valentine's night in Utrecht with Japanese visual kei band NETH PRIERE CAIN, on their first European tour. Source: https://n-p-cain.com/",
+      "ticketUrl": "https://n-p-cain.com/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurccy9",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "1k61qurc24w",
       "name": "Nini Music @ The Regency Live — Springfield, MO — Feb 14 2027",
       "date": "2027-02-14",
@@ -4404,6 +4700,47 @@
       "clickupUrl": "https://app.clickup.com/t/86bbvpdyr",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcepb",
+      "name": "Maylene and the Sons of Disaster + He Is Legend @ Come and Take It Live — Austin, TX — Feb 15 2027",
+      "date": "2027-02-15",
+      "venue": "Come and Take It Live",
+      "city": "Austin",
+      "state": "TX",
+      "bands": [
+        "Maylene and the Sons of Disaster",
+        "He Is Legend"
+      ],
+      "description": "Southern metal double bill at Come and Take It Live with Maylene and the Sons of Disaster and He Is Legend. 6 PM, all ages. Source: https://comeandtakeitproductions.com/calendar/",
+      "ticketUrl": "https://comeandtakeitproductions.com/calendar/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcepb",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurccya",
+      "name": "NETH PRIERE CAIN @ La Bellevilloise — Paris, France — Feb 15 2027",
+      "date": "2027-02-15",
+      "venue": "La Bellevilloise",
+      "city": "Paris",
+      "country": "France",
+      "bands": [
+        "NETH PRIERE CAIN"
+      ],
+      "description": "NETH PRIERE CAIN bring their first European tour to Paris. Source: https://n-p-cain.com/",
+      "ticketUrl": "https://n-p-cain.com/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurccya",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -4564,6 +4901,26 @@
       "clickupUrl": "https://app.clickup.com/t/1k61qurb5gr",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurccyb",
+      "name": "NETH PRIERE CAIN @ The Underworld — London, UK — Feb 17 2027",
+      "date": "2027-02-17",
+      "venue": "The Underworld",
+      "city": "London",
+      "state": "UK",
+      "bands": [
+        "NETH PRIERE CAIN"
+      ],
+      "description": "NETH PRIERE CAIN play The Underworld in Camden, the only UK date on their first European tour. Source: https://n-p-cain.com/",
+      "ticketUrl": "https://n-p-cain.com/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurccyb",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -4836,6 +5193,24 @@
       ]
     },
     {
+      "id": "1k61qurccyc",
+      "name": "NETH PRIERE CAIN @ Revi Live — Madrid, Spain — Feb 19 2027",
+      "date": "2027-02-19",
+      "venue": "Revi Live",
+      "city": "Madrid",
+      "country": "Spain",
+      "bands": [
+        "NETH PRIERE CAIN"
+      ],
+      "description": "The first of two Spanish shows added to NETH PRIERE CAIN's first European tour. Source: https://n-p-cain.com/",
+      "ticketUrl": "https://n-p-cain.com/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurccyc",
+      "buckets": []
+    },
+    {
       "id": "1k61qurcarx",
       "name": "Eluveitie + Nini Music + Illumishade @ Varsity Theater — Minneapolis, MN — Feb 19 2027",
       "date": "2027-02-19",
@@ -5044,6 +5419,87 @@
       ]
     },
     {
+      "id": "1k61qurcep3",
+      "name": "MELT4 + Broken By The Scream + BRIDEAR + SAISEIGA @ Yokohama BuzzFront — Yokohama, Japan — Feb 20 2027",
+      "date": "2027-02-20",
+      "venue": "Yokohama BuzzFront",
+      "city": "Yokohama",
+      "country": "Japan",
+      "bands": [
+        "MELT4",
+        "Broken By The Scream",
+        "BRIDEAR",
+        "SAISEIGA"
+      ],
+      "description": "Two watch list bands on MELT4's release party, Welcome to Meltpolis Pt. 3: Broken By The Scream with a full live band, and BRIDEAR. SAISEIGA also play. Doors 5 PM, start 5:30 PM. Source: https://www.saiseiga.com/live/",
+      "ticketUrl": "https://www.saiseiga.com/live/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcep3",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcenz",
+      "name": "JILUKA + Ga to Chou + Alternation of Generations @ Akabane ReNY alpha — Tokyo, Japan — Feb 20 2027",
+      "date": "2027-02-20",
+      "venue": "Akabane ReNY alpha",
+      "city": "Tokyo",
+      "country": "Japan",
+      "bands": [
+        "JILUKA",
+        "Ga to Chou",
+        "Alternation of Generations"
+      ],
+      "description": "TRI DOPE, JILUKA's three band night with Ga to Chou and Alternation of Generations. Source: https://en.gekirock.com/news/2026/11/jilukajlk-anniversary2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/11/jiluka_jlk-anniversary_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcenz",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurccyd",
+      "name": "NETH PRIERE CAIN @ Lennon's Club — Barcelona, Spain — Feb 20 2027",
+      "date": "2027-02-20",
+      "venue": "Lennon's Club",
+      "city": "Barcelona",
+      "country": "Spain",
+      "bands": [
+        "NETH PRIERE CAIN"
+      ],
+      "description": "Barcelona closes NETH PRIERE CAIN's first European tour. Source: https://n-p-cain.com/",
+      "ticketUrl": "https://n-p-cain.com/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurccyd",
+      "buckets": []
+    },
+    {
+      "id": "1k61qurccxx",
+      "name": "The Red Jumpsuit Apparatus @ Wooly's — Gainesville, FL — Feb 20 2027",
+      "date": "2027-02-20",
+      "venue": "Wooly's",
+      "city": "Gainesville",
+      "state": "FL",
+      "bands": [
+        "The Red Jumpsuit Apparatus"
+      ],
+      "description": "The Jacksonville area rockers open the Florida stretch of their early 2027 U.S. tour in Gainesville. Source: https://metalanarchy.com/2026/12/19/the-red-jumpsuit-apparatus-announce-early-2027-u-s-tour/",
+      "ticketUrl": "https://metalanarchy.com/2026/12/19/the-red-jumpsuit-apparatus-announce-early-2027-u-s-tour/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurccxx",
+      "buckets": []
+    },
+    {
       "id": "1k61qurcaqv",
       "name": "Green Jelly @ Brass Mug — Tampa, FL — Feb 20 2027",
       "date": "2027-02-20",
@@ -5166,6 +5622,49 @@
       "clickupUrl": "https://app.clickup.com/t/86bd8kbe1",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcenk",
+      "name": "Chamber + Rosasharin + Dream Fatigue @ Boombox — Miami, FL — Feb 21 2027",
+      "date": "2027-02-21",
+      "venue": "Boombox",
+      "city": "Miami",
+      "state": "FL",
+      "bands": [
+        "Chamber",
+        "Rosasharin",
+        "Dream Fatigue"
+      ],
+      "description": "Nashville metalcore outfit Chamber play Miami on their first full US headline tour, the night after Orlando. Rosasharin and Dream Fatigue support. 6 PM. Source: https://lambgoat.com/news/56284/chamber-announce-first-us-headlining-tour-ft-rosasharin-concealer-and-dream-fatigue",
+      "ticketUrl": "https://lambgoat.com/news/56284/chamber-announce-first-us-headlining-tour-ft-rosasharin-concealer-and-dream-fatigue",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcenk",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurccxy",
+      "name": "The Red Jumpsuit Apparatus + Puddle of Mudd @ SeaWorld Orlando (Bayside Stadium) — Orlando, FL — Feb 21 2027",
+      "date": "2027-02-21",
+      "venue": "SeaWorld Orlando (Bayside Stadium)",
+      "city": "Orlando",
+      "state": "FL",
+      "bands": [
+        "The Red Jumpsuit Apparatus",
+        "Puddle of Mudd"
+      ],
+      "description": "Two radio rock names share a night at SeaWorld's Seven Seas Food Festival concert series. Included with park admission. Source: https://unitedparks.com/media/press-releases/2027-seaworld-concert-series/",
+      "ticketUrl": "https://unitedparks.com/media/press-releases/2027-seaworld-concert-series/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurccxy",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -5624,6 +6123,26 @@
       ]
     },
     {
+      "id": "1k61qurcepc",
+      "name": "Diamante @ Come and Take It Live — Austin, TX — Feb 26 2027",
+      "date": "2027-02-26",
+      "venue": "Come and Take It Live",
+      "city": "Austin",
+      "state": "TX",
+      "bands": [
+        "Diamante"
+      ],
+      "description": "Diamante brings the Supernova Tour to Austin. 6 PM, all ages. Source: https://comeandtakeitproductions.com/calendar/",
+      "ticketUrl": "https://comeandtakeitproductions.com/calendar/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcepc",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "1k61qurcat1",
       "name": "Eluveitie + Nini Music + Illumishade @ Rickshaw Theatre — Vancouver, BC — Feb 26 2027",
       "date": "2027-02-26",
@@ -5933,6 +6452,26 @@
       ]
     },
     {
+      "id": "1k61qurccxz",
+      "name": "The Red Jumpsuit Apparatus @ Busch Gardens Tampa Bay — Tampa, FL — Feb 28 2027",
+      "date": "2027-02-28",
+      "venue": "Busch Gardens Tampa Bay",
+      "city": "Tampa",
+      "state": "FL",
+      "bands": [
+        "The Red Jumpsuit Apparatus"
+      ],
+      "description": "The Red Jumpsuit Apparatus play the Busch Gardens Food and Wine Festival, one week after their SeaWorld Orlando night. Source: https://www.gottagoorlando.com/post/the-2027-food-wine-music-festival-takes-center-stage-at-busch-gardens-tampa-bay",
+      "ticketUrl": "https://www.gottagoorlando.com/post/the-2027-food-wine-music-festival-takes-center-stage-at-busch-gardens-tampa-bay",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurccxz",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "1k61qurcbdy",
       "name": "Skillet @ SeaWorld Orlando (Bayside Stadium) — Orlando, FL — Feb 28 2027",
       "date": "2027-02-28",
@@ -6092,6 +6631,26 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bd7mkwp",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurcepd",
+      "name": "Psychostick @ Come and Take It Live — Austin, TX — Mar 2 2027",
+      "date": "2027-03-02",
+      "venue": "Come and Take It Live",
+      "city": "Austin",
+      "state": "TX",
+      "bands": [
+        "Psychostick"
+      ],
+      "description": "Comedy metal lifers Psychostick stop in Austin on The Terrible Shirt Tour. 6:30 PM, all ages. Source: https://comeandtakeitproductions.com/calendar/",
+      "ticketUrl": "https://comeandtakeitproductions.com/calendar/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcepd",
       "buckets": [
         "interesting-elsewhere"
       ]
@@ -6359,6 +6918,47 @@
       "buckets": [
         "japanese-metal"
       ]
+    },
+    {
+      "id": "1k61qurcep4",
+      "name": "A.V.E.S.T project vol.20: KOIAI + EMNW + NEK! + DEXCORE @ Spotify O-EAST and five Shibuya venues — Tokyo, Japan — Mar 6 2027",
+      "date": "2027-03-06",
+      "venue": "Spotify O-EAST and five Shibuya venues",
+      "city": "Tokyo",
+      "country": "Japan",
+      "bands": [
+        "A.V.E.S.T project vol.20: KOIAI",
+        "EMNW",
+        "NEK!",
+        "DEXCORE"
+      ],
+      "description": "A one day circuit across six Shibuya rooms, with KOIAI, EMNW and NEK! all in the first wave alongside DEXCORE, PassCode, Graupel and Azami. Doors 11 AM, start 12 PM. Source: https://gekirock.com/news/2026/12/avestprojectvol201stlineup.php",
+      "ticketUrl": "https://gekirock.com/news/2026/12/avest_project_vol20_1st_lineup.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcep4",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcenw",
+      "name": "MAN WITH A MISSION + Maximum the Hormone + SiM @ Yonago Convention Center BiG SHiP — Yonago, Japan — Mar 6 2027",
+      "date": "2027-03-06",
+      "venue": "A MISSION + Maximum the Hormone + SiM @ Yonago Convention Center BiG SHiP",
+      "city": "Yonago",
+      "country": "Japan",
+      "bands": [
+        "MAN"
+      ],
+      "description": "Two watch list bands on one stage: Maximum the Hormone and SiM both guest on MAN WITH A MISSION's The Circus tour in Tottori, the only announced date with two guests. 6 PM. Source: https://www.yumebanchi.jp/tour/58060/",
+      "ticketUrl": "https://www.yumebanchi.jp/tour/58060/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcenw",
+      "buckets": []
     },
     {
       "id": "1k61qurcaqx",
@@ -6645,6 +7245,27 @@
       "clickupUrl": "https://app.clickup.com/t/86bc4yu0h",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcep8",
+      "name": "Moonspell + Iotunn @ The Dome — London, UK — Mar 9 2027",
+      "date": "2027-03-09",
+      "venue": "The Dome",
+      "city": "London",
+      "state": "UK",
+      "bands": [
+        "Moonspell",
+        "Iotunn"
+      ],
+      "description": "Portuguese gothic metal veterans Moonspell play The Dome in Tufnell Park with Iotunn in support. 7 PM. Source: https://www.rocknews.co.uk/the-dome-london-gig-guide/",
+      "ticketUrl": "https://www.rocknews.co.uk/the-dome-london-gig-guide/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcep8",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -6995,6 +7616,24 @@
       ]
     },
     {
+      "id": "1k61qurcep7",
+      "name": "📀 Bruce Dickinson — PsychoGod — RELEASE — Mar 12 2027",
+      "date": "2027-03-12",
+      "venue": "PsychoGod — RELEASE",
+      "bands": [
+        "Bruce Dickinson"
+      ],
+      "description": "The Iron Maiden singer's eighth solo album lands on March 12, 2027 through BMG, seven weeks before Maiden play Tampa and West Palm Beach. Speaking In Tongues is the first single. Source:…",
+      "ticketUrl": "https://blabbermouth.net/news/bruce-dickinson-announces-psychogod-solo-album-shares-speaking-in-tongues-single",
+      "priority": "normal",
+      "isRelease": true,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcep7",
+      "buckets": [
+        "album-releases"
+      ]
+    },
+    {
       "id": "1k61qurcanm",
       "name": "DONEFOR + ALYK + LANiiDAE @ Will's Pub — Orlando, FL — Mar 12 2027",
       "date": "2027-03-12",
@@ -7219,6 +7858,26 @@
       "clickupUrl": "https://app.clickup.com/t/86bbu78nr",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcep9",
+      "name": "Turbo @ Downstairs at The Dome — London, UK — Mar 13 2027",
+      "date": "2027-03-13",
+      "venue": "Downstairs at The Dome",
+      "city": "London",
+      "state": "UK",
+      "bands": [
+        "Turbo"
+      ],
+      "description": "Turbo, one of Poland's longest running heavy metal bands, play Downstairs at The Dome. 7 PM. Source: https://www.domelondon.co.uk/whatson",
+      "ticketUrl": "https://www.domelondon.co.uk/whatson",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcep9",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -7748,6 +8407,26 @@
       ]
     },
     {
+      "id": "1k61qurceph",
+      "name": "Exumer + Haunt + Corrupt @ Whisky a Go Go — West Hollywood, CA — Mar 16 2027",
+      "date": "2027-03-16",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Exumer",
+        "Haunt",
+        "Corrupt"
+      ],
+      "description": "German thrash veterans Exumer share the Whisky with Haunt, Corrupt and Angel Fury. Tickets: https://www.whiskyagogo.com/tm-event/exumer-haunt/",
+      "ticketUrl": "https://www.whiskyagogo.com/tm-event/exumer-haunt/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurceph",
+      "buckets": []
+    },
+    {
       "id": "1k61qura0vf",
       "name": "JILUKA + The Last Ten Seconds of Life + Traitors @ Lee's Palace — Toronto, ON — Mar 16 2027",
       "date": "2027-03-16",
@@ -7976,6 +8655,26 @@
       ]
     },
     {
+      "id": "1k61qurcenv",
+      "name": "HANABIE. @ SUB LIVE — Taipei, Taiwan — Mar 19 2027",
+      "date": "2027-03-19",
+      "venue": "SUB LIVE",
+      "city": "Taipei",
+      "country": "Taiwan",
+      "bands": [
+        "HANABIE."
+      ],
+      "description": "HANABIE. bring Harajuku core back to Taiwan for a headline night on the Asia Tour 2027. Doors 7 PM, start 8 PM. Tickets: https://chihan.kktix.cc/events/k8g4re5",
+      "ticketUrl": "https://chihan.kktix.cc/events/k8g4re5",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcenv",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "86bd7mkwr",
       "name": "Metal Church + Armored Saint @ Come and Take It Live — Austin, TX — Mar 19 2027",
       "date": "2027-03-19",
@@ -8058,6 +8757,26 @@
       "clickupUrl": "https://app.clickup.com/t/86bc6twc1",
       "buckets": [
         "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurcep0",
+      "name": "Sakura Yoshida (HAGANE) @ ESAKA MUSE — Osaka, Japan — Mar 20 2027",
+      "date": "2027-03-20",
+      "venue": "ESAKA MUSE",
+      "city": "Osaka",
+      "country": "Japan",
+      "bands": [
+        "Sakura Yoshida (HAGANE)"
+      ],
+      "description": "HAGANE guitarist Sakura marks 20 years on the instrument with her first solo tour, IN TO THE SAKURA 2027. Osaka is opening night. A solo record is due in spring. Source: https://gekirock.com/news/2026/12/sakurayoshidasolo_works.php",
+      "ticketUrl": "https://gekirock.com/news/2026/12/sakura_yoshida_solo_works.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcep0",
+      "buckets": [
+        "japanese-metal"
       ]
     },
     {
@@ -8670,6 +9389,26 @@
       "clickupUrl": "https://app.clickup.com/t/86bd55prr",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcep1",
+      "name": "Sakura Yoshida (HAGANE) @ Electric Lady Land — Nagoya, Japan — Mar 26 2027",
+      "date": "2027-03-26",
+      "venue": "Electric Lady Land",
+      "city": "Nagoya",
+      "country": "Japan",
+      "bands": [
+        "Sakura Yoshida (HAGANE)"
+      ],
+      "description": "The Nagoya night of IN TO THE SAKURA 2027, the solo tour from HAGANE guitarist Sakura. Source: https://gekirock.com/news/2026/12/sakurayoshidasolo_works.php",
+      "ticketUrl": "https://gekirock.com/news/2026/12/sakura_yoshida_solo_works.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcep1",
+      "buckets": [
+        "japanese-metal"
       ]
     },
     {
@@ -9376,6 +10115,26 @@
       ]
     },
     {
+      "id": "1k61qurcep2",
+      "name": "Sakura Yoshida (HAGANE) @ Shinjuku ReNY — Tokyo, Japan — Apr 3 2027",
+      "date": "2027-04-03",
+      "venue": "Shinjuku ReNY",
+      "city": "Tokyo",
+      "country": "Japan",
+      "bands": [
+        "Sakura Yoshida (HAGANE)"
+      ],
+      "description": "The Tokyo finale of IN TO THE SAKURA 2027, a week before HAGANE head to Europe. Source: https://gekirock.com/news/2026/12/sakurayoshidasolo_works.php",
+      "ticketUrl": "https://gekirock.com/news/2026/12/sakura_yoshida_solo_works.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcep2",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "1k61qurc79k",
       "name": "ZILQY + DEVILOOF @ Electric Lady Land — Nagoya, Japan — Apr 3 2027",
       "date": "2027-04-03",
@@ -9750,6 +10509,25 @@
       ]
     },
     {
+      "id": "1k61qurccyn",
+      "name": "HEAD PHONES PRESIDENT + exist†trace @ El Foro 1869 — Mexico City, Mexico — Apr 9 2027",
+      "date": "2027-04-09",
+      "venue": "El Foro 1869",
+      "city": "Mexico City",
+      "country": "Mexico",
+      "bands": [
+        "HEAD PHONES PRESIDENT",
+        "exist†trace"
+      ],
+      "description": "Mexico City opens Power Rock Voices, a six country Latin American run pairing HEAD PHONES PRESIDENT with all female band exist†trace, who have never played the region before. Source: https://exist-trace.com/live/",
+      "ticketUrl": "https://exist-trace.com/live/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurccyn",
+      "buckets": []
+    },
+    {
       "id": "86bd7mkwv",
       "name": "Delta Sleep @ Come and Take It Live — Austin, TX — Apr 9 2027",
       "date": "2027-04-09",
@@ -9934,6 +10712,25 @@
       "buckets": [
         "florida-metal-scene"
       ]
+    },
+    {
+      "id": "1k61qurccyp",
+      "name": "HEAD PHONES PRESIDENT + exist†trace @ Ace of Spades — Bogotá, Colombia — Apr 11 2027",
+      "date": "2027-04-11",
+      "venue": "Ace of Spades",
+      "city": "Bogotá",
+      "country": "Colombia",
+      "bands": [
+        "HEAD PHONES PRESIDENT",
+        "exist†trace"
+      ],
+      "description": "Two Japanese heavy bands fronted by women share the bill in Bogotá on the Power Rock Voices tour. 6 PM. Source: https://www.ritstore.agency/ja/event-details/head-phones-president-exist-trace-power-rock-voices-bogota",
+      "ticketUrl": "https://www.ritstore.agency/ja/event-details/head-phones-president-exist-trace-power-rock-voices-bogota",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurccyp",
+      "buckets": []
     },
     {
       "id": "1k61qurcc49",
@@ -10219,6 +11016,26 @@
       ]
     },
     {
+      "id": "1k61qurcepj",
+      "name": "Priest + Julien-K + Aeternum @ Whisky a Go Go — West Hollywood, CA — Apr 15 2027",
+      "date": "2027-04-15",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Priest",
+        "Julien-K",
+        "Aeternum"
+      ],
+      "description": "A dark electronic night on the Strip with Sweden's Priest, Julien-K, Aeternum and Oblivion Inc. Tickets: https://www.whiskyagogo.com/tm-event/priest-julien-k-aeternum/",
+      "ticketUrl": "https://www.whiskyagogo.com/tm-event/priest-julien-k-aeternum/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcepj",
+      "buckets": []
+    },
+    {
       "id": "1k61qurcanp",
       "name": "Our Lady Peace + Sponge @ The Ritz Ybor — Tampa, FL — Apr 15 2027",
       "date": "2027-04-15",
@@ -10429,6 +11246,45 @@
       ]
     },
     {
+      "id": "1k61qurcepk",
+      "name": "Doro Pesch + Headhunter + Angel Fury @ Whisky a Go Go — West Hollywood, CA — Apr 17 2027",
+      "date": "2027-04-17",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Doro Pesch",
+        "Headhunter",
+        "Angel Fury"
+      ],
+      "description": "The Metal Queen in a small room. Doro Pesch plays the Whisky with Headhunter, Angel Fury and Prima Donna Rising. Tickets: https://www.whiskyagogo.com/tm-event/doro-pesch-of-warlock/",
+      "ticketUrl": "https://www.whiskyagogo.com/tm-event/doro-pesch-of-warlock/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcepk",
+      "buckets": []
+    },
+    {
+      "id": "1k61qurccyq",
+      "name": "HEAD PHONES PRESIDENT + exist†trace @ Vichama Conciertos — Lima, Peru — Apr 17 2027",
+      "date": "2027-04-17",
+      "venue": "Vichama Conciertos",
+      "city": "Lima",
+      "country": "Peru",
+      "bands": [
+        "HEAD PHONES PRESIDENT",
+        "exist†trace"
+      ],
+      "description": "The Power Rock Voices tour brings HEAD PHONES PRESIDENT and exist†trace to Lima. 6 PM. Source: https://www.ritstore.agency/ja/event-details/head-phones-president-exist-trace-power-rock-voices-lima",
+      "ticketUrl": "https://www.ritstore.agency/ja/event-details/head-phones-president-exist-trace-power-rock-voices-lima",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurccyq",
+      "buckets": []
+    },
+    {
       "id": "1k61qurcbe7",
       "name": "Risky Melody @ Wild at Heart — Berlin, Germany — Apr 17 2027",
       "date": "2027-04-17",
@@ -10613,6 +11469,43 @@
       ]
     },
     {
+      "id": "1k61qurccyr",
+      "name": "HEAD PHONES PRESIDENT + exist†trace @ Burning House — São Paulo, Brazil — Apr 18 2027",
+      "date": "2027-04-18",
+      "venue": "Burning House",
+      "city": "São Paulo",
+      "country": "Brazil",
+      "bands": [
+        "HEAD PHONES PRESIDENT",
+        "exist†trace"
+      ],
+      "description": "São Paulo gets the only Brazilian night of the Power Rock Voices tour with HEAD PHONES PRESIDENT and exist†trace. 6 PM. Source: https://www.ritstore.agency/en/event-details/head-phones-president-exist-trace-power-rock-voices-sao-paulo",
+      "ticketUrl": "https://www.ritstore.agency/en/event-details/head-phones-president-exist-trace-power-rock-voices-sao-paulo",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurccyr",
+      "buckets": []
+    },
+    {
+      "id": "1k61qurccye",
+      "name": "ZERA @ EXPIRAT — Bucharest, Romania — Apr 18 2027",
+      "date": "2027-04-18",
+      "venue": "EXPIRAT",
+      "city": "Bucharest",
+      "country": "Romania",
+      "bands": [
+        "ZERA"
+      ],
+      "description": "Bucharest opens NOCTURNE, the first full European tour for ZERA, a Japanese visual kei band working in symphonic metal. Source: https://www.killingdazemgmt.com/",
+      "ticketUrl": "https://www.killingdazemgmt.com/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurccye",
+      "buckets": []
+    },
+    {
       "id": "1k61qurby1z",
       "name": "Four Year Strong @ FIVE — Jacksonville, FL — Apr 18 2027",
       "date": "2027-04-18",
@@ -10755,6 +11648,26 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/1k61qurbup9",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurccyf",
+      "name": "ZERA @ Tiivistämö — Helsinki, Finland — Apr 21 2027",
+      "date": "2027-04-21",
+      "venue": "Tiivistämö",
+      "city": "Helsinki",
+      "country": "Finland",
+      "bands": [
+        "ZERA"
+      ],
+      "description": "ZERA bring symphonic metal and visual kei theater to Helsinki on the NOCTURNE tour. 7 PM. Source: https://www.killingdazemgmt.com/",
+      "ticketUrl": "https://www.killingdazemgmt.com/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurccyf",
       "buckets": [
         "interesting-elsewhere"
       ]
@@ -10937,6 +11850,26 @@
       ]
     },
     {
+      "id": "1k61qurccyg",
+      "name": "ZERA @ Hybrydy — Warsaw, Poland — Apr 23 2027",
+      "date": "2027-04-23",
+      "venue": "Hybrydy",
+      "city": "Warsaw",
+      "country": "Poland",
+      "bands": [
+        "ZERA"
+      ],
+      "description": "Japanese visual kei band ZERA play Warsaw on NOCTURNE, their first full European tour. Source: https://www.killingdazemgmt.com/",
+      "ticketUrl": "https://www.killingdazemgmt.com/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurccyg",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "1k61qurcbeb",
       "name": "Risky Melody @ Zauberberg — Passau, Germany — Apr 23 2027",
       "date": "2027-04-23",
@@ -10996,6 +11929,43 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/1k61qurbupb",
+      "buckets": []
+    },
+    {
+      "id": "1k61qurcepm",
+      "name": "Robby Krieger @ Whisky a Go Go — West Hollywood, CA — Apr 24 2027",
+      "date": "2027-04-24",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Robby Krieger"
+      ],
+      "description": "The Doors guitarist returns to the club where the band held its 1966 residency. Tickets: https://www.whiskyagogo.com/tm-event/robby-krieger-of-the-doors-4/",
+      "ticketUrl": "https://www.whiskyagogo.com/tm-event/robby-krieger-of-the-doors-4/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcepm",
+      "buckets": []
+    },
+    {
+      "id": "1k61qurccyt",
+      "name": "HEAD PHONES PRESIDENT + exist†trace @ Teatro Cousiño — Santiago, Chile — Apr 24 2027",
+      "date": "2027-04-24",
+      "venue": "Teatro Cousiño",
+      "city": "Santiago",
+      "country": "Chile",
+      "bands": [
+        "HEAD PHONES PRESIDENT",
+        "exist†trace"
+      ],
+      "description": "HEAD PHONES PRESIDENT and exist†trace play Santiago on the Power Rock Voices tour. Source: https://anza.jp/",
+      "ticketUrl": "https://anza.jp/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurccyt",
       "buckets": []
     },
     {
@@ -11060,6 +12030,45 @@
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/1k61qurbupc",
       "buckets": []
+    },
+    {
+      "id": "1k61qurccyu",
+      "name": "HEAD PHONES PRESIDENT + exist†trace @ Gier Music Club — Buenos Aires, Argentina — Apr 25 2027",
+      "date": "2027-04-25",
+      "venue": "Gier Music Club",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "bands": [
+        "HEAD PHONES PRESIDENT",
+        "exist†trace"
+      ],
+      "description": "Buenos Aires closes the Power Rock Voices tour with HEAD PHONES PRESIDENT and exist†trace. Source: https://anza.jp/",
+      "ticketUrl": "https://anza.jp/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurccyu",
+      "buckets": []
+    },
+    {
+      "id": "1k61qurccyh",
+      "name": "ZERA @ Randal Club — Bratislava, Slovakia — Apr 25 2027",
+      "date": "2027-04-25",
+      "venue": "Randal Club",
+      "city": "Bratislava",
+      "country": "Slovakia",
+      "bands": [
+        "ZERA"
+      ],
+      "description": "ZERA's NOCTURNE tour reaches Bratislava. 7 PM. Source: https://www.killingdazemgmt.com/",
+      "ticketUrl": "https://www.killingdazemgmt.com/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurccyh",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
     },
     {
       "id": "1k61qurcbec",
@@ -11160,6 +12169,26 @@
       "clickupUrl": "https://app.clickup.com/t/1k61qurc246",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurccyj",
+      "name": "ZERA @ The Underworld — London, UK — Apr 27 2027",
+      "date": "2027-04-27",
+      "venue": "The Underworld",
+      "city": "London",
+      "state": "UK",
+      "bands": [
+        "ZERA"
+      ],
+      "description": "ZERA play The Underworld in Camden, the only UK date on their first full European tour. 7 PM. Source: https://dice.fm/event/8vem7v-zera-27th-apr-the-underworld-london-tickets",
+      "ticketUrl": "https://dice.fm/event/8vem7v-zera-27th-apr-the-underworld-london-tickets",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurccyj",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -11364,6 +12393,26 @@
       ]
     },
     {
+      "id": "1k61qurccyk",
+      "name": "ZERA @ Club Volta — Cologne, Germany — Apr 29 2027",
+      "date": "2027-04-29",
+      "venue": "Club Volta",
+      "city": "Cologne",
+      "country": "Germany",
+      "bands": [
+        "ZERA"
+      ],
+      "description": "Cologne is the last club night of ZERA's NOCTURNE tour before the band head to Naples. Source: https://www.killingdazemgmt.com/",
+      "ticketUrl": "https://www.killingdazemgmt.com/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurccyk",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "1k61qurbung",
       "name": "Judas Priest + In This Moment @ MGM Music Hall at Fenway — Boston, MA — Apr 29 2027",
       "date": "2027-04-29",
@@ -11548,6 +12597,24 @@
       ]
     },
     {
+      "id": "1k61qurccym",
+      "name": "ZERA @ Napoli Comicon — Naples, Italy — May 1-2 2027",
+      "date": "2027-05-01",
+      "venue": "Napoli Comicon",
+      "city": "Naples",
+      "country": "Italy — May 1-2 2027",
+      "bands": [
+        "ZERA"
+      ],
+      "description": "ZERA finish their first full European tour with appearances at Napoli Comicon. Source: https://www.killingdazemgmt.com/",
+      "ticketUrl": "https://www.killingdazemgmt.com/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurccym",
+      "buckets": []
+    },
+    {
       "id": "1k61qurbupk",
       "name": "The HU + Apocalyptica + SKÁLD @ Roxian Theatre — McKees Rocks, PA — May 1 2027",
       "date": "2027-05-01",
@@ -11649,6 +12716,25 @@
       ]
     },
     {
+      "id": "1k61qurcepn",
+      "name": "Wig Wam + American Jetset @ Whisky a Go Go — West Hollywood, CA — May 2 2027",
+      "date": "2027-05-02",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Wig Wam",
+        "American Jetset"
+      ],
+      "description": "Norwegian glam rockers Wig Wam play the Whisky with American Jetset. Tickets: https://www.whiskyagogo.com/tm-event/wig-wam/",
+      "ticketUrl": "https://www.whiskyagogo.com/tm-event/wig-wam/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcepn",
+      "buckets": []
+    },
+    {
       "id": "1k61qurbupm",
       "name": "The HU + Apocalyptica + SKÁLD @ Empire Live — Albany, NY — May 2 2027",
       "date": "2027-05-02",
@@ -11726,6 +12812,27 @@
       "clickupUrl": "https://app.clickup.com/t/1k61qurb57k",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcepe",
+      "name": "Seven Spires + Aether Realm @ Come and Take It Live — Austin, TX — May 4 2027",
+      "date": "2027-05-04",
+      "venue": "Come and Take It Live",
+      "city": "Austin",
+      "state": "TX",
+      "bands": [
+        "Seven Spires",
+        "Aether Realm"
+      ],
+      "description": "The Pale Bones and Bloodshed Tour reaches Austin two nights after its Orlando stop. 6 PM, all ages. Source: https://comeandtakeitproductions.com/calendar/",
+      "ticketUrl": "https://comeandtakeitproductions.com/calendar/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcepe",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -11867,6 +12974,70 @@
       "clickupUrl": "https://app.clickup.com/t/86bbu798w",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcepp",
+      "name": "Michael Monroe + Tuk Smith & The Restless Hearts + Blaze Francisco @ Whisky a Go Go — West Hollywood, CA — May 5 2027",
+      "date": "2027-05-05",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Michael Monroe",
+        "Tuk Smith",
+        "The Restless Hearts",
+        "Blaze Francisco"
+      ],
+      "description": "The Hanoi Rocks frontman on the Sunset Strip, with Tuk Smith & The Restless Hearts and Blaze Francisco. Tickets: https://www.whiskyagogo.com/tm-event/michael-monroe/",
+      "ticketUrl": "https://www.whiskyagogo.com/tm-event/michael-monroe/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcepp",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurcepf",
+      "name": "Point North @ Come and Take It Live — Austin, TX — May 5 2027",
+      "date": "2027-05-05",
+      "venue": "Come and Take It Live",
+      "city": "Austin",
+      "state": "TX",
+      "bands": [
+        "Point North"
+      ],
+      "description": "Point North play Austin on The Monument World Tour. 6:30 PM, all ages. Source: https://comeandtakeitproductions.com/calendar/",
+      "ticketUrl": "https://comeandtakeitproductions.com/calendar/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcepf",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurccy0",
+      "name": "Cursive + Small Brown Bike @ Jack Rabbits — Jacksonville, FL — May 5 2027",
+      "date": "2027-05-05",
+      "venue": "Jack Rabbits",
+      "city": "Jacksonville",
+      "state": "FL",
+      "bands": [
+        "Cursive",
+        "Small Brown Bike"
+      ],
+      "description": "Cursive open a five night Florida run on the Return To Happy Hollow tour, marking 20 years of the album. Michigan post hardcore band Small Brown Bike support. Source:…",
+      "ticketUrl": "https://music.mxdwn.com/2026/11/16/news/cursive-announces-spring-2027-return-to-happy-hollow-north-american-tour-dates/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurccy0",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -12075,6 +13246,27 @@
       ]
     },
     {
+      "id": "1k61qurccy1",
+      "name": "Cursive + Small Brown Bike @ Bayboro Brewing Co. — St. Petersburg, FL — May 6 2027",
+      "date": "2027-05-06",
+      "venue": "Bayboro Brewing Co.",
+      "city": "St. Petersburg",
+      "state": "FL",
+      "bands": [
+        "Cursive",
+        "Small Brown Bike"
+      ],
+      "description": "The Return To Happy Hollow tour stops in St. Petersburg with Small Brown Bike in support. 7 PM. Source: https://www.eventbrite.com/e/cursive-happy-hollow-20th-anniversary-tickets-2004613317395",
+      "ticketUrl": "https://www.eventbrite.com/e/cursive-happy-hollow-20th-anniversary-tickets-2004613317395",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurccy1",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "1k61qurcar4",
       "name": "The Chats + Chain Whip + Gymshorts @ The Ranch Concert Hall & Saloon — Fort Myers, FL — May 6 2027",
       "date": "2027-05-06",
@@ -12154,6 +13346,48 @@
       "clickupUrl": "https://app.clickup.com/t/86bd2zpw8",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcepq",
+      "name": "Slaughter and the Dogs + Dr. Know @ Whisky a Go Go — West Hollywood, CA — May 7 2027",
+      "date": "2027-05-07",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Slaughter and the Dogs",
+        "Dr. Know"
+      ],
+      "description": "First wave Manchester punks Slaughter and the Dogs meet Oxnard hardcore's Dr. Know, with a full undercard. Tickets: https://www.whiskyagogo.com/tm-event/slaughter-and-the-dogs-dr-know/",
+      "ticketUrl": "https://www.whiskyagogo.com/tm-event/slaughter-and-the-dogs-dr-know/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcepq",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurccy2",
+      "name": "Cursive + Small Brown Bike @ The Social — Orlando, FL — May 7 2027",
+      "date": "2027-05-07",
+      "venue": "The Social",
+      "city": "Orlando",
+      "state": "FL",
+      "bands": [
+        "Cursive",
+        "Small Brown Bike"
+      ],
+      "description": "Cursive bring the 20th anniversary of Happy Hollow to downtown Orlando with Small Brown Bike in support. Source: https://music.mxdwn.com/2026/11/16/news/cursive-announces-spring-2027-return-to-happy-hollow-north-american-tour-dates/",
+      "ticketUrl": "https://music.mxdwn.com/2026/11/16/news/cursive-announces-spring-2027-return-to-happy-hollow-north-american-tour-dates/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurccy2",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -12253,6 +13487,27 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/1k61qurc56b",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurccy3",
+      "name": "Cursive + Small Brown Bike @ Las Rosas — Miami, FL — May 8 2027",
+      "date": "2027-05-08",
+      "venue": "Las Rosas",
+      "city": "Miami",
+      "state": "FL",
+      "bands": [
+        "Cursive",
+        "Small Brown Bike"
+      ],
+      "description": "Cursive play the Las Rosas back room on the Return To Happy Hollow tour, with Small Brown Bike in support. Source: https://music.mxdwn.com/2026/11/16/news/cursive-announces-spring-2027-return-to-happy-hollow-north-american-tour-dates/",
+      "ticketUrl": "https://music.mxdwn.com/2026/11/16/news/cursive-announces-spring-2027-return-to-happy-hollow-north-american-tour-dates/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurccy3",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -12400,6 +13655,25 @@
       "buckets": [
         "florida-metal-scene"
       ]
+    },
+    {
+      "id": "1k61qurccy4",
+      "name": "Cursive + Small Brown Bike @ Geeks — Gainesville, FL — May 9 2027",
+      "date": "2027-05-09",
+      "venue": "Geeks",
+      "city": "Gainesville",
+      "state": "FL",
+      "bands": [
+        "Cursive",
+        "Small Brown Bike"
+      ],
+      "description": "Gainesville closes the Florida run of Cursive's Return To Happy Hollow tour, with Small Brown Bike in support. Source: https://concertful.com/tour/small-brown-bike/",
+      "ticketUrl": "https://concertful.com/tour/small-brown-bike/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurccy4",
+      "buckets": []
     },
     {
       "id": "1k61qurcar7",
@@ -12802,6 +14076,26 @@
       ]
     },
     {
+      "id": "1k61qurcepg",
+      "name": "Powerman 5000 @ Come and Take It Live — Austin, TX — May 14 2027",
+      "date": "2027-05-14",
+      "venue": "Come and Take It Live",
+      "city": "Austin",
+      "state": "TX",
+      "bands": [
+        "Powerman 5000"
+      ],
+      "description": "Powerman 5000 land in Austin a week after their Fort Myers date. 6 PM, all ages. Source: https://comeandtakeitproductions.com/calendar/",
+      "ticketUrl": "https://comeandtakeitproductions.com/calendar/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcepg",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "1k61qurbuqn",
       "name": "Boardwalk Rock 2027 @ Ocean City Boardwalk — Ocean City, MD — May 14-16 2027",
       "date": "2027-05-14",
@@ -13184,6 +14478,26 @@
       ]
     },
     {
+      "id": "1k61qurcepr",
+      "name": "Powerman 5000 + Aesthetic Perfection + A Killer's Confession @ Whisky a Go Go — West Hollywood, CA — May 22 2027",
+      "date": "2027-05-22",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Powerman 5000",
+        "Aesthetic Perfection",
+        "A Killer's Confession"
+      ],
+      "description": "Powerman 5000 bring the May run to the Whisky with Aesthetic Perfection and A Killer's Confession. Tickets: https://www.whiskyagogo.com/tm-event/powerman-5000-aesthetic-perfection-a-killers-confession-featuring-former-members-of-mushroomhead/",
+      "ticketUrl": "https://www.whiskyagogo.com/tm-event/powerman-5000-aesthetic-perfection-a-killers-confession-featuring-former-members-of-mushroomhead/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcepr",
+      "buckets": []
+    },
+    {
       "id": "1k61qurcarn",
       "name": "SAKI + Maki Oyama @ Rockateria — Sendai, Japan — May 22 2027",
       "date": "2027-05-22",
@@ -13258,6 +14572,26 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/1k61qurbuny",
+      "buckets": []
+    },
+    {
+      "id": "1k61qurcept",
+      "name": "Vreid + Exmortus + Syn Absence @ Whisky a Go Go — West Hollywood, CA — May 27 2027",
+      "date": "2027-05-27",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Vreid",
+        "Exmortus",
+        "Syn Absence"
+      ],
+      "description": "Norwegian black metal from Vreid and California shred from Exmortus, with Syn Absence, Diabology, Voices of Ruin and Apostles of Black Death. Tickets: https://www.whiskyagogo.com/tm-event/vreid-exmortus/",
+      "ticketUrl": "https://www.whiskyagogo.com/tm-event/vreid-exmortus/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcept",
       "buckets": []
     },
     {
@@ -13496,6 +14830,24 @@
       "buckets": [
         "japanese-metal"
       ]
+    },
+    {
+      "id": "1k61qurcepu",
+      "name": "Murderdolls @ Whisky a Go Go — West Hollywood, CA — Jun 4 2027",
+      "date": "2027-06-04",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Murderdolls"
+      ],
+      "description": "The first US show from the reunited Murderdolls, with Wednesday 13, Acey Slade and Eric Griffin marking 25 years of Beyond the Valley of the Murderdolls and paying tribute to Joey Jordison and Ben Graves. Download and Graspop follow later in June. Source:…",
+      "ticketUrl": "https://blabbermouth.net/news/reunited-murderdolls-announce-first-u-s-concert",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcepu",
+      "buckets": []
     },
     {
       "id": "1k61qurcarp",
@@ -13752,6 +15104,29 @@
       "clickupUrl": "https://app.clickup.com/t/86bd9jrw1",
       "buckets": [
         "key-festivals"
+      ]
+    },
+    {
+      "id": "1k61qurcepv",
+      "name": "Love/Hate + Rebels Opera + Prima Donna Rising @ Whisky a Go Go — West Hollywood, CA — Jun 12 2027",
+      "date": "2027-06-12",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Love",
+        "Hate",
+        "Rebels Opera",
+        "Prima Donna Rising"
+      ],
+      "description": "Hollywood hard rockers Love/Hate back on home turf, with Rebels Opera, Prima Donna Rising and Beowulf Project. Tickets: https://www.whiskyagogo.com/tm-event/love-hate/",
+      "ticketUrl": "https://www.whiskyagogo.com/tm-event/love-hate/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcepv",
+      "buckets": [
+        "japanese-metal"
       ]
     },
     {
@@ -14149,6 +15524,26 @@
       ]
     },
     {
+      "id": "1k61qurcepw",
+      "name": "Pretty Boy Floyd + Jetboy + Foxy Roxx @ Whisky a Go Go — West Hollywood, CA — Jun 24 2027",
+      "date": "2027-06-24",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Pretty Boy Floyd",
+        "Jetboy",
+        "Foxy Roxx"
+      ],
+      "description": "Strip era glam with Pretty Boy Floyd, Jetboy, Foxy Roxx, White Trash Stars and Philthy Rych. Tickets: https://www.whiskyagogo.com/tm-event/pretty-boy-floyd-jetboy-foxy-roxx-white-trash-stars/",
+      "ticketUrl": "https://www.whiskyagogo.com/tm-event/pretty-boy-floyd-jetboy-foxy-roxx-white-trash-stars/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcepw",
+      "buckets": []
+    },
+    {
       "id": "1k61qurc561",
       "name": "Florida Rules Fest 2027 @ The Noise Box — Brandon (Tampa), FL — Jun 25-26 2027",
       "date": "2027-06-25",
@@ -14188,6 +15583,65 @@
       "buckets": [
         "key-festivals"
       ]
+    },
+    {
+      "id": "1k61qurcepx",
+      "name": "Rhino Bucket + Spread Eagle + Hellbourne @ Whisky a Go Go — West Hollywood, CA — Jun 25 2027",
+      "date": "2027-06-25",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Rhino Bucket",
+        "Spread Eagle",
+        "Hellbourne"
+      ],
+      "description": "Rhino Bucket and Spread Eagle split a hard rock bill with Hellbourne and Prima Donna Rising. Tickets: https://www.whiskyagogo.com/tm-event/rhino-bucket-spread-eagle/",
+      "ticketUrl": "https://www.whiskyagogo.com/tm-event/rhino-bucket-spread-eagle/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcepx",
+      "buckets": []
+    },
+    {
+      "id": "1k61qurcepy",
+      "name": "Donnie Vie + Ted Poley + Evolution Eden @ Whisky a Go Go — West Hollywood, CA — Jun 26 2027",
+      "date": "2027-06-26",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Donnie Vie",
+        "Ted Poley",
+        "Evolution Eden"
+      ],
+      "description": "Two voices of late eighties melodic rock: Donnie Vie of Enuff Z'Nuff and Ted Poley of Danger Danger, with Evolution Eden. Tickets: https://www.whiskyagogo.com/tm-event/donnie-vie-of-enuff-z-nuff-ted-poley-of-danger-danger/",
+      "ticketUrl": "https://www.whiskyagogo.com/tm-event/donnie-vie-of-enuff-z-nuff-ted-poley-of-danger-danger/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcepy",
+      "buckets": []
+    },
+    {
+      "id": "1k61qurcepz",
+      "name": "Enuff Z'Nuff + Little City @ Whisky a Go Go — West Hollywood, CA — Jun 27 2027",
+      "date": "2027-06-27",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Enuff Z'Nuff",
+        "Little City"
+      ],
+      "description": "Enuff Z'Nuff headline the Whisky the night after founding singer Donnie Vie plays the same stage. Little City, Chuck W. Chapman and Dano open. Tickets: https://www.whiskyagogo.com/tm-event/enuff-znuff/",
+      "ticketUrl": "https://www.whiskyagogo.com/tm-event/enuff-znuff/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcepz",
+      "buckets": []
     },
     {
       "id": "86bd54vvg",
@@ -14487,6 +15941,26 @@
       ]
     },
     {
+      "id": "1k61qurceq0",
+      "name": "Orgy + Karma Hitlist + Sophia Mengrosso @ Whisky a Go Go — West Hollywood, CA — Jul 9 2027",
+      "date": "2027-07-09",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Orgy",
+        "Karma Hitlist",
+        "Sophia Mengrosso"
+      ],
+      "description": "Orgy return to the Whisky with Karma Hitlist and Sophia Mengrosso. Tickets: https://www.whiskyagogo.com/tm-event/orgy-2/",
+      "ticketUrl": "https://www.whiskyagogo.com/tm-event/orgy-2/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurceq0",
+      "buckets": []
+    },
+    {
       "id": "1k61qurc4j8",
       "name": "Stryper @ Aztec Theatre — San Antonio, TX — Jul 23 2027",
       "date": "2027-07-23",
@@ -14664,6 +16138,24 @@
       "buckets": [
         "key-festivals"
       ]
+    },
+    {
+      "id": "1k61qurceq1",
+      "name": "Michael Sweet (solo acoustic) @ Whisky a Go Go — West Hollywood, CA — Sep 2 2027",
+      "date": "2027-09-02",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Michael Sweet (solo acoustic)"
+      ],
+      "description": "The Stryper frontman plays a solo acoustic night on the Strip. Tickets: https://www.whiskyagogo.com/tm-event/michael-sweet-of-stryper-solo-acoustic/",
+      "ticketUrl": "https://www.whiskyagogo.com/tm-event/michael-sweet-of-stryper-solo-acoustic/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurceq1",
+      "buckets": []
     },
     {
       "id": "86bcb0z99",
