@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-28T07:01:37.924Z",
+  "fetchedAt": "2026-12-29T07:01:35.617Z",
   "channels": {
     "tmc": {
       "handle": "@themusiccitiespodcast",
       "channelId": "UCAvi7dTuTLh9RWp55ikyglg",
       "title": "The Music Cities ",
       "subscriberCount": 160000,
-      "videoCount": 386,
+      "videoCount": 388,
       "recentLongform": [
         {
           "id": "e4JYK8of7cM",
@@ -313,43 +313,77 @@
           },
           "duration": "PT1M26S",
           "durationSeconds": 86
-        },
+        }
+      ],
+      "recentShorts": [
         {
-          "id": "yRl02bzQ0V0",
-          "title": "Himari Tsukishiro and BRIDEAR: Recording with Fredrik | フレドリックとの録音",
-          "publishedAt": "2026-12-01T12:07:37Z",
+          "id": "67aTnXvuaqU",
+          "title": "Keeping the Band Together Is the Toughest Part | TSUKI STRUCK",
+          "publishedAt": "2026-12-28T22:04:45Z",
           "thumbnails": {
             "default": {
-              "url": "https://i.ytimg.com/vi/yRl02bzQ0V0/default.jpg",
+              "url": "https://i.ytimg.com/vi/67aTnXvuaqU/default.jpg",
               "width": 120,
               "height": 90
             },
             "medium": {
-              "url": "https://i.ytimg.com/vi/yRl02bzQ0V0/mqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/67aTnXvuaqU/mqdefault.jpg",
               "width": 320,
               "height": 180
             },
             "high": {
-              "url": "https://i.ytimg.com/vi/yRl02bzQ0V0/hqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/67aTnXvuaqU/hqdefault.jpg",
               "width": 480,
               "height": 360
             },
             "standard": {
-              "url": "https://i.ytimg.com/vi/yRl02bzQ0V0/sddefault.jpg",
+              "url": "https://i.ytimg.com/vi/67aTnXvuaqU/sddefault.jpg",
               "width": 640,
               "height": 480
             },
             "maxres": {
-              "url": "https://i.ytimg.com/vi/yRl02bzQ0V0/maxresdefault.jpg",
+              "url": "https://i.ytimg.com/vi/67aTnXvuaqU/maxresdefault.jpg",
               "width": 1280,
               "height": 720
             }
           },
-          "duration": "PT2M14S",
-          "durationSeconds": 134
-        }
-      ],
-      "recentShorts": [
+          "duration": "PT40S",
+          "durationSeconds": 40
+        },
+        {
+          "id": "1bZWjvJhH40",
+          "title": "No better room for Sabaton | Fort Lauderdale live review",
+          "publishedAt": "2026-12-28T18:06:19Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/1bZWjvJhH40/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/1bZWjvJhH40/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/1bZWjvJhH40/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/1bZWjvJhH40/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/1bZWjvJhH40/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "duration": "PT1M7S",
+          "durationSeconds": 67
+        },
         {
           "id": "pal67G2eHBk",
           "title": "The Facebook pages that repost Japanese bands | Himari Tsukishiro of Isiliel",
@@ -796,40 +830,6 @@
           },
           "duration": "PT1M11S",
           "durationSeconds": 71
-        },
-        {
-          "id": "Whb3ptrDkkM",
-          "title": "Bridear at Shinjuku Antiknock",
-          "publishedAt": "2026-12-01T05:13:03Z",
-          "thumbnails": {
-            "default": {
-              "url": "https://i.ytimg.com/vi/Whb3ptrDkkM/default.jpg",
-              "width": 120,
-              "height": 90
-            },
-            "medium": {
-              "url": "https://i.ytimg.com/vi/Whb3ptrDkkM/mqdefault.jpg",
-              "width": 320,
-              "height": 180
-            },
-            "high": {
-              "url": "https://i.ytimg.com/vi/Whb3ptrDkkM/hqdefault.jpg",
-              "width": 480,
-              "height": 360
-            },
-            "standard": {
-              "url": "https://i.ytimg.com/vi/Whb3ptrDkkM/sddefault.jpg",
-              "width": 640,
-              "height": 480
-            },
-            "maxres": {
-              "url": "https://i.ytimg.com/vi/Whb3ptrDkkM/maxresdefault.jpg",
-              "width": 1280,
-              "height": 720
-            }
-          },
-          "duration": "PT38S",
-          "durationSeconds": 38
         }
       ]
     },
