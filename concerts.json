@@ -1,67 +1,6 @@
 {
-  "generatedAt": "2026-12-29T07:01:25.573Z",
+  "generatedAt": "2026-12-30T07:01:26.303Z",
   "entries": [
-    {
-      "id": "86bcrmhe8",
-      "name": "Sevendust @ Ferg's Pavilion — St. Petersburg, FL — Dec 29 2026",
-      "date": "2026-12-29",
-      "venue": "Ferg's Pavilion",
-      "city": "St. Petersburg",
-      "state": "FL",
-      "bands": [
-        "Sevendust"
-      ],
-      "description": "Sevendust headline a night at Ferg's Concert Pavilion in St. Petersburg, 7:00 PM show. Tickets: https://www.eventworld.com/sevendust-saint-petersburg-tickets-12-29-2026/event/580561",
-      "ticketUrl": "https://www.eventworld.com/sevendust-saint-petersburg-tickets-12-29-2026/event/580561",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bcrmhe8",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "1k61qura1b6",
-      "name": "Concealer + xcalderax + Covenant @ Conduit — Winter Park (Orlando), FL — Dec 29 2026",
-      "date": "2026-12-29",
-      "venue": "Conduit",
-      "city": "Winter Park (Orlando)",
-      "state": "FL",
-      "bands": [
-        "Concealer",
-        "xcalderax",
-        "Covenant"
-      ],
-      "description": "The 4th Annual End of Year Showcase: Concealer, xcalderax, Covenant, Faith, False Alarm, fingerswoventogether, Helvetica and Lifechord send the year out loud.",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/1k61qura1b6",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bd5hkqt",
-      "name": "White Lion + Guilty as Charged + Stonebreed @ Whisky a Go Go — West Hollywood, CA — Dec 29 2026",
-      "date": "2026-12-29",
-      "venue": "Whisky a Go Go",
-      "city": "West Hollywood",
-      "state": "CA",
-      "bands": [
-        "White Lion",
-        "Guilty as Charged",
-        "Stonebreed"
-      ],
-      "description": "White Lion with Guilty as Charged, Stonebreed, Stacy Kim J and Amy Schugar. Doors 6 PM.",
-      "ticketUrl": "https://www.whiskyagogo.com/calendar/",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd5hkqt",
-      "buckets": []
-    },
     {
       "id": "1k61qurcenm",
       "name": "My Sister's House Benefit: Doolittle + Descry + Pure @ Conduit — Winter Park (Orlando), FL — Dec 30 2026",
@@ -125,6 +64,22 @@
       "buckets": [
         "florida-metal-scene"
       ]
+    },
+    {
+      "id": "86baqty65",
+      "name": "Yngwie Malmsteen — new solo album (TBD 2026) — verify title/date",
+      "date": "2026-12-31",
+      "venue": "new solo album (TBD 2026) — verify title/date",
+      "bands": [
+        "Yngwie Malmsteen"
+      ],
+      "description": "Yngwie confirmed at Monsters of Rock Brazil (April 2026) that he had just wrapped recording a new solo album. Described as \"very neoclassical,\" 46 min runtime (single vinyl LP), 4 vocal tracks + instrumentals, with current touring band (Nick Marino, Emilio Martinez, Kevin…",
+      "ticketUrl": "https://blabbermouth.net/news/yngwie-malmsteen-has-finished-recording-his-new-solo-album-its-gonna-be-very-neoclassical-he-says",
+      "priority": "low",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/86baqty65",
+      "buckets": []
     },
     {
       "id": "86ban5v9w",
@@ -2052,6 +2007,28 @@
       ]
     },
     {
+      "id": "1k61qurcvwh",
+      "name": "Broken By The Scream + exist†trace + BONE DAWN @ Aoyama RizM — Tokyo, Japan — Jan 24 2027",
+      "date": "2027-01-24",
+      "venue": "Aoyama RizM",
+      "city": "Tokyo",
+      "country": "Japan",
+      "bands": [
+        "Broken By The Scream",
+        "exist†trace",
+        "BONE DAWN"
+      ],
+      "description": "Aoyama RizM turns 10 with a stacked anniversary bill: Broken By The Scream, exist†trace, BONE DAWN, UNDYING WORDS, S/HE, Disconnect Cendrillon and Little Lilith. Doors 3 PM, start 3:30 PM. Source: https://www.songkick.com/concerts/43545285-broken-by-the-scream-at-aoyama-rizm",
+      "ticketUrl": "https://www.songkick.com/concerts/43545285-broken-by-the-scream-at-aoyama-rizm",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcvwh",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "1k61qurcenx",
       "name": "The Ravens + Maximum the Hormone @ Nagoya DIAMOND HALL — Nagoya, Japan — Jan 24 2027",
       "date": "2027-01-24",
@@ -3365,6 +3342,27 @@
       ]
     },
     {
+      "id": "1k61qurcvwj",
+      "name": "Broken By The Scream @ Dera Rock Festival 2027 — Nagoya, Japan — Feb 6 2027",
+      "date": "2027-02-06",
+      "venue": "Dera Rock Festival 2027",
+      "city": "Nagoya",
+      "country": "Japan",
+      "bands": [
+        "Broken By The Scream"
+      ],
+      "description": "Broken By The Scream play the Saturday of Dera Rock Festival, Nagoya's two day live house circuit. Doors 11:30 AM, start 12 PM. Source: https://www.brokenbythescream.jp/contents/live_event",
+      "ticketUrl": "https://www.brokenbythescream.jp/contents/live_event",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcvwj",
+      "buckets": [
+        "japanese-metal",
+        "key-festivals"
+      ]
+    },
+    {
       "id": "1k61qurcenq",
       "name": "Greta Van Fleet + Arc De Soleil + Edgehill @ VyStar Veterans Memorial Arena — Jacksonville, FL — Feb 6 2027",
       "date": "2027-02-06",
@@ -3566,6 +3564,28 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bbvpdx7",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcvwk",
+      "name": "THE冠 + Broken By The Scream + ADAM at @ Kashiwa PALOOZA — Kashiwa, Japan — Feb 7 2027",
+      "date": "2027-02-07",
+      "venue": "@ Kashiwa PALOOZA",
+      "city": "Kashiwa",
+      "country": "Japan",
+      "bands": [
+        "THE冠",
+        "Broken By The Scream",
+        "ADAM"
+      ],
+      "description": "Broken By The Scream join day two of Omorock Colosseum 2027, the heavy and humorous live event in Kashiwa, on a bill with THE冠, ADAM at, SEX MACHINE!!, Kamen Joshi and New Rote'ka. Source: https://newroteka.com/events/omorock",
+      "ticketUrl": "https://newroteka.com/events/omorock",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcvwk",
       "buckets": [
         "japanese-metal"
       ]
@@ -7861,6 +7881,30 @@
       ]
     },
     {
+      "id": "1k61qurcvwm",
+      "name": "Ov Sulfur + Enterprise Earth + Sable Hills + The Crimson Armada + Cabal @ 1720 — Los Angeles, CA — Mar 13 2027",
+      "date": "2027-03-13",
+      "venue": "1720",
+      "city": "Los Angeles",
+      "state": "CA",
+      "bands": [
+        "Ov Sulfur",
+        "Enterprise Earth",
+        "Sable Hills",
+        "The Crimson Armada",
+        "Cabal"
+      ],
+      "description": "Tokyo metalcore band Sable Hills, the first Japanese winner of the Wacken Metal Battle, land in Los Angeles on a five band deathcore bill topped by Ov Sulfur and Enterprise Earth. All ages, 4 PM. Source: https://www.songkick.com/concerts/43465506-ov-sulfur-at-1720",
+      "ticketUrl": "https://www.songkick.com/concerts/43465506-ov-sulfur-at-1720",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcvwm",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "1k61qurcep9",
       "name": "Turbo @ Downstairs at The Dome — London, UK — Mar 13 2027",
       "date": "2027-03-13",
@@ -9205,6 +9249,29 @@
       ]
     },
     {
+      "id": "1k61qurcvwf",
+      "name": "Extermination Dismemberment + Organectomy + Vomit Forth + Necroticgorebeast @ The Albatross — Jacksonville, FL — Mar 25 2027",
+      "date": "2027-03-25",
+      "venue": "The Albatross",
+      "city": "Jacksonville",
+      "state": "FL",
+      "bands": [
+        "Extermination Dismemberment",
+        "Organectomy",
+        "Vomit Forth",
+        "Necroticgorebeast"
+      ],
+      "description": "The Slam Invasion tour opens its Florida run in Jacksonville, the night before Orlando. Belarus slam heavyweights Extermination Dismemberment and New Zealand's Organectomy share the headline, with Vomit Forth and Necroticgorebeast in support. 6 PM. Source:…",
+      "ticketUrl": "https://lambgoat.com/news/56163/extermination-dismemberment-and-organectomy-announce-co-headlining-us-tour/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcvwf",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "1k61qurcc46",
       "name": "Silent Civilian + Skrapegoat + LOX-LM @ Mango Rita's — Fort Myers, FL — Mar 25 2027",
       "date": "2027-03-25",
@@ -9598,6 +9665,29 @@
       "clickupUrl": "https://app.clickup.com/t/86bd55pru",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcvwg",
+      "name": "Extermination Dismemberment + Organectomy + Vomit Forth + Necroticgorebeast @ Handlebar — Pensacola, FL — Mar 27 2027",
+      "date": "2027-03-27",
+      "venue": "Handlebar",
+      "city": "Pensacola",
+      "state": "FL",
+      "bands": [
+        "Extermination Dismemberment",
+        "Organectomy",
+        "Vomit Forth",
+        "Necroticgorebeast"
+      ],
+      "description": "Pensacola closes the Florida run of the Slam Invasion tour, with Extermination Dismemberment and Organectomy sharing the headline over Vomit Forth and Necroticgorebeast. 7 PM. Source:…",
+      "ticketUrl": "https://lambgoat.com/news/56163/extermination-dismemberment-and-organectomy-announce-co-headlining-us-tour/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcvwg",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
