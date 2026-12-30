@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T07:01:35.617Z",
+  "fetchedAt": "2026-12-30T07:01:39.124Z",
   "channels": {
     "tmc": {
       "handle": "@themusiccitiespodcast",
@@ -316,6 +316,40 @@
         }
       ],
       "recentShorts": [
+        {
+          "id": "1YpAxbhNC4o",
+          "title": "A New Guitar Won't Make It Work | TSUKI STRUCK",
+          "publishedAt": "2026-12-29T18:08:51Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/1YpAxbhNC4o/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/1YpAxbhNC4o/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/1YpAxbhNC4o/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/1YpAxbhNC4o/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/1YpAxbhNC4o/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "duration": "PT40S",
+          "durationSeconds": 40
+        },
         {
           "id": "67aTnXvuaqU",
           "title": "Keeping the Band Together Is the Toughest Part | TSUKI STRUCK",
@@ -791,45 +825,6 @@
           },
           "duration": "PT57S",
           "durationSeconds": 57
-        },
-        {
-          "id": "fmnK-l52TSc",
-          "title": "Sally: Please, Call for Me | 歌謡曲とメタルを世界へ",
-          "publishedAt": "2026-12-02T00:10:57Z",
-          "thumbnails": {
-            "default": {
-              "url": "https://i.ytimg.com/vi/fmnK-l52TSc/default.jpg",
-              "width": 120,
-              "height": 90
-            },
-            "medium": {
-              "url": "https://i.ytimg.com/vi/fmnK-l52TSc/mqdefault.jpg",
-              "width": 320,
-              "height": 180
-            },
-            "high": {
-              "url": "https://i.ytimg.com/vi/fmnK-l52TSc/hqdefault.jpg",
-              "width": 480,
-              "height": 360
-            },
-            "standard": {
-              "url": "https://i.ytimg.com/vi/fmnK-l52TSc/sddefault.jpg",
-              "width": 640,
-              "height": 480
-            },
-            "maxres": {
-              "url": "https://i.ytimg.com/vi/fmnK-l52TSc/maxresdefault.jpg",
-              "width": 1280,
-              "height": 720
-            },
-            "qhd": {
-              "url": "https://i.ytimg.com/vi/fmnK-l52TSc/qhddefault.jpg",
-              "width": 2560,
-              "height": 1440
-            }
-          },
-          "duration": "PT1M11S",
-          "durationSeconds": 71
         }
       ]
     },
