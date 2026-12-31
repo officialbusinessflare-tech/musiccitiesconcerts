@@ -59,6 +59,7 @@ export async function createTask(r) {
     body: JSON.stringify({
       name: `${r.band} (${r.from})`,
       markdown_content: taskBody(r),
+      assignees: [82314678],
       tags: [r.uploadId || r.videoLink ? 'video in' : 'music only'],
     }),
   });
