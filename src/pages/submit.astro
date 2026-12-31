@@ -31,8 +31,8 @@ const questions = [
     <div class="container">
       <p class="dash-hero__eyebrow">For Bands</p>
       <h1 class="dash-hero__title">What's your <em>scene?</em></h1>
-      <p class="dash-hero__lede">Film yourselves answering our scene questions in three minutes or less and send it here. Done right, it goes up on The Music Cities™.</p>
-      <p class="sub-jump"><a href="#send">Send your video or music</a></p>
+      <p class="dash-hero__lede">Read the instructions on this page, film yourselves answering our scene questions in three minutes or less, then upload your video at the bottom of the page. Done right, it goes up on The Music Cities™.</p>
+      <p class="sub-jump"><a href="#send">Ready? Upload your video or share your music</a></p>
     </div>
   </section>
 
@@ -69,12 +69,12 @@ const questions = [
       </section>
 
       <section class="dash-section" id="send">
-        <h2 class="dash-section__title">Send it</h2>
-        <p>Send a video, your music, or both. We watch and listen to what you send.</p>
+        <h2 class="dash-section__title">Upload your video</h2>
+        <p>Upload your video here, paste links to your music, or both. We watch and listen to everything that comes in.</p>
 
-        <p>Have we already covered you? Come back. Send a new video and tell us what has changed in your scene since we talked.</p>
+        <p>Have we already covered you? Come back. Upload a new video and tell us what has changed in your scene since we talked.</p>
 
-        <p id="in-app-note" hidden>To send your video, open <strong>themusiccities.com/submit</strong> in your phone's web browser.</p>
+        <p id="in-app-note" hidden>To upload your video, open <strong>themusiccities.com/submit</strong> in your phone's web browser.</p>
 
         <form id="band-form" novalidate>
           <div class="two">
@@ -109,9 +109,9 @@ const questions = [
 
           <p class="hp" aria-hidden="true"><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off" /></label></p>
 
-          <label class="check"><input name="permission" type="checkbox" /> <span>We own this video, and The Music Cities™ may edit it, post it, and use it in other formats later. Needed if you send a video.</span></label>
+          <label class="check"><input name="permission" type="checkbox" /> <span>We own this video, and The Music Cities™ may edit it, post it, and use it in other formats later. Needed if you upload or link a video.</span></label>
 
-          <button type="submit">Send it</button>
+          <button type="submit">Submit</button>
           <progress max="100" value="0" hidden aria-label="Upload progress"></progress>
           <p id="band-status" role="status" aria-live="polite"></p>
           <p class="fine">We use your details only to handle your submission. See our <a href="/privacy">privacy policy</a>.</p>
@@ -227,7 +227,7 @@ const questions = [
     const file = field('file').files?.[0];
     const hasVideo = file || field('videoLink').value.trim();
     if (!hasVideo && !field('music1').value.trim() && !field('music2').value.trim()) {
-      say('Send a video, a music link, or both.', true);
+      say('Add a video, a music link, or both.', true);
       field('file').focus();
       return;
     }
@@ -239,7 +239,7 @@ const questions = [
     busy = button.disabled = true;
     try {
       const uploadId = file ? await upload(file) : '';
-      say('Sending.');
+      say('Submitting.');
       const data: Record<string, unknown> = { uploadId, permission: field('permission').checked };
       for (const n of ['band', 'from', 'contact', 'email', 'videoLink', 'music1', 'music2', 'scene', 'news', 'ai', 'website']) data[n] = field(n).value;
       await post('/band-submit', JSON.stringify(data));
