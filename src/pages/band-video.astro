@@ -1,0 +1,54 @@
+---
+/** Private viewer for a video a band uploaded. Opened from its ClickUp task. */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+---
+
+<BaseLayout title="Band video | The Music Cities" description="Private viewer." noindex>
+  <Header />
+  <main class="container view">
+    <h1>Band video</h1>
+    <p id="msg" role="status">Loading the video.</p>
+    <video controls playsinline hidden></video>
+    <p><a id="save" hidden>Save the video</a></p>
+  </main>
+</BaseLayout>
+
+<style>
+  .view { max-width: 760px; padding-top: 32px; padding-bottom: 64px; }
+  video { max-width: 100%; max-height: 75vh; background: #000; }
+  #save { color: #fff; }
+</style>
+
+<script>
+  const msg = document.getElementById('msg')!;
+  const [id, key] = location.hash.slice(1).split('.');
+  // POST keeps the video out of the site's offline cache.
+  const get = (n?: number) => fetch('/band-file', { method: 'POST', body: JSON.stringify({ id, key, n }) });
+  (async () => {
+    const res = await get();
+    if (!res.ok) { msg.textContent = 'This link does not open a video.'; return; }
+    const { count } = await res.json();
+    const parts: ArrayBuffer[] = [];
+    for (let n = 0; n < count; n++) {
+      msg.textContent = `Loading the video, ${Math.round((n / count) * 100)}%.`;
+      let part = await get(n);
+      if (!part.ok) part = await get(n);
+      if (!part.ok) throw new Error();
+      parts.push(await part.arrayBuffer());
+    }
+    const head = new Uint8Array(parts[0]);
+    const webm = head[0] === 0x1a && head[1] === 0x45;
+    const mov = String.fromCharCode(...head.slice(8, 10)) === 'qt';
+    const url = URL.createObjectURL(new Blob(parts, { type: webm ? 'video/webm' : 'video/mp4' }));
+    const video = document.querySelector('video')!;
+    video.src = url;
+    video.hidden = false;
+    video.onerror = () => { msg.textContent = 'This browser cannot play the format. Save it and open it on your computer.'; };
+    const save = document.getElementById('save') as HTMLAnchorElement;
+    save.href = url;
+    save.download = `band-video-${id.slice(0, 8)}.${webm ? 'webm' : mov ? 'mov' : 'mp4'}`;
+    save.hidden = false;
+    msg.textContent = '';
+  })().catch(() => { msg.textContent = 'The video stopped loading. Refresh to try again.'; });
+</script>
