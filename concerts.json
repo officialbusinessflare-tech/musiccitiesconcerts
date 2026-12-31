@@ -1,50 +1,6 @@
 {
-  "generatedAt": "2026-12-30T07:01:56.495Z",
+  "generatedAt": "2026-12-31T07:01:27.407Z",
   "entries": [
-    {
-      "id": "1k61qurcenm",
-      "name": "My Sister's House Benefit: Doolittle + Descry + Pure @ Conduit — Winter Park (Orlando), FL — Dec 30 2026",
-      "date": "2026-12-30",
-      "venue": "Conduit",
-      "city": "Winter Park (Orlando)",
-      "state": "FL",
-      "bands": [
-        "My Sister's House Benefit: Doolittle",
-        "Descry",
-        "Pure"
-      ],
-      "description": "The Orlando scene closes the year with a benefit for My Sister's House, the Winter Park room that hosts its own share of heavy shows. Doolittle, Descry, Pure, Love Lucerna and Paynes Prairie play. 7 PM, all ages. Source: https://www.conduitfl.com/",
-      "ticketUrl": "https://www.conduitfl.com/",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/1k61qurcenm",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bd5hkqv",
-      "name": "Faster Pussycat + Nasty Passion + Scotty Austin @ Whisky a Go Go — West Hollywood, CA — Dec 30 2026",
-      "date": "2026-12-30",
-      "venue": "Whisky a Go Go",
-      "city": "West Hollywood",
-      "state": "CA",
-      "bands": [
-        "Faster Pussycat",
-        "Nasty Passion",
-        "Scotty Austin"
-      ],
-      "description": "Faster Pussycat with Nasty Passion, Alexis Marrero and Scotty Austin (formerly of Saving Abel). Doors 6 PM.",
-      "ticketUrl": "https://www.whiskyagogo.com/calendar/",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd5hkqv",
-      "buckets": [
-        "interesting-elsewhere"
-      ]
-    },
     {
       "id": "1k61qurc55z",
       "name": "Drunks With Guns + Miss Michigan + The Osceola Brothers @ Churchill's Pub — Miami, FL — Dec 31 2026",
@@ -99,6 +55,24 @@
       "buckets": []
     },
     {
+      "id": "1k61qurczfp",
+      "name": "George Lynch (A Night of Dokken) @ Mango Rita's — Fort Myers, FL — Dec 31 2026",
+      "date": "2026-12-31",
+      "venue": "Mango Rita's",
+      "city": "Fort Myers",
+      "state": "FL",
+      "bands": [
+        "George Lynch (A Night of Dokken)"
+      ],
+      "description": "Original Dokken guitarist George Lynch opens The Rise of the Decades run on New Year's Eve, playing the Dokken catalog with singers Brett Carlisle, Terry Ilous and Gabriel. Source: https://georgelynch.com/",
+      "ticketUrl": "https://georgelynch.com/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurczfp",
+      "buckets": []
+    },
+    {
       "id": "1k61qurcbdw",
       "name": "Southwest Florida New Year's Rockin Eve: Godsmack + Nelly + Lil Jon + Randy Houser @ Charlotte County Fairgrounds — Port Charlotte, FL — Dec 31 2026",
       "date": "2026-12-31",
@@ -144,6 +118,46 @@
       ]
     },
     {
+      "id": "1k61qurczfq",
+      "name": "George Lynch (A Night of Dokken) @ Encore Live — Sarasota, FL — Jan 1 2027",
+      "date": "2027-01-01",
+      "venue": "Encore Live",
+      "city": "Sarasota",
+      "state": "FL",
+      "bands": [
+        "George Lynch (A Night of Dokken)"
+      ],
+      "description": "Original Dokken guitarist George Lynch brings the Dokken catalog to Sarasota on New Year's Day, with singers Brett Carlisle, Terry Ilous and Gabriel. Source: https://georgelynch.com/",
+      "ticketUrl": "https://georgelynch.com/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurczfq",
+      "buckets": []
+    },
+    {
+      "id": "1k61qurcyhj",
+      "name": "Ostraca + fingerswoventogether + Monterey @ Will's Pub — Orlando, FL — Jan 1 2027",
+      "date": "2027-01-01",
+      "venue": "Will's Pub",
+      "city": "Orlando",
+      "state": "FL",
+      "bands": [
+        "Ostraca",
+        "fingerswoventogether",
+        "Monterey"
+      ],
+      "description": "Richmond screamo trio Ostraca open the Orlando year on New Year's Day, with fingerswoventogether, Monterey and Wells. Doors 8 PM, 18 and up. Source: https://willspub.org/",
+      "ticketUrl": "https://willspub.org/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyhj",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "86bd5v06g",
       "name": "Sevendust + Kingdom Collapse + Soulswitch @ House of Blues — Lake Buena Vista (Orlando), FL — Dec 31 2026",
       "date": "2027-01-01",
@@ -186,6 +200,24 @@
       ]
     },
     {
+      "id": "1k61qurczfr",
+      "name": "George Lynch (A Night of Dokken) @ Crazy Uncle Mike's — Boca Raton, FL — Jan 2 2027",
+      "date": "2027-01-02",
+      "venue": "Crazy Uncle Mike's",
+      "city": "Boca Raton",
+      "state": "FL",
+      "bands": [
+        "George Lynch (A Night of Dokken)"
+      ],
+      "description": "Original Dokken guitarist George Lynch plays the Dokken catalog in Boca Raton, the South Florida stop of the run, with singers Brett Carlisle, Terry Ilous and Gabriel. 8:30 PM. Tickets:…",
+      "ticketUrl": "https://www.eventbrite.com/e/a-night-of-dokken-with-george-lynch-of-dokken-lynch-mob-tickets-2001070588999",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurczfr",
+      "buckets": []
+    },
+    {
       "id": "86bd7mknc",
       "name": "Robby Krieger @ Whisky a Go Go — West Hollywood, CA — Jan 2 2027",
       "date": "2027-01-02",
@@ -226,6 +258,47 @@
       ]
     },
     {
+      "id": "1k61qurczfy",
+      "name": "Rick Guerre + Venus Descent + Lone Wolf OMB + FTMF @ Las Rosas — Miami, FL — Jan 3 2027",
+      "date": "2027-01-03",
+      "venue": "Las Rosas",
+      "city": "Miami",
+      "state": "FL",
+      "bands": [
+        "Rick Guerre",
+        "Venus Descent",
+        "Lone Wolf OMB",
+        "FTMF"
+      ],
+      "description": "The first rock show of the year at Las Rosas: Rick Guerre, Venus Descent, one man band Lone Wolf OMB and FTMF. Doors 9 PM, no cover, 21 and up. Source: https://www.instagram.com/whirlpool.sfl/p/DhidM3hHWMz/",
+      "ticketUrl": "https://www.instagram.com/whirlpool.sfl/p/DhidM3hHWMz/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurczfy",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurczft",
+      "name": "George Lynch (A Night of Dokken) @ Captain Hiram's — Sebastian, FL — Jan 3 2027",
+      "date": "2027-01-03",
+      "venue": "Captain Hiram's",
+      "city": "Sebastian",
+      "state": "FL",
+      "bands": [
+        "George Lynch (A Night of Dokken)"
+      ],
+      "description": "Original Dokken guitarist George Lynch takes the Dokken catalog to the Treasure Coast, with singers Brett Carlisle, Terry Ilous and Gabriel. Source: https://georgelynch.com/",
+      "ticketUrl": "https://georgelynch.com/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurczft",
+      "buckets": []
+    },
+    {
       "id": "1k61qura1b3",
       "name": "Evershock + The Lab + VVilhelm + The Qu @ Churchill's Pub — Miami, FL — Jan 3 2027",
       "date": "2027-01-03",
@@ -248,6 +321,42 @@
       ]
     },
     {
+      "id": "1k61qurczfu",
+      "name": "George Lynch (A Night of Dokken) @ Mount Dora Music Hall — Mount Dora, FL — Jan 4 2027",
+      "date": "2027-01-04",
+      "venue": "Mount Dora Music Hall",
+      "city": "Mount Dora",
+      "state": "FL",
+      "bands": [
+        "George Lynch (A Night of Dokken)"
+      ],
+      "description": "Original Dokken guitarist George Lynch plays the Dokken catalog in Mount Dora, with singers Brett Carlisle, Terry Ilous and Gabriel. Source: https://georgelynch.com/",
+      "ticketUrl": "https://georgelynch.com/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurczfu",
+      "buckets": []
+    },
+    {
+      "id": "1k61qurczfv",
+      "name": "George Lynch (A Night of Dokken) @ Cafe Eleven — St. Augustine, FL — Jan 6 2027",
+      "date": "2027-01-06",
+      "venue": "Cafe Eleven",
+      "city": "St. Augustine",
+      "state": "FL",
+      "bands": [
+        "George Lynch (A Night of Dokken)"
+      ],
+      "description": "George Lynch closes the Florida leg of his Dokken catalog run at Cafe Eleven, with singers Brett Carlisle, Terry Ilous and Gabriel, before heading into Georgia. Source: https://georgelynch.com/",
+      "ticketUrl": "https://georgelynch.com/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurczfv",
+      "buckets": []
+    },
+    {
       "id": "86bbu78n7",
       "name": "Bachman-Turner Overdrive @ Hard Rock Live — Orlando, FL — Jan 7 2027",
       "date": "2027-01-07",
@@ -262,6 +371,51 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bbu78n7",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurczfz",
+      "name": "The Plastic Eyes + slewwster + Prisms + Melrose Landing @ Churchill's Pub — Miami, FL — Jan 7 2027",
+      "date": "2027-01-07",
+      "venue": "Churchill's Pub",
+      "city": "Miami",
+      "state": "FL",
+      "bands": [
+        "The Plastic Eyes",
+        "slewwster",
+        "Prisms",
+        "Melrose Landing"
+      ],
+      "description": "The Plastic Eyes return to Churchill's with slewwster, Prisms and Melrose Landing. 7 PM, $15. Source: https://www.instagram.com/theplasticeyes/p/Dhglsk3GTs9/",
+      "ticketUrl": "https://www.instagram.com/theplasticeyes/p/Dhglsk3GTs9/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurczfz",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcyhk",
+      "name": "Collective Dust + Coraline's Collapse + Pacific Skyline @ Will's Pub — Orlando, FL — Jan 7 2027",
+      "date": "2027-01-07",
+      "venue": "Will's Pub",
+      "city": "Orlando",
+      "state": "FL",
+      "bands": [
+        "Collective Dust",
+        "Coraline's Collapse",
+        "Pacific Skyline"
+      ],
+      "description": "Collective Dust and Coraline's Collapse kick off the Crab Boil tour in Orlando, with Pacific Skyline, ORIENA and Hands Of A Killer. Doors 7 PM. Source: https://willspub.org/",
+      "ticketUrl": "https://willspub.org/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyhk",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -496,6 +650,29 @@
       ]
     },
     {
+      "id": "1k61qurczg4",
+      "name": "Intrusive Thought + Apathetic Morality + Cymantic + Fuzz Goblin @ Come and Take It Live — Austin, TX — Jan 9 2027",
+      "date": "2027-01-09",
+      "venue": "Come and Take It Live",
+      "city": "Austin",
+      "state": "TX",
+      "bands": [
+        "Intrusive Thought",
+        "Apathetic Morality",
+        "Cymantic",
+        "Fuzz Goblin"
+      ],
+      "description": "Riffs and Ruin, a night of Texas doom and groove with four bands. 7 PM, all ages. Tickets: https://comeandtakeitproductions.com/event/riffs-ruin-a-night-of-texas-doom-groove/come-and-take-it-live/",
+      "ticketUrl": "https://comeandtakeitproductions.com/event/riffs-ruin-a-night-of-texas-doom-groove/come-and-take-it-live/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurczg4",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "86bcdmea2",
       "name": "Queensrÿche @ Hard Rock Live — Orlando, FL — Jan 8 2027",
       "date": "2027-01-09",
@@ -572,6 +749,50 @@
       "clickupUrl": "https://app.clickup.com/t/86baaae1w",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurczfw",
+      "name": "Further Within + Mad Kelly + Darkstxr @ The Banyan Live — West Palm Beach, FL — Jan 10 2027",
+      "date": "2027-01-10",
+      "venue": "The Banyan Live",
+      "city": "West Palm Beach",
+      "state": "FL",
+      "bands": [
+        "Further Within",
+        "Mad Kelly",
+        "Darkstxr"
+      ],
+      "description": "Miami's Further Within headline a night of djent and modern heavy music in West Palm Beach, with Mad Kelly, Darkstxr, Regarding Waves and Death to My Beloved. 6 PM, 18 and up. Tickets are listed under the night's title, Mad Within Waves: https://thebanyanlive.com/events/",
+      "ticketUrl": "https://thebanyanlive.com/events/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurczfw",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcyhm",
+      "name": "Collective Dust + Slugbleed + Pacific Skyline @ Handlebar — Pensacola, FL — Jan 10 2027",
+      "date": "2027-01-10",
+      "venue": "Handlebar",
+      "city": "Pensacola",
+      "state": "FL",
+      "bands": [
+        "Collective Dust",
+        "Slugbleed",
+        "Pacific Skyline"
+      ],
+      "description": "Collective Dust take the Crab Boil tour to the Panhandle with Slugbleed, Pacific Skyline and Silenced. Source: https://www.jambase.com/show/collective-dust-handlebar-20270110",
+      "ticketUrl": "https://www.jambase.com/show/collective-dust-handlebar-20270110",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyhm",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -737,6 +958,51 @@
       ]
     },
     {
+      "id": "1k61qurcyhn",
+      "name": "Big D and the Kids Table + Omnigone @ Handlebar — Pensacola, FL — Jan 12 2027",
+      "date": "2027-01-12",
+      "venue": "Handlebar",
+      "city": "Pensacola",
+      "state": "FL",
+      "bands": [
+        "Big D and the Kids Table",
+        "Omnigone"
+      ],
+      "description": "Boston ska punk veterans Big D and the Kids Table open their Florida week in Pensacola, three nights before Las Rosas. Omnigone support. 6:30 PM. Source: https://www.songkick.com/concerts/43487894-big-d-and-the-kids-table-at-handlebar",
+      "ticketUrl": "https://www.songkick.com/concerts/43487894-big-d-and-the-kids-table-at-handlebar",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyhn",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurczfx",
+      "name": "Maximum Friction + Vembers + Korrok + Born Beneath + Inscribed @ Kill Your Idol — Miami Beach, FL — Jan 13 2027",
+      "date": "2027-01-13",
+      "venue": "Kill Your Idol",
+      "city": "Miami Beach",
+      "state": "FL",
+      "bands": [
+        "Maximum Friction",
+        "Vembers",
+        "Korrok",
+        "Born Beneath",
+        "Inscribed"
+      ],
+      "description": "Metal Mayhem Night on Española Way, the evening before 70000 Tons of Metal sails from Miami. Five South Florida bands, no cover, 21 and up. Happy hour 8 to 10 PM. Source:…",
+      "ticketUrl": "https://www.facebook.com/mattchalich/posts/pfbid0v1PyZKgbpSDh228szqCMxf5JPvPhsu6mpin9yL8wpk9ACEdywMgBDLDKEvXkZAZ8l",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurczfx",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "1k61qurcc45",
       "name": "Leæther Strip + Damascus Knives @ New World Music Hall — Tampa, FL — Jan 13 2027",
       "date": "2027-01-13",
@@ -837,6 +1103,26 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bc1d5v7",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcyhp",
+      "name": "Big D and the Kids Table @ Kona Skatepark — Jacksonville, FL — Jan 14 2027",
+      "date": "2027-01-14",
+      "venue": "Kona Skatepark",
+      "city": "Jacksonville",
+      "state": "FL",
+      "bands": [
+        "Big D and the Kids Table"
+      ],
+      "description": "Big D and the Kids Table bring ska punk to Kona, the historic Jacksonville skatepark, the night before Las Rosas in Miami. Source: https://www.songkick.com/concerts/43594854-big-d-and-the-kids-table-at-kona-skatepark",
+      "ticketUrl": "https://www.songkick.com/concerts/43594854-big-d-and-the-kids-table-at-kona-skatepark",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyhp",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -966,6 +1252,27 @@
       ]
     },
     {
+      "id": "1k61qurcyht",
+      "name": "Modele + VAZUM @ New World Music Hall — Tampa, FL — Jan 15 2027",
+      "date": "2027-01-15",
+      "venue": "New World Music Hall",
+      "city": "Tampa",
+      "state": "FL",
+      "bands": [
+        "Modele",
+        "VAZUM"
+      ],
+      "description": "Deathrock and post punk in Tampa, with Modele and VAZUM the night before both play Las Rosas in Miami. 7 PM. Source: https://www.songkick.com/concerts/43465741-modele-at-new-world-music-hall",
+      "ticketUrl": "https://www.songkick.com/concerts/43465741-modele-at-new-world-music-hall",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyht",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "1k61qurc4hq",
       "name": "Obituary + Horrendous + Westnyle @ Saint Vitus Bar — Brooklyn, NY — Jan 15 2027",
       "date": "2027-01-15",
@@ -1081,6 +1388,26 @@
       "clickupUrl": "https://app.clickup.com/t/86bbz59u6",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcyhq",
+      "name": "Big D and the Kids Table @ New World Music Hall — Tampa, FL — Jan 16 2027",
+      "date": "2027-01-16",
+      "venue": "New World Music Hall",
+      "city": "Tampa",
+      "state": "FL",
+      "bands": [
+        "Big D and the Kids Table"
+      ],
+      "description": "The Tampa stop of Big D and the Kids Table's Florida run, the night after Miami. 7 PM. Source: https://www.songkick.com/concerts/43487500-big-d-and-the-kids-table-at-new-world-music-hall",
+      "ticketUrl": "https://www.songkick.com/concerts/43487500-big-d-and-the-kids-table-at-new-world-music-hall",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyhq",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -1307,6 +1634,26 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bc472kh",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcyhr",
+      "name": "Big D and the Kids Table @ Will's Pub — Orlando, FL — Jan 17 2027",
+      "date": "2027-01-17",
+      "venue": "Will's Pub",
+      "city": "Orlando",
+      "state": "FL",
+      "bands": [
+        "Big D and the Kids Table"
+      ],
+      "description": "Big D and the Kids Table close their Florida run in Orlando. 7 PM. Source: https://www.songkick.com/concerts/43487502-big-d-and-the-kids-table-at-wills-pub",
+      "ticketUrl": "https://www.songkick.com/concerts/43487502-big-d-and-the-kids-table-at-wills-pub",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyhr",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -1846,6 +2193,26 @@
       ]
     },
     {
+      "id": "1k61qurcyhu",
+      "name": "VAZUM @ The Albatross — Jacksonville, FL — Jan 23 2027",
+      "date": "2027-01-23",
+      "venue": "The Albatross",
+      "city": "Jacksonville",
+      "state": "FL",
+      "bands": [
+        "VAZUM"
+      ],
+      "description": "Deathrock band VAZUM play Jacksonville a week after Miami. Source: https://www.songkick.com/concerts/43573146-vazum-at-albatross",
+      "ticketUrl": "https://www.songkick.com/concerts/43573146-vazum-at-albatross",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyhu",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "1k61qurcaqk",
       "name": "Sludge Mother @ Las Rosas — Miami, FL — Jan 23 2027",
       "date": "2027-01-23",
@@ -2004,6 +2371,29 @@
       "clickupUrl": "https://app.clickup.com/t/86bbz59vy",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurczg0",
+      "name": "Vypus + Dream Princess + Death By Holiday + Wizard Circle @ Churchill's Pub — Miami, FL — Jan 24 2027",
+      "date": "2027-01-24",
+      "venue": "Churchill's Pub",
+      "city": "Miami",
+      "state": "FL",
+      "bands": [
+        "Vypus",
+        "Dream Princess",
+        "Death By Holiday",
+        "Wizard Circle"
+      ],
+      "description": "Seven local bands on a Sunday night in Little Haiti: No Contempt, CoomScoom, High Dose, Wizard Circle, Death By Holiday, Dream Princess and Vypus. Music from 8 PM. Free for 21 and up, $5 for 18 to 20. Source: https://www.instagram.com/wetcrevice/p/DhffxXah5cL/",
+      "ticketUrl": "https://www.instagram.com/wetcrevice/p/DhffxXah5cL/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurczg0",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -2372,6 +2762,26 @@
       ]
     },
     {
+      "id": "1k61qurczg3",
+      "name": "Nicko McBrain + David Ellefson + Chuck Wright (Ultimate Jam Night 300) @ Whisky a Go Go — West Hollywood, CA — Jan 26 2027",
+      "date": "2027-01-26",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Nicko McBrain",
+        "David Ellefson",
+        "Chuck Wright (Ultimate Jam Night 300)"
+      ],
+      "description": "Nicko McBrain makes his first Ultimate Jam Night appearance as the Whisky residency marks its 12th anniversary and 300th show during NAMM week. David Ellefson, Martin Motnik, Dino Jelusick, Mats Levén, Stu Hamm, Chuck Wright and Yoyoka are also announced. 8 PM. Source:…",
+      "ticketUrl": "https://blabbermouth.net/news/legendary-iron-maiden-drummer-nicko-mcbrain-to-appear-at-ultimate-jam-night-300th-show-celebration-in-january",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurczg3",
+      "buckets": []
+    },
+    {
       "id": "86bcu4633",
       "name": "Enter Shikari @ Culture Room — Fort Lauderdale, FL — Jan 27 2027",
       "date": "2027-01-27",
@@ -2425,6 +2835,29 @@
       "clickupUrl": "https://app.clickup.com/t/86bbu793e",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurczg1",
+      "name": "Dream October + Foxlair + Doolittle + Aawen @ Conduit — Winter Park (Orlando), FL — Jan 28 2027",
+      "date": "2027-01-28",
+      "venue": "Conduit",
+      "city": "Winter Park (Orlando)",
+      "state": "FL",
+      "bands": [
+        "Dream October",
+        "Foxlair",
+        "Doolittle",
+        "Aawen"
+      ],
+      "description": "Dream October release their Everything Ends EP at Conduit, with Foxlair, Doolittle and Aawen. 7 PM, all ages. Tickets: https://www.conduitfl.com/tm-event/dream-octobers-everything-ends-ep-release-show-w-foxlair-doolittle-and-aawen/",
+      "ticketUrl": "https://www.conduitfl.com/tm-event/dream-octobers-everything-ends-ep-release-show-w-foxlair-doolittle-and-aawen/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurczg1",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -3043,6 +3476,89 @@
       ]
     },
     {
+      "id": "1k61qurczg2",
+      "name": "The Qu + Zozingbo + The Stoudemires + Valley in the Sky @ Conduit — Winter Park (Orlando), FL — Feb 3 2027",
+      "date": "2027-02-03",
+      "venue": "Conduit",
+      "city": "Winter Park (Orlando)",
+      "state": "FL",
+      "bands": [
+        "The Qu",
+        "Zozingbo",
+        "The Stoudemires",
+        "Valley in the Sky"
+      ],
+      "description": "The Qu play Conduit a month after their Churchill's date, with Zozingbo, The Stoudemires and Valley in the Sky. 7 PM, 18 and up. Tickets: https://www.conduitfl.com/tm-event/the-qu-zozingbo-the-stoudemires-and-valley-in-the-sky/",
+      "ticketUrl": "https://www.conduitfl.com/tm-event/the-qu-zozingbo-the-stoudemires-and-valley-in-the-sky/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurczg2",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcyhy",
+      "name": "Invocation Ritual + Extrinsic @ The Ox — Gainesville, FL — Feb 3 2027",
+      "date": "2027-02-03",
+      "venue": "The Ox",
+      "city": "Gainesville",
+      "state": "FL",
+      "bands": [
+        "Invocation Ritual",
+        "Extrinsic"
+      ],
+      "description": "Seattle death metal band Invocation Ritual, with members of Oxygen Destroyer, Implore and Re-Buried, bring the Withered Reality tour to Gainesville with Extrinsic. Source: https://www.songkick.com/concerts/43545935-invocation-ritual-at-ox",
+      "ticketUrl": "https://www.songkick.com/concerts/43545935-invocation-ritual-at-ox",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyhy",
+      "buckets": []
+    },
+    {
+      "id": "1k61qurcyhx",
+      "name": "never easy + The Wayside @ Handlebar — Pensacola, FL — Feb 3 2027",
+      "date": "2027-02-03",
+      "venue": "Handlebar",
+      "city": "Pensacola",
+      "state": "FL",
+      "bands": [
+        "never easy",
+        "The Wayside"
+      ],
+      "description": "Heavy shoegaze and nu metal crossover band never easy play the Panhandle with The Wayside. 7 PM. Source: https://www.songkick.com/concerts/43417724-never-easy-at-handlebar",
+      "ticketUrl": "https://www.songkick.com/concerts/43417724-never-easy-at-handlebar",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyhx",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurcyhv",
+      "name": "Dead Boys @ The Albatross — Jacksonville, FL — Feb 3 2027",
+      "date": "2027-02-03",
+      "venue": "The Albatross",
+      "city": "Jacksonville",
+      "state": "FL",
+      "bands": [
+        "Dead Boys"
+      ],
+      "description": "Cleveland punk originals Dead Boys open their Florida run in Jacksonville, the night before Churchill's. 7 PM. Source: https://nightout.com/performer/dead-boys",
+      "ticketUrl": "https://nightout.com/performer/dead-boys",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyhv",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "1k61qurcare",
       "name": "📀 LOVEBITES — Promised Land: Live at Budokan 2026 (Blu-ray, DVD, CD) — RELEASE — Feb 3 2027",
       "date": "2027-02-03",
@@ -3203,6 +3719,26 @@
       "clickupUrl": "https://app.clickup.com/t/86bbwe8wz",
       "buckets": [
         "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurcyhw",
+      "name": "Dead Boys @ West End Trading Co — Sanford, FL — Feb 5 2027",
+      "date": "2027-02-05",
+      "venue": "West End Trading Co",
+      "city": "Sanford",
+      "state": "FL",
+      "bands": [
+        "Dead Boys"
+      ],
+      "description": "Dead Boys play Sanford between Churchill's in Miami and Brass Mug in Tampa. Doors 6 PM, show 6:30 PM. Tickets: https://www.ticketweb.com/event/dead-boys-west-end-trading-company-tickets/14237754",
+      "ticketUrl": "https://www.ticketweb.com/event/dead-boys-west-end-trading-company-tickets/14237754",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyhw",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -3770,6 +4306,25 @@
       "buckets": [
         "japanese-metal"
       ]
+    },
+    {
+      "id": "1k61qurczg6",
+      "name": "Biohazard + We All Rise @ Yield Rock — Lima, Peru — Feb 9 2027",
+      "date": "2027-02-09",
+      "venue": "Yield Rock",
+      "city": "Lima",
+      "country": "Peru",
+      "bands": [
+        "Biohazard",
+        "We All Rise"
+      ],
+      "description": "South Florida's We All Rise head to Lima as direct support to New York hardcore veterans Biohazard. Source: https://ckconcerts.com/en/tours-and-shows/biohazard-2027/",
+      "ticketUrl": "https://ckconcerts.com/en/tours-and-shows/biohazard-2027/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurczg6",
+      "buckets": []
     },
     {
       "id": "1k61qurceny",
@@ -4644,6 +5199,26 @@
       ]
     },
     {
+      "id": "1k61qurcyj7",
+      "name": "GALNERYUS @ Foro Veintiocho — Mexico City, Mexico — Feb 14 2027",
+      "date": "2027-02-14",
+      "venue": "Foro Veintiocho",
+      "city": "Mexico City",
+      "country": "Mexico",
+      "bands": [
+        "GALNERYUS"
+      ],
+      "description": "GALNERYUS close The Cry Echoes Through The Sky Latin America Tour in Mexico City, two nights after Lima. 7 PM. Source: https://www.songkick.com/concerts/43545262-galneryus-at-foro-veintiocho",
+      "ticketUrl": "https://www.songkick.com/concerts/43545262-galneryus-at-foro-veintiocho",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyj7",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "1k61qurccy9",
       "name": "NETH PRIERE CAIN @ EKKO — Utrecht, Netherlands — Feb 14 2027",
       "date": "2027-02-14",
@@ -5439,6 +6014,27 @@
       ]
     },
     {
+      "id": "1k61qurcyhz",
+      "name": "The March Violets + Dusty Gannon and the Agonal Gasps @ Handlebar — Pensacola, FL — Feb 20 2027",
+      "date": "2027-02-20",
+      "venue": "Handlebar",
+      "city": "Pensacola",
+      "state": "FL",
+      "bands": [
+        "The March Violets",
+        "Dusty Gannon and the Agonal Gasps"
+      ],
+      "description": "Leeds goth pioneers The March Violets begin their Florida week in Pensacola with Dusty Gannon and the Agonal Gasps, ahead of Orlando, Tampa, Miami and Jacksonville. 8 PM. Source: https://www.songkick.com/concerts/43468030-march-violets-at-handlebar",
+      "ticketUrl": "https://www.songkick.com/concerts/43468030-march-violets-at-handlebar",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyhz",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "1k61qurcep3",
       "name": "MELT4 + Broken By The Scream + BRIDEAR + SAISEIGA @ Yokohama BuzzFront — Yokohama, Japan — Feb 20 2027",
       "date": "2027-02-20",
@@ -6000,6 +6596,24 @@
       ]
     },
     {
+      "id": "1k61qurcyj0",
+      "name": "William Shatner and The *uckers @ Mount Dora Music Hall — Mount Dora, FL — Feb 25 2027",
+      "date": "2027-02-25",
+      "venue": "Mount Dora Music Hall",
+      "city": "Mount Dora",
+      "state": "FL",
+      "bands": [
+        "William Shatner and The *uckers"
+      ],
+      "description": "First of two nights in Mount Dora for William Shatner and his heavy metal band, touring ahead of the album What The F Is Heavy Metal? Source: https://loudwire.com/william-shatner-metal-band-adds-tour-dates/",
+      "ticketUrl": "https://loudwire.com/william-shatner-metal-band-adds-tour-dates/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyj0",
+      "buckets": []
+    },
+    {
       "id": "1k61qurcane",
       "name": "Agonal Gasps + The March Violets @ New World Music Hall — Tampa, FL — Feb 25 2027",
       "date": "2027-02-25",
@@ -6141,6 +6755,24 @@
       "buckets": [
         "florida-metal-scene"
       ]
+    },
+    {
+      "id": "1k61qurcyj1",
+      "name": "William Shatner and The *uckers @ Mount Dora Music Hall — Mount Dora, FL — Feb 26 2027",
+      "date": "2027-02-26",
+      "venue": "Mount Dora Music Hall",
+      "city": "Mount Dora",
+      "state": "FL",
+      "bands": [
+        "William Shatner and The *uckers"
+      ],
+      "description": "Second Mount Dora night for William Shatner and The *uckers, the evening before St. Petersburg. Source: https://loudwire.com/william-shatner-metal-band-adds-tour-dates/",
+      "ticketUrl": "https://loudwire.com/william-shatner-metal-band-adds-tour-dates/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyj1",
+      "buckets": []
     },
     {
       "id": "1k61qurcepc",
@@ -7268,6 +7900,26 @@
       ]
     },
     {
+      "id": "1k61qurcyj2",
+      "name": "The Darts @ Las Rosas — Miami, FL — Mar 9 2027",
+      "date": "2027-03-09",
+      "venue": "Las Rosas",
+      "city": "Miami",
+      "state": "FL",
+      "bands": [
+        "The Darts"
+      ],
+      "description": "Garage punk band The Darts play Miami for the first time. Source: https://www.songkick.com/concerts/43560423-darts-us-at-las-rosas",
+      "ticketUrl": "https://www.songkick.com/concerts/43560423-darts-us-at-las-rosas",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyj2",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "1k61qurcep8",
       "name": "Moonspell + Iotunn @ The Dome — London, UK — Mar 9 2027",
       "date": "2027-03-09",
@@ -7881,6 +8533,24 @@
       ]
     },
     {
+      "id": "1k61qurcyj3",
+      "name": "Slothrust @ Signal — Gainesville, FL — Mar 13 2027",
+      "date": "2027-03-13",
+      "venue": "Signal",
+      "city": "Gainesville",
+      "state": "FL",
+      "bands": [
+        "Slothrust"
+      ],
+      "description": "Slothrust bring their Florida run to Gainesville the night after Orlando. 8 PM. Source: https://www.songkick.com/concerts/43547435-slothrust-at-signal",
+      "ticketUrl": "https://www.songkick.com/concerts/43547435-slothrust-at-signal",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyj3",
+      "buckets": []
+    },
+    {
       "id": "1k61qurcvwm",
       "name": "Ov Sulfur + Enterprise Earth + Sable Hills + The Crimson Armada + Cabal @ 1720 — Los Angeles, CA — Mar 13 2027",
       "date": "2027-03-13",
@@ -8194,6 +8864,26 @@
       "clickupUrl": "https://app.clickup.com/t/86bbu78jr",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcyj4",
+      "name": "Slothrust @ Handlebar — Pensacola, FL — Mar 14 2027",
+      "date": "2027-03-14",
+      "venue": "Handlebar",
+      "city": "Pensacola",
+      "state": "FL",
+      "bands": [
+        "Slothrust"
+      ],
+      "description": "Pensacola closes Slothrust's Florida run. 7 PM. Source: https://www.songkick.com/concerts/43547437-slothrust-at-handlebar",
+      "ticketUrl": "https://www.songkick.com/concerts/43547437-slothrust-at-handlebar",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyj4",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -9001,6 +9691,26 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bd4yf9x",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcyjc",
+      "name": "HANABIE. @ MEGA VEGAS 2027 (World Memorial Hall) — Kobe, Japan — Mar 21 2027",
+      "date": "2027-03-21",
+      "venue": "MEGA VEGAS 2027 (World Memorial Hall)",
+      "city": "Kobe",
+      "country": "Japan",
+      "bands": [
+        "HANABIE."
+      ],
+      "description": "HANABIE. play the second day of MEGA VEGAS, the two day Kobe festival hosted by Fear, and Loathing in Las Vegas, two nights after their Taipei headline show. Source: https://en.gekirock.com/news/2026/12/megavegas20274thlineup.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/mega_vegas_2027_4th_lineup.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyjc",
       "buckets": [
         "japanese-metal"
       ]
@@ -10497,6 +11207,26 @@
       ]
     },
     {
+      "id": "1k61qurcyj9",
+      "name": "Antichrist Siege Machine @ Downstairs at The Dome — London, UK — Apr 7 2027",
+      "date": "2027-04-07",
+      "venue": "Downstairs at The Dome",
+      "city": "London",
+      "state": "UK",
+      "bands": [
+        "Antichrist Siege Machine"
+      ],
+      "description": "Virginia war metal duo Antichrist Siege Machine play the small room at The Dome in Tufnell Park. 7 PM. Source: https://www.songkick.com/concerts/43555835-antichrist-siege-machine-at-downstairs-at-the-dome",
+      "ticketUrl": "https://www.songkick.com/concerts/43555835-antichrist-siege-machine-at-downstairs-at-the-dome",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyj9",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "86bd54vvv",
       "name": "JUPITER @ Epic Fest — Roskilde, Denmark — Apr 9-10 2027",
       "date": "2027-04-08",
@@ -10638,6 +11368,50 @@
       ]
     },
     {
+      "id": "1k61qurcyja",
+      "name": "High Parasite + Nailed to Obscurity @ Downstairs at The Dome — London, UK — Apr 9 2027",
+      "date": "2027-04-09",
+      "venue": "Downstairs at The Dome",
+      "city": "London",
+      "state": "UK",
+      "bands": [
+        "High Parasite",
+        "Nailed to Obscurity"
+      ],
+      "description": "High Parasite, the gothic metal band fronted by Aaron Stainthorpe, play Tufnell Park with German melodic death doom band Nailed to Obscurity. Source: https://www.ents24.com/london-events/downstairs-at-the-dome/high-parasite-nailed-to-obscurity/7579260",
+      "ticketUrl": "https://www.ents24.com/london-events/downstairs-at-the-dome/high-parasite-nailed-to-obscurity/7579260",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyja",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurcyj8",
+      "name": "Týr + Dynazty + Dominum + Edge of Paradise @ Photo City Music Hall — Rochester, NY — Apr 9 2027",
+      "date": "2027-04-09",
+      "venue": "Photo City Music Hall",
+      "city": "Rochester",
+      "state": "NY",
+      "bands": [
+        "Týr",
+        "Dynazty",
+        "Dominum",
+        "Edge of Paradise"
+      ],
+      "description": "Rochester joins the tour between Baltimore and Hamden. Týr headline with Dynazty, Dominum and Edge of Paradise. 6 PM. Source: https://www.songkick.com/concerts/43571929-tyr-at-photo-city-music-hall",
+      "ticketUrl": "https://www.songkick.com/concerts/43571929-tyr-at-photo-city-music-hall",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyj8",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "86bd2zpub",
       "name": "From Ashes To New + Nevertel + Dark Divine + Hollow Pact @ Club L.A. — Destin, FL — Apr 11 2027",
       "date": "2027-04-10",
@@ -10678,6 +11452,24 @@
       "buckets": [
         "florida-metal-scene"
       ]
+    },
+    {
+      "id": "1k61qurczg5",
+      "name": "Yngwie Malmsteen @ Pepsi Center WTC — Mexico City, Mexico — Apr 10 2027",
+      "date": "2027-04-10",
+      "venue": "Pepsi Center WTC",
+      "city": "Mexico City",
+      "country": "Mexico",
+      "bands": [
+        "Yngwie Malmsteen"
+      ],
+      "description": "Yngwie Malmsteen plays with a live orchestra in Mexico for the first time, performing his Concerto Suite for Electric Guitar and Orchestra. 8 PM. Tickets: https://www.yngwiemalmsteen.net/tour",
+      "ticketUrl": "https://www.yngwiemalmsteen.net/tour",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurczg5",
+      "buckets": []
     },
     {
       "id": "1k61qurc79n",
@@ -10738,6 +11530,29 @@
       "clickupUrl": "https://app.clickup.com/t/86bd4yfbn",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcyjd",
+      "name": "SiM + HANABIE. + Paledusk @ DEAD POP FESTiVAL 2027 (Higashi-Ogishima East Park) — Kawasaki, Japan — Apr 10-11 2027",
+      "date": "2027-04-10",
+      "venue": "DEAD POP FESTiVAL 2027 (Higashi-Ogishima East Park)",
+      "city": "Kawasaki",
+      "country": "Japan — Apr 10-11 2027",
+      "bands": [
+        "SiM",
+        "HANABIE.",
+        "Paledusk"
+      ],
+      "description": "SiM host their own two day outdoor festival in Kawasaki, with HANABIE., Paledusk, HEY-SMITH, THE ORAL CIGARETTES and more on the first lineup. Daily lineups are still to come. Source: https://en.gekirock.com/news/2026/12/deadpopfestival20271st_lineup.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/dead_pop_festival_2027_1st_lineup.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyjd",
+      "buckets": [
+        "japanese-metal",
+        "key-festivals"
       ]
     },
     {
@@ -11142,6 +11957,28 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/1k61qurcanp",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcyj5",
+      "name": "Scotty Austin + Ramona Clay + Los Zumo @ Jack Rabbits — Jacksonville, FL — Apr 15 2027",
+      "date": "2027-04-15",
+      "venue": "Jack Rabbits",
+      "city": "Jacksonville",
+      "state": "FL",
+      "bands": [
+        "Scotty Austin",
+        "Ramona Clay",
+        "Los Zumo"
+      ],
+      "description": "Former Saving Abel vocalist Scotty Austin brings the Florida Invasion tour to Jacksonville, hosted by actor Peter Dante, three nights before West Palm Beach. Doors 7 PM, show 7:30 PM. Source: https://jaxlive.com/",
+      "ticketUrl": "https://jaxlive.com/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyj5",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -11611,6 +12448,27 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/1k61qurby1z",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcyj6",
+      "name": "Mike Watt + The Missingmen @ Jack Rabbits — Jacksonville, FL — Apr 18 2027",
+      "date": "2027-04-18",
+      "venue": "Jack Rabbits",
+      "city": "Jacksonville",
+      "state": "FL",
+      "bands": [
+        "Mike Watt",
+        "The Missingmen"
+      ],
+      "description": "Mike Watt and The Missingmen close the Florida leg of the static tour in Jacksonville, the night after Orlando. Doors 7 PM, show 7:30 PM. Source: https://jaxlive.com/",
+      "ticketUrl": "https://jaxlive.com/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyj6",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -12823,6 +13681,26 @@
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/1k61qurcepn",
       "buckets": []
+    },
+    {
+      "id": "1k61qurcyje",
+      "name": "EMNW @ VIVA LA ROCK 2027 (GMO Arena Saitama) — Saitama, Japan — May 2-5 2027",
+      "date": "2027-05-02",
+      "venue": "VIVA LA ROCK 2027 (GMO Arena Saitama)",
+      "city": "Saitama",
+      "country": "Japan — May 2-5 2027",
+      "bands": [
+        "EMNW"
+      ],
+      "description": "EMNW are on the first lineup for VIVA LA ROCK, four days in Saitama as the festival returns to the renovated Saitama Super Arena. Day not yet announced. Source: https://en.gekirock.com/news/2026/12/vivalarock20271st_lineup.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/viva_la_rock_2027_1st_lineup.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyje",
+      "buckets": [
+        "japanese-metal"
+      ]
     },
     {
       "id": "1k61qurbupm",
@@ -14264,6 +15142,27 @@
       ]
     },
     {
+      "id": "1k61qurcyjb",
+      "name": "Broken By The Scream @ Día Libre Festival 2027 (Parque Fundidora) — Monterrey, Mexico — May 15 2027",
+      "date": "2027-05-15",
+      "venue": "Día Libre Festival 2027 (Parque Fundidora)",
+      "city": "Monterrey",
+      "country": "Mexico",
+      "bands": [
+        "Broken By The Scream"
+      ],
+      "description": "Broken By The Scream head to Monterrey three days after their North American tour ends in Dallas, on a festival bill with The Used, 311, Silverstein, Kittie and Merauder. Source: https://www.indierocks.mx/agenda/dia-libre-2027-anuncia-lineup/",
+      "ticketUrl": "https://www.indierocks.mx/agenda/dia-libre-2027-anuncia-lineup/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyjb",
+      "buckets": [
+        "japanese-metal",
+        "key-festivals"
+      ]
+    },
+    {
       "id": "1k61qurbupx",
       "name": "The HU + Apocalyptica + SKÁLD @ Wellmont Theater — Montclair, NJ — May 15 2027",
       "date": "2027-05-15",
@@ -14785,6 +15684,26 @@
       ]
     },
     {
+      "id": "1k61qurcyjm",
+      "name": "SiM @ CLUB CITTA' — Kawasaki, Japan — Jun 3 2027",
+      "date": "2027-06-03",
+      "venue": "CLUB CITTA'",
+      "city": "Kawasaki",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "Opening night of SiM's HOOMAN AFTER ALL 47TOUR 2027, the band's first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyjm",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "86bd9jrz4",
       "name": "Lacuna Coil @ South of Heaven Open Air — Maastricht, Netherlands — Jun 4-6 2027",
       "date": "2027-06-04",
@@ -15197,6 +16116,46 @@
       ]
     },
     {
+      "id": "1k61qurcyjn",
+      "name": "SiM @ Club JAMMERS — Takasaki, Japan — Jun 10 2027",
+      "date": "2027-06-10",
+      "venue": "Club JAMMERS",
+      "city": "Takasaki",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Takasaki, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyjn",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcyjp",
+      "name": "SiM @ Niigata LOTS — Niigata, Japan — Jun 11 2027",
+      "date": "2027-06-11",
+      "venue": "Niigata LOTS",
+      "city": "Niigata",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Niigata, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyjp",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "1k61qurcepv",
       "name": "Love/Hate + Rebels Opera + Prima Donna Rising @ Whisky a Go Go — West Hollywood, CA — Jun 12 2027",
       "date": "2027-06-12",
@@ -15257,6 +16216,46 @@
       "clickupUrl": "https://app.clickup.com/t/86bcrmhk0",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcyjq",
+      "name": "SiM @ CLUB JUNK BOX — Nagano, Japan — Jun 14 2027",
+      "date": "2027-06-14",
+      "venue": "CLUB JUNK BOX",
+      "city": "Nagano",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Nagano, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyjq",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcyjr",
+      "name": "SiM @ SOUL POWER — Toyama, Japan — Jun 16 2027",
+      "date": "2027-06-16",
+      "venue": "SOUL POWER",
+      "city": "Toyama",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Toyama, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyjr",
+      "buckets": [
+        "japanese-metal"
       ]
     },
     {
@@ -15477,6 +16476,26 @@
       "buckets": []
     },
     {
+      "id": "1k61qurcyjt",
+      "name": "SiM @ Kanazawa EIGHT HALL — Kanazawa, Japan — Jun 18 2027",
+      "date": "2027-06-18",
+      "venue": "Kanazawa EIGHT HALL",
+      "city": "Kanazawa",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Kanazawa, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyjt",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "1k61qurcarr",
       "name": "SAKI + Fuki @ Shinjuku ReNY — Tokyo, Japan — Jun 19 2027",
       "date": "2027-06-19",
@@ -15513,6 +16532,46 @@
       "clickupUrl": "https://app.clickup.com/t/1k61qurc4j1",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcyju",
+      "name": "SiM @ EVANS CASTLE HALL — Nara, Japan — Jun 20 2027",
+      "date": "2027-06-20",
+      "venue": "EVANS CASTLE HALL",
+      "city": "Nara",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Nara, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyju",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcyjv",
+      "name": "SiM @ CLUB GATE — Wakayama, Japan — Jun 21 2027",
+      "date": "2027-06-21",
+      "venue": "CLUB GATE",
+      "city": "Wakayama",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Wakayama, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyjv",
+      "buckets": [
+        "japanese-metal"
       ]
     },
     {
@@ -15591,6 +16650,27 @@
       "clickupUrl": "https://app.clickup.com/t/1k61qurcax4",
       "buckets": [
         "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurcyjw",
+      "name": "SiM @ festhalle — Takamatsu, Japan — Jun 23 2027",
+      "date": "2027-06-23",
+      "venue": "festhalle",
+      "city": "Takamatsu",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Takamatsu, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyjw",
+      "buckets": [
+        "japanese-metal",
+        "key-festivals"
       ]
     },
     {
@@ -15695,6 +16775,26 @@
       "buckets": []
     },
     {
+      "id": "1k61qurcyjx",
+      "name": "SiM @ club GRINDHOUSE — Tokushima, Japan — Jun 25 2027",
+      "date": "2027-06-25",
+      "venue": "club GRINDHOUSE",
+      "city": "Tokushima",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Tokushima, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyjx",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "1k61qurcepy",
       "name": "Donnie Vie + Ted Poley + Evolution Eden @ Whisky a Go Go — West Hollywood, CA — Jun 26 2027",
       "date": "2027-06-26",
@@ -15732,6 +16832,26 @@
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/1k61qurcepz",
       "buckets": []
+    },
+    {
+      "id": "1k61qurcyjy",
+      "name": "SiM @ Izumo APOLLO — Izumo, Japan — Jun 28 2027",
+      "date": "2027-06-28",
+      "venue": "Izumo APOLLO",
+      "city": "Izumo",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Izumo, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyjy",
+      "buckets": [
+        "japanese-metal"
+      ]
     },
     {
       "id": "86bd54vvg",
@@ -15891,6 +17011,26 @@
       ]
     },
     {
+      "id": "1k61qurcyjz",
+      "name": "SiM @ AZTiC laughs — Yonago, Japan — Jun 30 2027",
+      "date": "2027-06-30",
+      "venue": "AZTiC laughs",
+      "city": "Yonago",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Yonago, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyjz",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "86bd9jrwx",
       "name": "Kreator @ Barcelona Rock Fest — Santa Coloma de Gramenet (Barcelona), Spain — Jul 1-4 2027",
       "date": "2027-07-01",
@@ -15927,6 +17067,26 @@
       "buckets": [
         "japanese-metal",
         "key-festivals"
+      ]
+    },
+    {
+      "id": "1k61qurcyk0",
+      "name": "SiM @ KYOTO MUSE — Kyoto, Japan — Jul 1 2027",
+      "date": "2027-07-01",
+      "venue": "KYOTO MUSE",
+      "city": "Kyoto",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Kyoto, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyk0",
+      "buckets": [
+        "japanese-metal"
       ]
     },
     {
@@ -15969,6 +17129,26 @@
       "clickupUrl": "https://app.clickup.com/t/86bd97ywm",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcyk1",
+      "name": "SiM @ CHOP — Fukui, Japan — Jul 6 2027",
+      "date": "2027-07-06",
+      "venue": "CHOP",
+      "city": "Fukui",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Fukui, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyk1",
+      "buckets": [
+        "japanese-metal"
       ]
     },
     {
@@ -16051,6 +17231,106 @@
       "buckets": []
     },
     {
+      "id": "1k61qurcyk2",
+      "name": "SiM @ ELLCUBE — Tomakomai, Japan — Jul 10 2027",
+      "date": "2027-07-10",
+      "venue": "ELLCUBE",
+      "city": "Tomakomai",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Tomakomai, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyk2",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcyk3",
+      "name": "SiM @ GOLDSTONE — Otaru, Japan — Jul 11 2027",
+      "date": "2027-07-11",
+      "venue": "GOLDSTONE",
+      "city": "Otaru",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Otaru, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyk3",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcyk4",
+      "name": "SiM @ MEGA STONE — Obihiro, Japan — Jul 13 2027",
+      "date": "2027-07-13",
+      "venue": "MEGA STONE",
+      "city": "Obihiro",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Obihiro, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyk4",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcyk5",
+      "name": "SiM @ ONION HOLL — Kitami, Japan — Jul 14 2027",
+      "date": "2027-07-14",
+      "venue": "ONION HOLL",
+      "city": "Kitami",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Kitami, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyk5",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcyk6",
+      "name": "SiM @ CASINO DRIVE — Asahikawa, Japan — Jul 16 2027",
+      "date": "2027-07-16",
+      "venue": "CASINO DRIVE",
+      "city": "Asahikawa",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Asahikawa, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyk6",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "1k61qurc4j8",
       "name": "Stryper @ Aztec Theatre — San Antonio, TX — Jul 23 2027",
       "date": "2027-07-23",
@@ -16088,6 +17368,106 @@
       "clickupUrl": "https://app.clickup.com/t/1k61qurc4j9",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcyk7",
+      "name": "SiM @ LiveHouse Hamamatsu Madowaku — Hamamatsu, Japan — Jul 26 2027",
+      "date": "2027-07-26",
+      "venue": "LiveHouse Hamamatsu Madowaku",
+      "city": "Hamamatsu",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Hamamatsu, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyk7",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcyk8",
+      "name": "SiM @ M'AXA — Matsusaka, Japan — Jul 28 2027",
+      "date": "2027-07-28",
+      "venue": "M'AXA",
+      "city": "Matsusaka",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Matsusaka, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyk8",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcyk9",
+      "name": "SiM @ CLUB-G — Gifu, Japan — Jul 29 2027",
+      "date": "2027-07-29",
+      "venue": "CLUB-G",
+      "city": "Gifu",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Gifu, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyk9",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcyjf",
+      "name": "SiM @ TRIANGLE 2027 (LaLa arena TOKYO-BAY) — Funabashi, Japan — Jul 31-Aug 1 2027",
+      "date": "2027-07-31",
+      "venue": "TRIANGLE 2027 (LaLa arena TOKYO-BAY)",
+      "city": "Funabashi",
+      "country": "Japan — Jul 31",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM join the Chiba weekend of TRIANGLE with ROTTENGRAFFTY and 04 Limited Sazabys. Day not yet announced. Source: https://en.gekirock.com/news/2026/12/triangle2027fukuoka3rdchiba2ndlineup.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/triangle_2027_fukuoka_3rd_chiba_2nd_lineup.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyjf",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcyka",
+      "name": "SiM @ Spotify O-EAST — Tokyo, Japan — Aug 2 2027",
+      "date": "2027-08-02",
+      "venue": "Spotify O-EAST",
+      "city": "Tokyo",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Shibuya, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyka",
+      "buckets": [
+        "japanese-metal"
       ]
     },
     {
@@ -16171,6 +17551,66 @@
       ]
     },
     {
+      "id": "1k61qurcykb",
+      "name": "SiM @ Kashiwa PALOOZA — Kashiwa, Japan — Aug 5 2027",
+      "date": "2027-08-05",
+      "venue": "Kashiwa PALOOZA",
+      "city": "Kashiwa",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Kashiwa, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcykb",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcykc",
+      "name": "SiM @ KAZOO HALL — Kofu, Japan — Aug 7 2027",
+      "date": "2027-08-07",
+      "venue": "KAZOO HALL",
+      "city": "Kofu",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Kofu, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcykc",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcykd",
+      "name": "SiM @ Hiroshima CLUB QUATTRO — Hiroshima, Japan — Aug 10 2027",
+      "date": "2027-08-10",
+      "venue": "Hiroshima CLUB QUATTRO",
+      "city": "Hiroshima",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Hiroshima, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcykd",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "1k61qurc4j7",
       "name": "Alice Cooper @ Sturgis Buffalo Chip — Sturgis, SD — Aug 11 2027",
       "date": "2027-08-11",
@@ -16188,6 +17628,26 @@
       "clickupUrl": "https://app.clickup.com/t/1k61qurc4j7",
       "buckets": [
         "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurcyke",
+      "name": "SiM @ RISING HALL — Shunan, Japan — Aug 11 2027",
+      "date": "2027-08-11",
+      "venue": "RISING HALL",
+      "city": "Shunan",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Shunan, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyke",
+      "buckets": [
+        "japanese-metal"
       ]
     },
     {
@@ -16230,6 +17690,126 @@
       ]
     },
     {
+      "id": "1k61qurcykf",
+      "name": "SiM @ CRAZYMAMA KINGDOM — Okayama, Japan — Aug 13 2027",
+      "date": "2027-08-13",
+      "venue": "CRAZYMAMA KINGDOM",
+      "city": "Okayama",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Okayama, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcykf",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcykg",
+      "name": "SiM @ U★STONE — Otsu, Japan — Aug 17 2027",
+      "date": "2027-08-17",
+      "venue": "U★STONE",
+      "city": "Otsu",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Otsu, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcykg",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcykh",
+      "name": "SiM @ Kobe Harbor Studio — Kobe, Japan — Aug 19 2027",
+      "date": "2027-08-19",
+      "venue": "Kobe Harbor Studio",
+      "city": "Kobe",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Kobe, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcykh",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcykj",
+      "name": "SiM @ WstudioRED — Matsuyama, Japan — Aug 24 2027",
+      "date": "2027-08-24",
+      "venue": "WstudioRED",
+      "city": "Matsuyama",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Matsuyama, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcykj",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcykk",
+      "name": "SiM @ CARAVANSARY — Kochi, Japan — Aug 26 2027",
+      "date": "2027-08-26",
+      "venue": "CARAVANSARY",
+      "city": "Kochi",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Kochi, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcykk",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcykm",
+      "name": "SiM @ LIGHT HOUSE — Mito, Japan — Aug 31 2027",
+      "date": "2027-08-31",
+      "venue": "LIGHT HOUSE",
+      "city": "Mito",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Mito, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcykm",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "1k61qurceq1",
       "name": "Michael Sweet (solo acoustic) @ Whisky a Go Go — West Hollywood, CA — Sep 2 2027",
       "date": "2027-09-02",
@@ -16248,6 +17828,66 @@
       "buckets": []
     },
     {
+      "id": "1k61qurcykn",
+      "name": "SiM @ HEAVEN'S ROCK Saitama-Shintoshin VJ-3 — Saitama, Japan — Sep 2 2027",
+      "date": "2027-09-02",
+      "venue": "HEAVEN'S ROCK Saitama-Shintoshin VJ-3",
+      "city": "Saitama",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Saitama, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcykn",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcykp",
+      "name": "SiM @ HEAVEN'S ROCK Utsunomiya VJ-2 — Utsunomiya, Japan — Sep 6 2027",
+      "date": "2027-09-06",
+      "venue": "HEAVEN'S ROCK Utsunomiya VJ-2",
+      "city": "Utsunomiya",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Utsunomiya, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcykp",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcykq",
+      "name": "SiM @ Quarter — Aomori, Japan — Sep 8 2027",
+      "date": "2027-09-08",
+      "venue": "Quarter",
+      "city": "Aomori",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Aomori, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcykq",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
       "id": "86bcb0z99",
       "name": "New Found Glory @ Port of Miami, Miami, FL, Sep 09 2027",
       "date": "2027-09-09",
@@ -16264,6 +17904,206 @@
       "clickupUrl": "https://app.clickup.com/t/86bcb0z99",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurcykr",
+      "name": "SiM @ CLUB CHANGE WAVE — Morioka, Japan — Sep 9 2027",
+      "date": "2027-09-09",
+      "venue": "CLUB CHANGE WAVE",
+      "city": "Morioka",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Morioka, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcykr",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcykt",
+      "name": "SiM @ Club SWINDLE — Akita, Japan — Sep 11 2027",
+      "date": "2027-09-11",
+      "venue": "Club SWINDLE",
+      "city": "Akita",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Akita, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcykt",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcyku",
+      "name": "SiM @ Music Showa Session — Yamagata, Japan — Sep 12 2027",
+      "date": "2027-09-12",
+      "venue": "Music Showa Session",
+      "city": "Yamagata",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Yamagata, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyku",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcykv",
+      "name": "SiM @ Hip Shot Japan — Koriyama, Japan — Sep 14 2027",
+      "date": "2027-09-14",
+      "venue": "Hip Shot Japan",
+      "city": "Koriyama",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Koriyama, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcykv",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcykw",
+      "name": "SiM @ DRUM Be-7 — Nagasaki, Japan — Sep 23 2027",
+      "date": "2027-09-23",
+      "venue": "DRUM Be-7",
+      "city": "Nagasaki",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Nagasaki, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcykw",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcykx",
+      "name": "SiM @ GEILS — Saga, Japan — Sep 25 2027",
+      "date": "2027-09-25",
+      "venue": "GEILS",
+      "city": "Saga",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Saga, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcykx",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcyky",
+      "name": "SiM @ B.9 V1 — Kumamoto, Japan — Sep 26 2027",
+      "date": "2027-09-26",
+      "venue": "B.9 V1",
+      "city": "Kumamoto",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Kumamoto, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyky",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcykz",
+      "name": "SiM @ DRUM Be-0 — Oita, Japan — Sep 28 2027",
+      "date": "2027-09-28",
+      "venue": "DRUM Be-0",
+      "city": "Oita",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Oita, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcykz",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcym0",
+      "name": "SiM @ FLOOR — Miyazaki, Japan — Sep 30 2027",
+      "date": "2027-09-30",
+      "venue": "FLOOR",
+      "city": "Miyazaki",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "SiM's HOOMAN AFTER ALL 47TOUR 2027 stops in Miyazaki, on their first run through all 47 prefectures of Japan since 2013. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcym0",
+      "buckets": [
+        "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurcym1",
+      "name": "SiM @ CAPARVO HALL — Kagoshima, Japan — Oct 1 2027",
+      "date": "2027-10-01",
+      "venue": "CAPARVO HALL",
+      "city": "Kagoshima",
+      "country": "Japan",
+      "bands": [
+        "SiM"
+      ],
+      "description": "Kagoshima is the last date announced so far on SiM's HOOMAN AFTER ALL 47TOUR 2027. Okinawa, Fukuoka, Aichi, Osaka, Miyagi, Hokkaido and Tokyo shows are still to come. Source: https://en.gekirock.com/news/2026/12/simhoomanafterall47tour_2027.php",
+      "ticketUrl": "https://en.gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcym1",
+      "buckets": [
+        "japanese-metal"
       ]
     },
     {
