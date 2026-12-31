@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-30T07:01:56.495Z",
+  "generatedAt": "2026-12-31T07:01:27.407Z",
   "entries": [
     {
-      "id": "86baazewc",
-      "name": "Haruna Birthday Lovebites",
-      "person": "Haruna",
-      "affiliation": "Lovebites",
-      "rawDate": "2026-12-30",
-      "month": 12,
-      "day": 30,
-      "description": "RECURRING ANNUAL — December 30\n\nFull name: Haruna\nStage name: Haruna (mononym)\nBand & role: Lovebites — drums, backing vocals (co-founder)\nCountry of origin: Japan\nGreeting language: Japanese\nLast known interaction with Kevin/TMC: None recorded\nSource: Official Lovebites fanpage + Metal Archives — DOB Dec 30, 1988",
-      "clickupUrl": "https://app.clickup.com/t/86baazewc"
+      "id": "1k61qurcyeq",
+      "name": "🎂 AYUMI Birthday (BRIDEAR) — January 16",
+      "person": "🎂 AYUMI",
+      "affiliation": "(BRIDEAR) — January 16",
+      "rawDate": "2027-01-16",
+      "month": 1,
+      "day": 16,
+      "description": "RECURRING ANNUAL — January 16 (date of her 2027 birthday party at Kichijoji SHUWA-WA, from her own Instagram story; Kevin confirmed)\nBand and role: BRIDEAR, guitar\nHandles: X @AYUMI_355, IG @ayumi_355\n2027 card: Ayumi_BRIDEAR_Birthday_2027.jpg. Scheduled IG/FB Jan 16 7:00 AM ET; X Japanese Jan 15 10:00 PM ET (Jan 16 noon Japan), tagging @AYUMI_355.",
+      "clickupUrl": "https://app.clickup.com/t/1k61qurcyeq"
     },
     {
       "id": "86bard4wh",
@@ -399,13 +399,13 @@
     },
     {
       "id": "86bard4tx",
-      "name": "Hazuki Birthday NEMOPHILA",
-      "person": "Hazuki",
-      "affiliation": "NEMOPHILA",
+      "name": "Hazuki Birthday (former NEMOPHILA)",
+      "person": "Hazuki Birthday",
       "rawDate": "2027-08-16",
       "month": 8,
       "day": 16,
       "description": "RECURRING ANNUAL — August 16\n\nBand & role: NEMOPHILA — guitar\nCountry of origin: Japan\nSource: Kpop Profiles, Jpop Wiki, NEMOPHILA official",
+      "status": "former NEMOPHILA",
       "clickupUrl": "https://app.clickup.com/t/86bard4tx"
     },
     {
@@ -498,13 +498,13 @@
     },
     {
       "id": "86bard4ue",
-      "name": "Tamu Murata Birthday NEMOPHILA",
-      "person": "Tamu Murata",
-      "affiliation": "NEMOPHILA",
+      "name": "Tamu Murata Birthday (former NEMOPHILA)",
+      "person": "Tamu Murata Birthday",
       "rawDate": "2027-09-25",
       "month": 9,
       "day": 25,
       "description": "RECURRING ANNUAL — September 25\n\nBand & role: NEMOPHILA — drums\nCountry of origin: Japan (Kanagawa)\nBorn: September 25, 1992\nSource: Jpop Wiki, IMDb, NEMOPHILA official",
+      "status": "former NEMOPHILA",
       "clickupUrl": "https://app.clickup.com/t/86bard4ue"
     },
     {
@@ -804,6 +804,17 @@
       "day": 28,
       "description": "RECURRING ANNUAL — December 28\nBand and role: HAGANE, guitar and leader. 2026 card posted Dec 28.\nSource: https://namu.moe/w/HAGANE (fan wiki)\nAdded Dec 29, 2026 in the birthday audit.",
       "clickupUrl": "https://app.clickup.com/t/1k61qurcy3c"
+    },
+    {
+      "id": "86baazewc",
+      "name": "Haruna Birthday Lovebites",
+      "person": "Haruna",
+      "affiliation": "Lovebites",
+      "rawDate": "2026-12-30",
+      "month": 12,
+      "day": 30,
+      "description": "RECURRING ANNUAL — December 30\n\nFull name: Haruna\nStage name: Haruna (mononym)\nBand & role: Lovebites — drums, backing vocals (co-founder)\nCountry of origin: Japan\nGreeting language: Japanese\nLast known interaction with Kevin/TMC: None recorded\nSource: Official Lovebites fanpage + Metal Archives — DOB Dec 30, 1988",
+      "clickupUrl": "https://app.clickup.com/t/86baazewc"
     },
     {
       "id": "86bba6j59",
