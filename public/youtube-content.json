@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-30T07:02:06.061Z",
+  "fetchedAt": "2026-12-31T07:01:44.194Z",
   "channels": {
     "tmc": {
       "handle": "@themusiccitiespodcast",
       "channelId": "UCAvi7dTuTLh9RWp55ikyglg",
       "title": "The Music Cities ",
-      "subscriberCount": 160000,
-      "videoCount": 388,
+      "subscriberCount": 161000,
+      "videoCount": 390,
       "recentLongform": [
         {
           "id": "e4JYK8of7cM",
@@ -279,43 +279,77 @@
           },
           "duration": "PT20M26S",
           "durationSeconds": 1226
-        },
+        }
+      ],
+      "recentShorts": [
         {
-          "id": "Jm5otihRr7M",
-          "title": "Sally: Monster Finger Belongs at Wacken | ヴァッケンにふさわしい一曲",
-          "publishedAt": "2026-12-03T00:07:08Z",
+          "id": "kRJbpPR14Hc",
+          "title": "The Interview That Opened Japan to Us | NEMOPHILA | Members First",
+          "publishedAt": "2026-12-30T20:04:47Z",
           "thumbnails": {
             "default": {
-              "url": "https://i.ytimg.com/vi/Jm5otihRr7M/default.jpg",
+              "url": "https://i.ytimg.com/vi/kRJbpPR14Hc/default.jpg",
               "width": 120,
               "height": 90
             },
             "medium": {
-              "url": "https://i.ytimg.com/vi/Jm5otihRr7M/mqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/kRJbpPR14Hc/mqdefault.jpg",
               "width": 320,
               "height": 180
             },
             "high": {
-              "url": "https://i.ytimg.com/vi/Jm5otihRr7M/hqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/kRJbpPR14Hc/hqdefault.jpg",
               "width": 480,
               "height": 360
             },
             "standard": {
-              "url": "https://i.ytimg.com/vi/Jm5otihRr7M/sddefault.jpg",
+              "url": "https://i.ytimg.com/vi/kRJbpPR14Hc/sddefault.jpg",
               "width": 640,
               "height": 480
             },
             "maxres": {
-              "url": "https://i.ytimg.com/vi/Jm5otihRr7M/maxresdefault.jpg",
+              "url": "https://i.ytimg.com/vi/kRJbpPR14Hc/maxresdefault.jpg",
               "width": 1280,
               "height": 720
             }
           },
-          "duration": "PT1M26S",
-          "durationSeconds": 86
-        }
-      ],
-      "recentShorts": [
+          "duration": "PT1M13S",
+          "durationSeconds": 73
+        },
+        {
+          "id": "W-0ZFj2tw0E",
+          "title": "Why a Remote Band Saves Money | TSUKI STRUCK",
+          "publishedAt": "2026-12-30T18:06:28Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/W-0ZFj2tw0E/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/W-0ZFj2tw0E/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/W-0ZFj2tw0E/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/W-0ZFj2tw0E/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/W-0ZFj2tw0E/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "duration": "PT45S",
+          "durationSeconds": 45
+        },
         {
           "id": "1YpAxbhNC4o",
           "title": "A New Guitar Won't Make It Work | TSUKI STRUCK",
@@ -791,40 +825,6 @@
           },
           "duration": "PT1M10S",
           "durationSeconds": 70
-        },
-        {
-          "id": "b3l1KXlesMQ",
-          "title": "HAGANE: From YouTube to the Live Show | YouTubeからライブへ",
-          "publishedAt": "2026-12-02T12:08:37Z",
-          "thumbnails": {
-            "default": {
-              "url": "https://i.ytimg.com/vi/b3l1KXlesMQ/default.jpg",
-              "width": 120,
-              "height": 90
-            },
-            "medium": {
-              "url": "https://i.ytimg.com/vi/b3l1KXlesMQ/mqdefault.jpg",
-              "width": 320,
-              "height": 180
-            },
-            "high": {
-              "url": "https://i.ytimg.com/vi/b3l1KXlesMQ/hqdefault.jpg",
-              "width": 480,
-              "height": 360
-            },
-            "standard": {
-              "url": "https://i.ytimg.com/vi/b3l1KXlesMQ/sddefault.jpg",
-              "width": 640,
-              "height": 480
-            },
-            "maxres": {
-              "url": "https://i.ytimg.com/vi/b3l1KXlesMQ/maxresdefault.jpg",
-              "width": 1280,
-              "height": 720
-            }
-          },
-          "duration": "PT57S",
-          "durationSeconds": 57
         }
       ]
     },
