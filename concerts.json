@@ -1,122 +1,6 @@
 {
-  "generatedAt": "2026-12-31T07:01:42.546Z",
+  "generatedAt": "2027-01-01T07:01:29.233Z",
   "entries": [
-    {
-      "id": "1k61qurc55z",
-      "name": "Drunks With Guns + Miss Michigan + The Osceola Brothers @ Churchill's Pub — Miami, FL — Dec 31 2026",
-      "date": "2026-12-31",
-      "venue": "Guns + Miss Michigan + The Osceola Brothers @ Churchill's Pub",
-      "city": "Miami",
-      "state": "FL",
-      "bands": [
-        "Drunks"
-      ],
-      "description": "Churchill's closes the year with its New Year's Eve Massacre: St. Louis noise punks Drunks With Guns, Miami grindcore crew Shitstorm, Miss Michigan and The Osceola Brothers, curated by Rat Bastard and Matt Touchstone. 9 PM, $20 for 21 and over, $25 for ages 18 to 20. Source:…",
-      "ticketUrl": "https://shotgun.live/en/events/churchill-s-pub-presents-new-year-s-eve-massacre",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/1k61qurc55z",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86baqty65",
-      "name": "Yngwie Malmsteen — new solo album (TBD 2026) — verify title/date",
-      "date": "2026-12-31",
-      "venue": "new solo album (TBD 2026) — verify title/date",
-      "bands": [
-        "Yngwie Malmsteen"
-      ],
-      "description": "Yngwie confirmed at Monsters of Rock Brazil (April 2026) that he had just wrapped recording a new solo album. Described as \"very neoclassical,\" 46 min runtime (single vinyl LP), 4 vocal tracks + instrumentals, with current touring band (Nick Marino, Emilio Martinez, Kevin…",
-      "ticketUrl": "https://blabbermouth.net/news/yngwie-malmsteen-has-finished-recording-his-new-solo-album-its-gonna-be-very-neoclassical-he-says",
-      "priority": "low",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86baqty65",
-      "buckets": []
-    },
-    {
-      "id": "86ban5v9w",
-      "name": "L.A. Guns @ Whisky a Go Go — West Hollywood, CA",
-      "date": "2026-12-31",
-      "venue": "Whisky a Go Go",
-      "city": "West Hollywood",
-      "state": "CA",
-      "bands": [
-        "L.A. Guns"
-      ],
-      "description": "L.A. Guns — NYE residency closer at the Whisky. Part of the Whisky NYE block (Enuff Z'Nuff 12/28, White Lion 12/29, Faster Pussycat 12/30).",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86ban5v9w",
-      "buckets": []
-    },
-    {
-      "id": "1k61qurczfp",
-      "name": "George Lynch (A Night of Dokken) @ Mango Rita's — Fort Myers, FL — Dec 31 2026",
-      "date": "2026-12-31",
-      "venue": "Mango Rita's",
-      "city": "Fort Myers",
-      "state": "FL",
-      "bands": [
-        "George Lynch (A Night of Dokken)"
-      ],
-      "description": "Original Dokken guitarist George Lynch opens The Rise of the Decades run on New Year's Eve, playing the Dokken catalog with singers Brett Carlisle, Terry Ilous and Gabriel. Source: https://georgelynch.com/",
-      "ticketUrl": "https://georgelynch.com/",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/1k61qurczfp",
-      "buckets": []
-    },
-    {
-      "id": "1k61qurcbdw",
-      "name": "Southwest Florida New Year's Rockin Eve: Godsmack + Nelly + Lil Jon + Randy Houser @ Charlotte County Fairgrounds — Port Charlotte, FL — Dec 31 2026",
-      "date": "2026-12-31",
-      "venue": "Charlotte County Fairgrounds",
-      "city": "Port Charlotte",
-      "state": "FL",
-      "bands": [
-        "Southwest Florida New Year's Rockin Eve: Godsmack",
-        "Nelly",
-        "Lil Jon",
-        "Randy Houser"
-      ],
-      "description": "Godsmack ring in 2027 at the fairgrounds in Port Charlotte, on a two stage New Year's Eve bill with Nelly, Lil Jon and Randy Houser. 2 PM. Source: https://www.godsmack.com/latest-news/2026/11/3/5fwchogghjtehq5vs5ajblbeb4ei3s",
-      "ticketUrl": "https://www.godsmack.com/latest-news/2026/11/3/5fwchogghjtehq5vs5ajblbeb4ei3s",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/1k61qurcbdw",
-      "buckets": [
-        "interesting-elsewhere"
-      ]
-    },
-    {
-      "id": "1k61qurcaqj",
-      "name": "Josey Scott + 12 Stones + Love The Hate @ Club LA — Destin, FL — Dec 31 2026",
-      "date": "2026-12-31",
-      "venue": "Club LA",
-      "city": "Destin",
-      "state": "FL",
-      "bands": [
-        "Josey Scott",
-        "12 Stones",
-        "Love The Hate"
-      ],
-      "description": "Josey Scott, the original voice of Saliva, headlines New Year's Eve on the Panhandle. Full bill: Josey Scott, 12 Stones, Love The Hate, Password Reset and B-Rad Band. Doors 7 PM, show 7:45 PM, 16 and over. Source:…",
-      "ticketUrl": "https://www.rockdestin.com/tm-event/josey-scott-original-voice-of-saliva/",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/1k61qurcaqj",
-      "buckets": [
-        "interesting-elsewhere"
-      ]
-    },
     {
       "id": "1k61qurczfq",
       "name": "George Lynch (A Night of Dokken) @ Encore Live — Sarasota, FL — Jan 1 2027",
@@ -1108,6 +992,28 @@
       ]
     },
     {
+      "id": "1k61qurd3r6",
+      "name": "Modele + Last Grasp + Offerings @ Will's Pub — Orlando, FL — Jan 14 2027",
+      "date": "2027-01-14",
+      "venue": "Will's Pub",
+      "city": "Orlando",
+      "state": "FL",
+      "bands": [
+        "Modele",
+        "Last Grasp",
+        "Offerings"
+      ],
+      "description": "Kick in the Eye, a goth night at Will's Pub with Toronto's Modele the night before their Tampa date, joined by Last Grasp, Offerings and DJ Smilin' Dan. Doors 8 PM, 18 and up. Tickets:…",
+      "ticketUrl": "https://willspub.org/tm-event/kick-in-the-eye-goth-night-with-modele-last-grasp-offerings-and-dj-smilin-dan/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd3r6",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "1k61qurcyhp",
       "name": "Big D and the Kids Table @ Kona Skatepark — Jacksonville, FL — Jan 14 2027",
       "date": "2027-01-14",
@@ -1388,6 +1294,26 @@
       "clickupUrl": "https://app.clickup.com/t/86bbz59u6",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurd3re",
+      "name": "The Warning @ iHeartRadio ALTer EGO 2027 (Kia Forum) — Inglewood, CA — Jan 16 2027",
+      "date": "2027-01-16",
+      "venue": "iHeartRadio ALTer EGO 2027 (Kia Forum)",
+      "city": "Inglewood",
+      "state": "CA",
+      "bands": [
+        "The Warning"
+      ],
+      "description": "The Warning join Evanescence, The Offspring, Billy Corgan, Death Cab for Cutie and Modest Mouse on the ALTer EGO arena bill in Los Angeles. 7 PM. Source:…",
+      "ticketUrl": "https://www.businesswire.com/news/home/20261013118761/en/iHeartMedia-Unveils-Lineup-for-the-2027-iHeartRadio-ALTer-EGO-Presented-by-Capital-One-Celebrating-the-Best-in-Alternative-Rock-on-January-16-at-the-Kia-Forum",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd3re",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -2193,6 +2119,29 @@
       ]
     },
     {
+      "id": "1k61qurd3r7",
+      "name": "Adjust The Sails + Thoughts on Bowling + Orange Blossom Trail + We Hate Rowan @ Will's Pub — Orlando, FL — Jan 23 2027",
+      "date": "2027-01-23",
+      "venue": "Will's Pub",
+      "city": "Orlando",
+      "state": "FL",
+      "bands": [
+        "Adjust The Sails",
+        "Thoughts on Bowling",
+        "Orange Blossom Trail",
+        "We Hate Rowan"
+      ],
+      "description": "Adjust The Sails and Thoughts on Bowling reach Orlando the night after Churchill's, on a bill that doubles as the Orange Blossom Trail album release show. We Hate Rowan also play. Doors 7 PM, 18 and up. Tickets:…",
+      "ticketUrl": "https://willspub.org/tm-event/adjust-the-sails-x-thoughts-on-bowling-with-orange-blossom-trail-album-release-and-we-hate-rowan/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd3r7",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "1k61qurcyhu",
       "name": "VAZUM @ The Albatross — Jacksonville, FL — Jan 23 2027",
       "date": "2027-01-23",
@@ -2371,6 +2320,29 @@
       "clickupUrl": "https://app.clickup.com/t/86bbz59vy",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurd3r8",
+      "name": "Flying Raccoon Suit + Control This! + Twenty Something Summer + The Hoverounds @ Will's Pub — Orlando, FL — Jan 24 2027",
+      "date": "2027-01-24",
+      "venue": "Will's Pub",
+      "city": "Orlando",
+      "state": "FL",
+      "bands": [
+        "Flying Raccoon Suit",
+        "Control This!",
+        "Twenty Something Summer",
+        "The Hoverounds"
+      ],
+      "description": "Flying Raccoon Suit play Orlando the night after Kill Your Idol in Miami Beach, on a four band ska bill from Florida Ska Events. Doors 7 PM, 18 and up. Tickets: https://willspub.org/tm-event/flying-racoon-suit-control-this-twenty-something-summer-the-hoverounds/",
+      "ticketUrl": "https://willspub.org/tm-event/flying-racoon-suit-control-this-twenty-something-summer-the-hoverounds/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd3r8",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -2921,6 +2893,27 @@
       ]
     },
     {
+      "id": "1k61qurd3r9",
+      "name": "Florida Dungeon Fest III @ Will's Pub — Orlando, FL — Jan 29-30 2027",
+      "date": "2027-01-29",
+      "venue": "Will's Pub",
+      "city": "Orlando",
+      "country": "FL — Jan 29-30 2027",
+      "bands": [
+        "Florida Dungeon Fest III"
+      ],
+      "description": "Two nights of dungeon synth in Orlando, the third year of the festival. The bill has Sombre Arcane, Jenn Taiga, Fen Walker, Faydark, Psychic Hood, Fenmoss, Sensory Overlord, Clearheart, Thronos, Skullbasher, and Florida's own Discalced Carmelite, Clavis Artis and Veritas Prism.…",
+      "ticketUrl": "https://willspub.org/tm-event/florida-dungeon-fest-iii-night-1/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd3r9",
+      "buckets": [
+        "florida-metal-scene",
+        "key-festivals"
+      ]
+    },
+    {
       "id": "1k61qurcenn",
       "name": "Ukraine Benefit: No One Road + Lost Trees + Doolittle @ Conduit — Winter Park (Orlando), FL — Jan 29 2027",
       "date": "2027-01-29",
@@ -3368,6 +3361,28 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bd79g6b",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurd3ra",
+      "name": "never easy + The Wayside + Postdrome @ Will's Pub — Orlando, FL — Feb 2 2027",
+      "date": "2027-02-02",
+      "venue": "Will's Pub",
+      "city": "Orlando",
+      "state": "FL",
+      "bands": [
+        "never easy",
+        "The Wayside",
+        "Postdrome"
+      ],
+      "description": "never easy bring the I Still Care tour to Orlando the night before Pensacola, with The Wayside and Postdrome. Emo and post hardcore. Doors 7 PM, 18 and up. Tickets: https://willspub.org/tm-event/never-easy-i-still-care-tour-in-orlando-with-wayside-postdrome/",
+      "ticketUrl": "https://willspub.org/tm-event/never-easy-i-still-care-tour-in-orlando-with-wayside-postdrome/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd3ra",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -4860,6 +4875,28 @@
       ]
     },
     {
+      "id": "1k61qurd3rb",
+      "name": "Youth Fountain + Pretty Pity + Overthinker @ Will's Pub — Orlando, FL — Feb 12 2027",
+      "date": "2027-02-12",
+      "venue": "Will's Pub",
+      "city": "Orlando",
+      "state": "FL",
+      "bands": [
+        "Youth Fountain",
+        "Pretty Pity",
+        "Overthinker"
+      ],
+      "description": "Canadian pop punk from Youth Fountain, ten days after their Austin date, with Pretty Pity and Overthinker. Doors 7 PM, 18 and up. Tickets: https://willspub.org/tm-event/youth-fountain-with-special-guests/",
+      "ticketUrl": "https://willspub.org/tm-event/youth-fountain-with-special-guests/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd3rb",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "1k61qurcbdx",
       "name": "I Set My Friends On Fire + No One Road + Duellona @ The Orpheum — Tampa, FL — Feb 12 2027",
       "date": "2027-02-12",
@@ -5788,6 +5825,28 @@
       ]
     },
     {
+      "id": "1k61qurd3rf",
+      "name": "The Halo Effect + Lacuna Coil + Omnium Gatherum @ Große Freiheit 36 — Hamburg, Germany — Feb 19 2027",
+      "date": "2027-02-19",
+      "venue": "Große Freiheit 36",
+      "city": "Hamburg",
+      "country": "Germany",
+      "bands": [
+        "The Halo Effect",
+        "Lacuna Coil",
+        "Omnium Gatherum"
+      ],
+      "description": "Lacuna Coil are special guests on The Halo Effect's European tour, with Omnium Gatherum opening, on the second night of the run. Source: https://live-metal.com/2026/10/21/lacuna-coil-releases-double-single-to-celebrate-20th-anniversary-of-karmacode/",
+      "ticketUrl": "https://live-metal.com/2026/10/21/lacuna-coil-releases-double-single-to-celebrate-20th-anniversary-of-karmacode/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd3rf",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "1k61qurccyc",
       "name": "NETH PRIERE CAIN @ Revi Live — Madrid, Spain — Feb 19 2027",
       "date": "2027-02-19",
@@ -6424,6 +6483,27 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/1k61qurc55t",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurd3rc",
+      "name": "Let It Rot + Walking Down Main @ Will's Pub — Orlando, FL — Feb 23 2027",
+      "date": "2027-02-23",
+      "venue": "Will's Pub",
+      "city": "Orlando",
+      "state": "FL",
+      "bands": [
+        "Let It Rot",
+        "Walking Down Main"
+      ],
+      "description": "A Tuesday night metal bill at Will's Pub with Let It Rot and Walking Down Main, two nights after they play 529 in Atlanta. Doors 7 PM, show 8 PM, 18 and up. Tickets: https://willspub.org/tm-event/let-it-rot-walking-down-main/",
+      "ticketUrl": "https://willspub.org/tm-event/let-it-rot-walking-down-main/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd3rc",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -7569,6 +7649,29 @@
       "clickupUrl": "https://app.clickup.com/t/86bc4ytyh",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurd3rg",
+      "name": "Clutch + Corrosion of Conformity + Agnostic Front + Chuck Ragan @ Ramova Theatre — Chicago, IL — Mar 6 2027",
+      "date": "2027-03-06",
+      "venue": "Ramova Theatre",
+      "city": "Chicago",
+      "state": "IL",
+      "bands": [
+        "Clutch",
+        "Corrosion of Conformity",
+        "Agnostic Front",
+        "Chuck Ragan"
+      ],
+      "description": "Chicago stop on Clutch's Give the People What They Want! tour, with Corrosion of Conformity, Agnostic Front and Chuck Ragan. The same bill reaches Orlando on March 26. Source:…",
+      "ticketUrl": "https://lambgoat.com/news/55812/clutch-corrosion-of-conformity-agnostic-front-chuck-ragan-announce-us-tour/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd3rg",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -9246,6 +9349,29 @@
       ]
     },
     {
+      "id": "1k61qurd3rh",
+      "name": "Clutch + Corrosion of Conformity + Agnostic Front + Chuck Ragan @ The Wiltern — Los Angeles, CA — Mar 17 2027",
+      "date": "2027-03-17",
+      "venue": "The Wiltern",
+      "city": "Los Angeles",
+      "state": "CA",
+      "bands": [
+        "Clutch",
+        "Corrosion of Conformity",
+        "Agnostic Front",
+        "Chuck Ragan"
+      ],
+      "description": "Los Angeles stop on Clutch's Give the People What They Want! tour, with Corrosion of Conformity, Agnostic Front and Chuck Ragan. Source: https://lambgoat.com/news/55812/clutch-corrosion-of-conformity-agnostic-front-chuck-ragan-announce-us-tour/",
+      "ticketUrl": "https://lambgoat.com/news/55812/clutch-corrosion-of-conformity-agnostic-front-chuck-ragan-announce-us-tour/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd3rh",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "1k61qura0vg",
       "name": "JILUKA + The Last Ten Seconds of Life + Traitors @ The Sanctuary — Detroit, MI — Mar 17 2027",
       "date": "2027-03-17",
@@ -9323,6 +9449,28 @@
       "clickupUrl": "https://app.clickup.com/t/86bbmted9",
       "buckets": [
         "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurd3rd",
+      "name": "Violent Vickie + crimesididntcommit + alienobseverr @ Will's Pub — Orlando, FL — Mar 18 2027",
+      "date": "2027-03-18",
+      "venue": "Will's Pub",
+      "city": "Orlando",
+      "state": "FL",
+      "bands": [
+        "Violent Vickie",
+        "crimesididntcommit",
+        "alienobseverr"
+      ],
+      "description": "Violent Vickie's dark synth punk returns for a second Florida date after Propaganda in February, with Orlando area acts crimesididntcommit and alienobseverr. Doors 8 PM. Tickets: https://willspub.org/tm-event/violent-vickie-crimesididntcommit-alienobseverr/",
+      "ticketUrl": "https://willspub.org/tm-event/violent-vickie-crimesididntcommit-alienobseverr/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd3rd",
+      "buckets": [
+        "florida-metal-scene"
       ]
     },
     {
@@ -9615,6 +9763,29 @@
       ]
     },
     {
+      "id": "1k61qurd3rj",
+      "name": "Clutch + Corrosion of Conformity + Agnostic Front + Chuck Ragan @ The Van Buren — Phoenix, AZ — Mar 21 2027",
+      "date": "2027-03-21",
+      "venue": "The Van Buren",
+      "city": "Phoenix",
+      "state": "AZ",
+      "bands": [
+        "Clutch",
+        "Corrosion of Conformity",
+        "Agnostic Front",
+        "Chuck Ragan"
+      ],
+      "description": "Phoenix stop on Clutch's Give the People What They Want! tour, with Corrosion of Conformity, Agnostic Front and Chuck Ragan. Source: https://lambgoat.com/news/55812/clutch-corrosion-of-conformity-agnostic-front-chuck-ragan-announce-us-tour/",
+      "ticketUrl": "https://lambgoat.com/news/55812/clutch-corrosion-of-conformity-agnostic-front-chuck-ragan-announce-us-tour/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd3rj",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "1k61qurc4ht",
       "name": "All Them Witches @ Vinyl Music Hall — Pensacola, FL — Mar 21 2027",
       "date": "2027-03-21",
@@ -9754,6 +9925,29 @@
       ]
     },
     {
+      "id": "1k61qurd3rk",
+      "name": "Clutch + Corrosion of Conformity + Agnostic Front + Chuck Ragan @ Stubb's Waller Creek Amphitheater — Austin, TX — Mar 23 2027",
+      "date": "2027-03-23",
+      "venue": "Stubb's Waller Creek Amphitheater",
+      "city": "Austin",
+      "state": "TX",
+      "bands": [
+        "Clutch",
+        "Corrosion of Conformity",
+        "Agnostic Front",
+        "Chuck Ragan"
+      ],
+      "description": "Austin stop on Clutch's Give the People What They Want! tour, with Corrosion of Conformity, Agnostic Front and Chuck Ragan. Source: https://lambgoat.com/news/55812/clutch-corrosion-of-conformity-agnostic-front-chuck-ragan-announce-us-tour/",
+      "ticketUrl": "https://lambgoat.com/news/55812/clutch-corrosion-of-conformity-agnostic-front-chuck-ragan-announce-us-tour/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd3rk",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "1k61qura0vm",
       "name": "JILUKA + The Last Ten Seconds of Life + Traitors @ Workplay Theatre — Birmingham, AL — Mar 23 2027",
       "date": "2027-03-23",
@@ -9811,6 +10005,29 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bd8kanc",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurd3rm",
+      "name": "Clutch + Corrosion of Conformity + Agnostic Front + Chuck Ragan @ House of Blues — Dallas, TX — Mar 24 2027",
+      "date": "2027-03-24",
+      "venue": "House of Blues",
+      "city": "Dallas",
+      "state": "TX",
+      "bands": [
+        "Clutch",
+        "Corrosion of Conformity",
+        "Agnostic Front",
+        "Chuck Ragan"
+      ],
+      "description": "Dallas stop on Clutch's Give the People What They Want! tour, with Corrosion of Conformity, Agnostic Front and Chuck Ragan, two nights before Orlando. Source: https://lambgoat.com/news/55812/clutch-corrosion-of-conformity-agnostic-front-chuck-ragan-announce-us-tour/",
+      "ticketUrl": "https://lambgoat.com/news/55812/clutch-corrosion-of-conformity-agnostic-front-chuck-ragan-announce-us-tour/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd3rm",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -10548,6 +10765,29 @@
       ]
     },
     {
+      "id": "1k61qurd3rn",
+      "name": "Clutch + Corrosion of Conformity + Agnostic Front + Chuck Ragan @ Ryman Auditorium — Nashville, TN — Mar 28 2027",
+      "date": "2027-03-28",
+      "venue": "Ryman Auditorium",
+      "city": "Nashville",
+      "state": "TN",
+      "bands": [
+        "Clutch",
+        "Corrosion of Conformity",
+        "Agnostic Front",
+        "Chuck Ragan"
+      ],
+      "description": "Clutch, Corrosion of Conformity, Agnostic Front and Chuck Ragan take the Give the People What They Want! tour into the Ryman, two nights after Orlando. Source: https://lambgoat.com/news/55812/clutch-corrosion-of-conformity-agnostic-front-chuck-ragan-announce-us-tour/",
+      "ticketUrl": "https://lambgoat.com/news/55812/clutch-corrosion-of-conformity-agnostic-front-chuck-ragan-announce-us-tour/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd3rn",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "1k61qurcc48",
       "name": "Silent Civilian + Skrapegoat + LOX-LM @ The Orpheum — Tampa, FL — Mar 28 2027",
       "date": "2027-03-28",
@@ -10915,6 +11155,29 @@
       ]
     },
     {
+      "id": "1k61qurd3rq",
+      "name": "Trivium + In Flames + Paleface Swiss + VOLA @ Alexandra Palace — London, UK — Apr 3 2027",
+      "date": "2027-04-03",
+      "venue": "Alexandra Palace",
+      "city": "London",
+      "state": "UK",
+      "bands": [
+        "Trivium",
+        "In Flames",
+        "Paleface Swiss",
+        "VOLA"
+      ],
+      "description": "Florida's Trivium headline Alexandra Palace with In Flames as special guests, and Paleface Swiss and VOLA in support. Source: https://blabbermouth.net/news/in-flames-and-trivium-announce-spring-2027-european-tour-with-paleface-swiss-and-vola",
+      "ticketUrl": "https://blabbermouth.net/news/in-flames-and-trivium-announce-spring-2027-european-tour-with-paleface-swiss-and-vola",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd3rq",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "1k61qurcep2",
       "name": "Sakura Yoshida (HAGANE) @ Shinjuku ReNY — Tokyo, Japan — Apr 3 2027",
       "date": "2027-04-03",
@@ -11013,6 +11276,29 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/1k61qurbuqk",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurd3rp",
+      "name": "Clutch + Corrosion of Conformity + Agnostic Front + Chuck Ragan @ Brooklyn Steel — Brooklyn, NY — Apr 4 2027",
+      "date": "2027-04-04",
+      "venue": "Brooklyn Steel",
+      "city": "Brooklyn",
+      "state": "NY",
+      "bands": [
+        "Clutch",
+        "Corrosion of Conformity",
+        "Agnostic Front",
+        "Chuck Ragan"
+      ],
+      "description": "Final night of Clutch's Give the People What They Want! tour, with Corrosion of Conformity, Chuck Ragan, and Agnostic Front playing their home city. Source: https://lambgoat.com/news/55812/clutch-corrosion-of-conformity-agnostic-front-chuck-ragan-announce-us-tour/",
+      "ticketUrl": "https://lambgoat.com/news/55812/clutch-corrosion-of-conformity-agnostic-front-chuck-ragan-announce-us-tour/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd3rp",
       "buckets": [
         "interesting-elsewhere"
       ]
@@ -11326,6 +11612,29 @@
       "buckets": [
         "japanese-metal",
         "key-festivals"
+      ]
+    },
+    {
+      "id": "1k61qurd3rr",
+      "name": "Trivium + In Flames + Paleface Swiss + VOLA @ Sporthalle — Hamburg, Germany — Apr 9 2027",
+      "date": "2027-04-09",
+      "venue": "Sporthalle",
+      "city": "Hamburg",
+      "country": "Germany",
+      "bands": [
+        "Trivium",
+        "In Flames",
+        "Paleface Swiss",
+        "VOLA"
+      ],
+      "description": "Trivium and In Flames share top billing in Hamburg, with Paleface Swiss and VOLA in support. Source: https://blabbermouth.net/news/in-flames-and-trivium-announce-spring-2027-european-tour-with-paleface-swiss-and-vola",
+      "ticketUrl": "https://blabbermouth.net/news/in-flames-and-trivium-announce-spring-2027-european-tour-with-paleface-swiss-and-vola",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd3rr",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -13217,6 +13526,26 @@
       "clickupUrl": "https://app.clickup.com/t/86bd2zpvp",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurd3rt",
+      "name": "Sabaton @ Barclays Arena — Hamburg, Germany — Apr 28 2027",
+      "date": "2027-04-28",
+      "venue": "Barclays Arena",
+      "city": "Hamburg",
+      "country": "Germany",
+      "bands": [
+        "Sabaton"
+      ],
+      "description": "Hamburg date on Sabaton's 2027 European arena tour. Tickets: https://www.sabaton.net/tour/",
+      "ticketUrl": "https://www.sabaton.net/tour/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd3rt",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -15543,6 +15872,26 @@
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/1k61qurbunx",
       "buckets": []
+    },
+    {
+      "id": "1k61qurd3ru",
+      "name": "Scorpions @ Barclays Arena — Hamburg, Germany — May 25 2027",
+      "date": "2027-05-25",
+      "venue": "Barclays Arena",
+      "city": "Hamburg",
+      "country": "Germany",
+      "bands": [
+        "Scorpions"
+      ],
+      "description": "Hamburg date on the Scorpions' 2027 European arena tour, six weeks before they play The O2 in London. Tickets: https://www.the-scorpions.com/tour/",
+      "ticketUrl": "https://www.the-scorpions.com/tour/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd3ru",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
     },
     {
       "id": "1k61qurbuny",
@@ -18067,6 +18416,26 @@
       ]
     },
     {
+      "id": "1k61qurd3rv",
+      "name": "Moi dix Mois @ Kulttuuritalo — Helsinki, Finland — Sep 30 2027",
+      "date": "2027-09-30",
+      "venue": "Kulttuuritalo",
+      "city": "Helsinki",
+      "country": "Finland",
+      "bands": [
+        "Moi dix Mois"
+      ],
+      "description": "Opening night of the Moi dix Mois 25th anniversary world tour. Mana's gothic metal project plays twelve shows across Europe and the Americas. Tickets on sale January 18: https://www.envolprod.com/en/moi-dix-mois-25eanniversaire-theworldtour2027",
+      "ticketUrl": "https://www.envolprod.com/en/moi-dix-mois-25eanniversaire-theworldtour2027",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd3rv",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "1k61qurcym0",
       "name": "SiM @ FLOOR — Miyazaki, Japan — Sep 30 2027",
       "date": "2027-09-30",
@@ -18105,6 +18474,124 @@
       "buckets": [
         "japanese-metal"
       ]
+    },
+    {
+      "id": "1k61qurd3rw",
+      "name": "Moi dix Mois @ Palladium — Warsaw, Poland — Oct 3 2027",
+      "date": "2027-10-03",
+      "venue": "Palladium",
+      "city": "Warsaw",
+      "country": "Poland",
+      "bands": [
+        "Moi dix Mois"
+      ],
+      "description": "Warsaw date on the Moi dix Mois 25th anniversary world tour. Tickets on sale January 18: https://www.envolprod.com/en/moi-dix-mois-25eanniversaire-theworldtour2027",
+      "ticketUrl": "https://www.envolprod.com/en/moi-dix-mois-25eanniversaire-theworldtour2027",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd3rw",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurd3rx",
+      "name": "Moi dix Mois @ Fabrik — Hamburg, Germany — Oct 5 2027",
+      "date": "2027-10-05",
+      "venue": "Fabrik",
+      "city": "Hamburg",
+      "country": "Germany",
+      "bands": [
+        "Moi dix Mois"
+      ],
+      "description": "First of two German nights on the Moi dix Mois 25th anniversary world tour. Tickets on sale January 18: https://www.envolprod.com/en/moi-dix-mois-25eanniversaire-theworldtour2027",
+      "ticketUrl": "https://www.envolprod.com/en/moi-dix-mois-25eanniversaire-theworldtour2027",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd3rx",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurd3ry",
+      "name": "Moi dix Mois @ Live Music Hall — Cologne, Germany — Oct 6 2027",
+      "date": "2027-10-06",
+      "venue": "Live Music Hall",
+      "city": "Cologne",
+      "country": "Germany",
+      "bands": [
+        "Moi dix Mois"
+      ],
+      "description": "Second of two German nights on the Moi dix Mois 25th anniversary world tour. Tickets on sale January 18: https://www.envolprod.com/en/moi-dix-mois-25eanniversaire-theworldtour2027",
+      "ticketUrl": "https://www.envolprod.com/en/moi-dix-mois-25eanniversaire-theworldtour2027",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd3ry",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurd3rz",
+      "name": "Moi dix Mois @ Melkweg — Amsterdam, Netherlands — Oct 8 2027",
+      "date": "2027-10-08",
+      "venue": "Melkweg",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "bands": [
+        "Moi dix Mois"
+      ],
+      "description": "Amsterdam date on the Moi dix Mois 25th anniversary world tour. Tickets on sale January 18: https://www.envolprod.com/en/moi-dix-mois-25eanniversaire-theworldtour2027",
+      "ticketUrl": "https://www.envolprod.com/en/moi-dix-mois-25eanniversaire-theworldtour2027",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd3rz",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurd3t0",
+      "name": "Moi dix Mois @ Electric Brixton — London, UK — Oct 9 2027",
+      "date": "2027-10-09",
+      "venue": "Electric Brixton",
+      "city": "London",
+      "state": "UK",
+      "bands": [
+        "Moi dix Mois"
+      ],
+      "description": "The only UK date on the Moi dix Mois 25th anniversary world tour. Tickets on sale January 18: https://www.envolprod.com/en/moi-dix-mois-25eanniversaire-theworldtour2027",
+      "ticketUrl": "https://www.envolprod.com/en/moi-dix-mois-25eanniversaire-theworldtour2027",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd3t0",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurd3t1",
+      "name": "Moi dix Mois @ Élysée Montmartre — Paris, France — Oct 10 2027",
+      "date": "2027-10-10",
+      "venue": "Élysée Montmartre",
+      "city": "Paris",
+      "country": "France",
+      "bands": [
+        "Moi dix Mois"
+      ],
+      "description": "Paris closes the European leg of the Moi dix Mois 25th anniversary world tour. Tickets on sale January 18: https://www.envolprod.com/en/moi-dix-mois-25eanniversaire-theworldtour2027",
+      "ticketUrl": "https://www.envolprod.com/en/moi-dix-mois-25eanniversaire-theworldtour2027",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd3t1",
+      "buckets": []
     },
     {
       "id": "1k61qurcart",
@@ -18164,6 +18651,102 @@
       "clickupUrl": "https://app.clickup.com/t/1k61qurcarv",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurd3t2",
+      "name": "Moi dix Mois @ Fabrique — São Paulo, Brazil — Nov 26 2027",
+      "date": "2027-11-26",
+      "venue": "Fabrique",
+      "city": "São Paulo",
+      "country": "Brazil",
+      "bands": [
+        "Moi dix Mois"
+      ],
+      "description": "São Paulo opens the American leg of the Moi dix Mois 25th anniversary world tour. Tickets on sale January 18: https://www.envolprod.com/en/moi-dix-mois-25eanniversaire-theworldtour2027",
+      "ticketUrl": "https://www.envolprod.com/en/moi-dix-mois-25eanniversaire-theworldtour2027",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd3t2",
+      "buckets": []
+    },
+    {
+      "id": "1k61qurd3t3",
+      "name": "Moi dix Mois @ Teatro Cariola — Santiago, Chile — Nov 28 2027",
+      "date": "2027-11-28",
+      "venue": "Teatro Cariola",
+      "city": "Santiago",
+      "country": "Chile",
+      "bands": [
+        "Moi dix Mois"
+      ],
+      "description": "Santiago date on the Moi dix Mois 25th anniversary world tour. Tickets on sale January 18: https://www.envolprod.com/en/moi-dix-mois-25eanniversaire-theworldtour2027",
+      "ticketUrl": "https://www.envolprod.com/en/moi-dix-mois-25eanniversaire-theworldtour2027",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd3t3",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurd3t4",
+      "name": "Moi dix Mois @ Auditorio BB — Mexico City, Mexico — Nov 30 2027",
+      "date": "2027-11-30",
+      "venue": "Auditorio BB",
+      "city": "Mexico City",
+      "country": "Mexico",
+      "bands": [
+        "Moi dix Mois"
+      ],
+      "description": "Mexico City date on the Moi dix Mois 25th anniversary world tour, two nights before New York. Tickets on sale January 18: https://www.envolprod.com/en/moi-dix-mois-25eanniversaire-theworldtour2027",
+      "ticketUrl": "https://www.envolprod.com/en/moi-dix-mois-25eanniversaire-theworldtour2027",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd3t4",
+      "buckets": []
+    },
+    {
+      "id": "1k61qurd3t5",
+      "name": "Moi dix Mois @ Webster Hall — New York, NY — Dec 2 2027",
+      "date": "2027-12-02",
+      "venue": "Webster Hall",
+      "city": "New York",
+      "state": "NY",
+      "bands": [
+        "Moi dix Mois"
+      ],
+      "description": "First of only two United States dates on the Moi dix Mois 25th anniversary world tour. Tickets on sale January 18: https://www.envolprod.com/en/moi-dix-mois-25eanniversaire-theworldtour2027",
+      "ticketUrl": "https://www.envolprod.com/en/moi-dix-mois-25eanniversaire-theworldtour2027",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd3t5",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurd3t6",
+      "name": "Moi dix Mois @ The Fonda Theatre — Los Angeles, CA — Dec 4 2027",
+      "date": "2027-12-04",
+      "venue": "The Fonda Theatre",
+      "city": "Los Angeles",
+      "state": "CA",
+      "bands": [
+        "Moi dix Mois"
+      ],
+      "description": "Los Angeles closes the Moi dix Mois 25th anniversary world tour. Tickets on sale January 18: https://www.envolprod.com/en/moi-dix-mois-25eanniversaire-theworldtour2027",
+      "ticketUrl": "https://www.envolprod.com/en/moi-dix-mois-25eanniversaire-theworldtour2027",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd3t6",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     }
   ]
