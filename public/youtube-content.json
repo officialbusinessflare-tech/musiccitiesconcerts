@@ -1,13 +1,47 @@
 {
-  "fetchedAt": "2026-12-31T07:01:55.093Z",
+  "fetchedAt": "2027-01-01T07:01:41.336Z",
   "channels": {
     "tmc": {
       "handle": "@themusiccitiespodcast",
       "channelId": "UCAvi7dTuTLh9RWp55ikyglg",
       "title": "The Music Cities ",
       "subscriberCount": 161000,
-      "videoCount": 390,
+      "videoCount": 391,
       "recentLongform": [
+        {
+          "id": "OreasXt6dco",
+          "title": "What's Your Scene? | Tokyo Live Houses, Tampa Death Metal, and the Six Conditions",
+          "publishedAt": "2026-12-31T17:00:05Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/OreasXt6dco/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/OreasXt6dco/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/OreasXt6dco/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/OreasXt6dco/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/OreasXt6dco/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "duration": "PT19M35S",
+          "durationSeconds": 1175
+        },
         {
           "id": "e4JYK8of7cM",
           "title": "Sally: The Reaction | The Guitarist Who Breaks the Rules |  インタビュー リアクション",
@@ -245,43 +279,43 @@
           },
           "duration": "PT1M22S",
           "durationSeconds": 82
-        },
+        }
+      ],
+      "recentShorts": [
         {
-          "id": "San0MijCz-o",
-          "title": "Zilqy: Their First English Interview | Birth of Riot, Aldious to Now | Zilqy 初の英語インタビュー",
-          "publishedAt": "2026-12-03T12:00:41Z",
+          "id": "eXEROnc7Cu0",
+          "title": "I can't understand the lyrics, but it pierces my heart | Himari Tsukishiro of Isiliel",
+          "publishedAt": "2026-12-31T18:08:17Z",
           "thumbnails": {
             "default": {
-              "url": "https://i.ytimg.com/vi/San0MijCz-o/default.jpg",
+              "url": "https://i.ytimg.com/vi/eXEROnc7Cu0/default.jpg",
               "width": 120,
               "height": 90
             },
             "medium": {
-              "url": "https://i.ytimg.com/vi/San0MijCz-o/mqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/eXEROnc7Cu0/mqdefault.jpg",
               "width": 320,
               "height": 180
             },
             "high": {
-              "url": "https://i.ytimg.com/vi/San0MijCz-o/hqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/eXEROnc7Cu0/hqdefault.jpg",
               "width": 480,
               "height": 360
             },
             "standard": {
-              "url": "https://i.ytimg.com/vi/San0MijCz-o/sddefault.jpg",
+              "url": "https://i.ytimg.com/vi/eXEROnc7Cu0/sddefault.jpg",
               "width": 640,
               "height": 480
             },
             "maxres": {
-              "url": "https://i.ytimg.com/vi/San0MijCz-o/maxresdefault.jpg",
+              "url": "https://i.ytimg.com/vi/eXEROnc7Cu0/maxresdefault.jpg",
               "width": 1280,
               "height": 720
             }
           },
-          "duration": "PT20M26S",
-          "durationSeconds": 1226
-        }
-      ],
-      "recentShorts": [
+          "duration": "PT1M",
+          "durationSeconds": 60
+        },
         {
           "id": "kRJbpPR14Hc",
           "title": "The Interview That Opened Japan to Us | NEMOPHILA | Members First",
@@ -791,40 +825,6 @@
           },
           "duration": "PT50S",
           "durationSeconds": 50
-        },
-        {
-          "id": "S6Tsbw7f0c4",
-          "title": "There's no girls in metal!",
-          "publishedAt": "2026-12-03T05:05:22Z",
-          "thumbnails": {
-            "default": {
-              "url": "https://i.ytimg.com/vi/S6Tsbw7f0c4/default.jpg",
-              "width": 120,
-              "height": 90
-            },
-            "medium": {
-              "url": "https://i.ytimg.com/vi/S6Tsbw7f0c4/mqdefault.jpg",
-              "width": 320,
-              "height": 180
-            },
-            "high": {
-              "url": "https://i.ytimg.com/vi/S6Tsbw7f0c4/hqdefault.jpg",
-              "width": 480,
-              "height": 360
-            },
-            "standard": {
-              "url": "https://i.ytimg.com/vi/S6Tsbw7f0c4/sddefault.jpg",
-              "width": 640,
-              "height": 480
-            },
-            "maxres": {
-              "url": "https://i.ytimg.com/vi/S6Tsbw7f0c4/maxresdefault.jpg",
-              "width": 1280,
-              "height": 720
-            }
-          },
-          "duration": "PT1M10S",
-          "durationSeconds": 70
         }
       ]
     },
