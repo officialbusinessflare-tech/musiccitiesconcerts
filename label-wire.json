@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:20:00.000Z",
+  "generatedAt": "2027-01-01T13:15:00.000Z",
   "labels": [
     {
       "id": "napalm",
@@ -113,6 +113,15 @@
     }
   ],
   "entries": [
+    {
+      "kind": "send",
+      "date": "2026-12-31",
+      "label": "independent",
+      "artist": "POPELGRÜN",
+      "headline": "Düsseldorf project led by MimiKuro sets shamisen and koto against high-gain guitars, glitch beats and German lyrics on debut album Bitte nicht umrühren (Please Don't Stir), out January 15, 2027.",
+      "type": "Album",
+      "releaseDate": "2027-01-15"
+    },
     {
       "kind": "send",
       "date": "2026-12-27",
