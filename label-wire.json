@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T13:15:00.000Z",
+  "generatedAt": "2027-01-02T13:15:00.000Z",
   "labels": [
     {
       "id": "napalm",
@@ -110,6 +110,10 @@
       "id": "bmg",
       "name": "BMG",
       "url": "https://www.bmg.com"
+    },
+    {
+      "id": "betternoise",
+      "name": "Better Noise Music"
     }
   ],
   "entries": [
@@ -884,6 +888,24 @@
       "headline": "Iron Maiden singer returns with eighth solo album PsychoGod, led by the single \"Speaking In Tongues.\"",
       "type": "Album",
       "releaseDate": "2027-03-12"
+    },
+    {
+      "kind": "pick",
+      "date": "2027-03-05",
+      "label": "betternoise",
+      "artist": "SABATON",
+      "headline": "Swedish metal giants expand eleventh album Legends with a deluxe edition led by new song \"Berserker,\" plus a full symphonic version and guest spots from Nothing More and Pop Evil.",
+      "type": "Album",
+      "releaseDate": "2027-03-05"
+    },
+    {
+      "kind": "pick",
+      "date": "2027-03-03",
+      "label": "warnerjapan",
+      "artist": "EAST OF EDEN",
+      "headline": "Limited CD and Blu-ray edition of \"Vollmond\" pairs the anime theme with an English version of \"IKIZAMA,\" plus the music video and making-of footage.",
+      "type": "Single",
+      "releaseDate": "2027-03-03"
     }
   ]
 }
