@@ -1,68 +1,6 @@
 {
-  "generatedAt": "2027-01-01T07:01:29.233Z",
+  "generatedAt": "2027-01-02T07:01:26.576Z",
   "entries": [
-    {
-      "id": "1k61qurczfq",
-      "name": "George Lynch (A Night of Dokken) @ Encore Live — Sarasota, FL — Jan 1 2027",
-      "date": "2027-01-01",
-      "venue": "Encore Live",
-      "city": "Sarasota",
-      "state": "FL",
-      "bands": [
-        "George Lynch (A Night of Dokken)"
-      ],
-      "description": "Original Dokken guitarist George Lynch brings the Dokken catalog to Sarasota on New Year's Day, with singers Brett Carlisle, Terry Ilous and Gabriel. Source: https://georgelynch.com/",
-      "ticketUrl": "https://georgelynch.com/",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/1k61qurczfq",
-      "buckets": []
-    },
-    {
-      "id": "1k61qurcyhj",
-      "name": "Ostraca + fingerswoventogether + Monterey @ Will's Pub — Orlando, FL — Jan 1 2027",
-      "date": "2027-01-01",
-      "venue": "Will's Pub",
-      "city": "Orlando",
-      "state": "FL",
-      "bands": [
-        "Ostraca",
-        "fingerswoventogether",
-        "Monterey"
-      ],
-      "description": "Richmond screamo trio Ostraca open the Orlando year on New Year's Day, with fingerswoventogether, Monterey and Wells. Doors 8 PM, 18 and up. Source: https://willspub.org/",
-      "ticketUrl": "https://willspub.org/",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/1k61qurcyhj",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
-    {
-      "id": "86bd5v06g",
-      "name": "Sevendust + Kingdom Collapse + Soulswitch @ House of Blues — Lake Buena Vista (Orlando), FL — Dec 31 2026",
-      "date": "2027-01-01",
-      "venue": "House of Blues",
-      "city": "Lake Buena Vista (Orlando)",
-      "state": "FL",
-      "bands": [
-        "Sevendust",
-        "Kingdom Collapse",
-        "Soulswitch"
-      ],
-      "description": "WJRR's Heavy New Year ft. Sevendust — the Atlanta hard-rock lifers ring in 2027 at House of Blues Orlando (Disney Springs, Lake Buena Vista), with Kingdom Collapse and Soulswitch on the bill. Show 8:00 PM. Two nights after their Dec 29 Ferg's Pavilion date in St. Pete, so…",
-      "ticketUrl": "https://www.ticketmaster.com/wjrrs-heavy-new-year-ft-sevendust-orlando-florida-12-31-2026/event/2200652ABC304896",
-      "priority": "normal",
-      "isRelease": false,
-      "isPast": false,
-      "clickupUrl": "https://app.clickup.com/t/86bd5v06g",
-      "buckets": [
-        "florida-metal-scene"
-      ]
-    },
     {
       "id": "86bcrmhet",
       "name": "Cold Steel @ The Orpheum — Tampa, FL — Jan 2 2027",
@@ -81,6 +19,27 @@
       "clickupUrl": "https://app.clickup.com/t/86bcrmhet",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurd5hh",
+      "name": "Rolling Quartz + ChRocktikal @ KT&G Sangsangmadang Hongdae Live Hall — Seoul, South Korea — Jan 2 2027",
+      "date": "2027-01-02",
+      "venue": "KT&G Sangsangmadang Hongdae Live Hall",
+      "city": "Seoul",
+      "country": "South Korea",
+      "bands": [
+        "Rolling Quartz",
+        "ChRocktikal"
+      ],
+      "description": "Rolling Quartz open 2027 with ChRocktikal at One Loud New Year, a joint concert in Hongdae three days after releasing their new single No.1. 6 PM. Source: https://x.com/Rolling_Quartz/status/2138932906898915448",
+      "ticketUrl": "https://x.com/Rolling_Quartz/status/2138932906898915448",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd5hh",
+      "buckets": [
+        "japanese-metal"
       ]
     },
     {
@@ -255,6 +214,29 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bbu78n7",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurd5hj",
+      "name": "Friendly Gestures + Produced by Chuck Lorre + Attique Space + Bleached Son @ Conduit — Winter Park (Orlando), FL — Jan 7 2027",
+      "date": "2027-01-07",
+      "venue": "Conduit",
+      "city": "Winter Park (Orlando)",
+      "state": "FL",
+      "bands": [
+        "Friendly Gestures",
+        "Produced by Chuck Lorre",
+        "Attique Space",
+        "Bleached Son"
+      ],
+      "description": "Four rock bands open Conduit's 2027 calendar on a Thursday night. Doors 6:30 PM, all ages. Tickets: https://www.conduitfl.com/",
+      "ticketUrl": "https://www.conduitfl.com/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd5hj",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -529,6 +511,49 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bd55prg",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurd5hm",
+      "name": "Mardelas @ Aoyama RizM — Tokyo, Japan — Jan 9 2027",
+      "date": "2027-01-09",
+      "venue": "Aoyama RizM",
+      "city": "Tokyo",
+      "country": "Japan",
+      "bands": [
+        "Mardelas"
+      ],
+      "description": "Raccoon Festival vol.2, the second night of the headline series from Mardelas, the melodic metal band fronted by former Destrose vocalist Marina Hebiishi. Doors 6 PM, start 6:30 PM. Overseas visitors can reserve through the band: https://mardelas.com/contact/#english Source:…",
+      "ticketUrl": "https://mardelas.com/contact/#english",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd5hm",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurd5hk",
+      "name": "Softspell + Viloria + Iiry + Serviette Love @ Churchill's Pub — Miami, FL — Jan 9 2027",
+      "date": "2027-01-09",
+      "venue": "Churchill's Pub",
+      "city": "Miami",
+      "state": "FL",
+      "bands": [
+        "Softspell",
+        "Viloria",
+        "Iiry",
+        "Serviette Love"
+      ],
+      "description": "A local night of indie and alternative rock at Churchill's with Softspell, Viloria, Iiry and Serviette Love. 8 PM. Tickets: https://shotgun.live/events/softspell-viloria-iiry-serviette-love",
+      "ticketUrl": "https://shotgun.live/events/softspell-viloria-iiry-serviette-love",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd5hk",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -1295,6 +1320,28 @@
       "buckets": [
         "japanese-metal"
       ]
+    },
+    {
+      "id": "1k61qurd5hn",
+      "name": "Mayto. + Heteeth + Kiraki + Choha + D'sc @ JS Art Hall — Seoul, South Korea — Jan 16 2027",
+      "date": "2027-01-16",
+      "venue": "JS Art Hall",
+      "city": "Seoul",
+      "country": "South Korea",
+      "bands": [
+        "Mayto.",
+        "Heteeth",
+        "Kiraki",
+        "Choha",
+        "D'sc"
+      ],
+      "description": "Former HAGANE guitarist Mayto. plays Seoul with her own band for the first time, sharing the night with Korean bands Heteeth, Kiraki, Choha and D'sc. Tickets: https://world.nol.com/en/ticket/places/26001287/products/26017706",
+      "ticketUrl": "https://world.nol.com/en/ticket/places/26001287/products/26017706",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd5hn",
+      "buckets": []
     },
     {
       "id": "1k61qurd3re",
@@ -2119,6 +2166,27 @@
       ]
     },
     {
+      "id": "1k61qurd5hp",
+      "name": "Sally + Mardelas @ Bigtwin diner SHOVEL — Osaka, Japan — Jan 23 2027",
+      "date": "2027-01-23",
+      "venue": "Bigtwin diner SHOVEL",
+      "city": "Osaka",
+      "country": "Japan",
+      "bands": [
+        "Sally",
+        "Mardelas"
+      ],
+      "description": "Dual Edge, the first of two nights pairing LonesomeBlue guitarist Sally and her solo band with Mardelas, on the release tour for her second album RE:RAIGN. Doors 6:30 PM, start 7 PM. Tickets: https://livepocket.jp/e/dualedgeosaka",
+      "ticketUrl": "https://livepocket.jp/e/dualedge_osaka",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd5hp",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "1k61qurd3r7",
       "name": "Adjust The Sails + Thoughts on Bowling + Orange Blossom Trail + We Hate Rowan @ Will's Pub — Orlando, FL — Jan 23 2027",
       "date": "2027-01-23",
@@ -2320,6 +2388,27 @@
       "clickupUrl": "https://app.clickup.com/t/86bbz59vy",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurd5hq",
+      "name": "Sally + Mardelas @ RAD NINE — Nagoya, Japan — Jan 24 2027",
+      "date": "2027-01-24",
+      "venue": "RAD NINE",
+      "city": "Nagoya",
+      "country": "Japan",
+      "bands": [
+        "Sally",
+        "Mardelas"
+      ],
+      "description": "Second Dual Edge night for Sally of LonesomeBlue and Mardelas, a day after Osaka, on the RE:RAIGN release tour. Doors 6:30 PM, start 7 PM. Tickets: https://livepocket.jp/e/dualedgenagoya",
+      "ticketUrl": "https://livepocket.jp/e/dualedge_nagoya",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd5hq",
+      "buckets": [
+        "interesting-elsewhere"
       ]
     },
     {
@@ -3077,6 +3166,25 @@
       "buckets": [
         "japanese-metal"
       ]
+    },
+    {
+      "id": "1k61qurd5hr",
+      "name": "Sally + SEX MACHINEGUNS @ Shibuya CYCLONE — Tokyo, Japan — Jan 30 2027",
+      "date": "2027-01-30",
+      "venue": "Shibuya CYCLONE",
+      "city": "Tokyo",
+      "country": "Japan",
+      "bands": [
+        "Sally",
+        "SEX MACHINEGUNS"
+      ],
+      "description": "Tokyo final of Sally's RE:RAIGN release tour, a two band night called Dual Impact with Japanese metal veterans SEX MACHINEGUNS, whose frontman Anchang guests on the album. Tickets: https://livepocket.jp/e/270130ssmg",
+      "ticketUrl": "https://livepocket.jp/e/270130_s_smg",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd5hr",
+      "buckets": []
     },
     {
       "id": "1k61qurcenu",
@@ -6300,6 +6408,27 @@
       ]
     },
     {
+      "id": "1k61qurd5ht",
+      "name": "Remember Sports + Gladie @ Las Rosas — Miami, FL — Feb 21 2027",
+      "date": "2027-02-21",
+      "venue": "Las Rosas",
+      "city": "Miami",
+      "state": "FL",
+      "bands": [
+        "Remember Sports",
+        "Gladie"
+      ],
+      "description": "Two Philadelphia bands bring loud, guitar driven indie punk to Las Rosas the night after Orlando. 7 PM, 18 and up. Tickets: https://www.ticketweb.com/event/remember-sports-and-gladie-in-las-rosas-tickets/15087093",
+      "ticketUrl": "https://www.ticketweb.com/event/remember-sports-and-gladie-in-las-rosas-tickets/15087093",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd5ht",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
       "id": "1k61qurcenk",
       "name": "Chamber + Rosasharin + Dream Fatigue @ Boombox — Miami, FL — Feb 21 2027",
       "date": "2027-02-21",
@@ -6483,6 +6612,26 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/1k61qurc55t",
+      "buckets": [
+        "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurd5hu",
+      "name": "Mdou Moctar @ Las Rosas — Miami, FL — Feb 23 2027",
+      "date": "2027-02-23",
+      "venue": "Las Rosas",
+      "city": "Miami",
+      "state": "FL",
+      "bands": [
+        "Mdou Moctar"
+      ],
+      "description": "Tuareg guitarist Mdou Moctar plays solo at Las Rosas, one of five Florida stops on a 17 date U.S. run. 7 PM. Source: https://www.jambase.com/article/mdou-moctar-tour-dates-solo-2027",
+      "ticketUrl": "https://www.jambase.com/article/mdou-moctar-tour-dates-solo-2027",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd5hu",
       "buckets": [
         "florida-metal-scene"
       ]
@@ -6834,6 +6983,26 @@
       "clickupUrl": "https://app.clickup.com/t/86bd7e1rd",
       "buckets": [
         "florida-metal-scene"
+      ]
+    },
+    {
+      "id": "1k61qurd5hv",
+      "name": "Broken By The Scream @ Shibuya Milkyway — Tokyo, Japan — Feb 26 2027",
+      "date": "2027-02-26",
+      "venue": "Shibuya Milkyway",
+      "city": "Tokyo",
+      "country": "Japan",
+      "bands": [
+        "Broken By The Scream"
+      ],
+      "description": "Broken By The Scream join the Tokyo night of lonlium's KNOCK KNOCK TOUR, announced on New Year's Day. Doors 6 PM, start 6:20 PM. Tickets go on sale January 4 at 9 PM Japan time. Source: https://x.com/BBTS_koushiki/status/2138966512295931929",
+      "ticketUrl": "https://x.com/BBTS_koushiki/status/2138966512295931929",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd5hv",
+      "buckets": [
+        "japanese-metal"
       ]
     },
     {
@@ -7429,6 +7598,44 @@
       ]
     },
     {
+      "id": "1k61qurd5hx",
+      "name": "📀 East Of Eden — Vollmond (CD and Blu-ray) — RELEASE — Mar 3 2027",
+      "date": "2027-03-03",
+      "venue": "Vollmond (CD and Blu-ray) — RELEASE",
+      "bands": [
+        "East Of Eden"
+      ],
+      "description": "Limited physical edition of Vollmond, East Of Eden's opening theme for a new TBS anime series, paired with an English version of IKIZAMA and a Blu-ray with the music video and making of footage. The digital single arrives January 10. Source:…",
+      "ticketUrl": "https://realsound.jp/2026/12/post-2631960.html",
+      "priority": "normal",
+      "isRelease": true,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd5hx",
+      "buckets": [
+        "japanese-metal",
+        "album-releases"
+      ]
+    },
+    {
+      "id": "1k61qurd5hw",
+      "name": "Guttermouth + Cheeseball @ Whisky a Go Go — West Hollywood, CA — Mar 3 2027",
+      "date": "2027-03-03",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Guttermouth",
+        "Cheeseball"
+      ],
+      "description": "Orange County punk veterans Guttermouth play the Whisky with Cheeseball. Doors 6 PM. Tickets: https://www.whiskyagogo.com/calendar/",
+      "ticketUrl": "https://www.whiskyagogo.com/calendar/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd5hw",
+      "buckets": []
+    },
+    {
       "id": "1k61qurcat5",
       "name": "Eluveitie + Nini Music + Illumishade @ The Regency Ballroom — San Francisco, CA — Mar 3 2027",
       "date": "2027-03-03",
@@ -7525,6 +7732,25 @@
       "clickupUrl": "https://app.clickup.com/t/86bc4ytwj",
       "buckets": [
         "japanese-metal"
+      ]
+    },
+    {
+      "id": "1k61qurd5hy",
+      "name": "📀 Sabaton — Legends (Deluxe) — RELEASE — Mar 5 2027",
+      "date": "2027-03-05",
+      "venue": "Legends (Deluxe) — RELEASE",
+      "bands": [
+        "Sabaton"
+      ],
+      "description": "Expanded edition of Sabaton's Legends with new songs led by Berserker, a full symphonic version of the album, and guest spots from Nothing More and Pop Evil. Source: https://www.sabaton.net/news/legends-deluxe-out-march-5-pre-order-and-listen-to-our-new-song-berserker-today/",
+      "ticketUrl": "https://www.sabaton.net/news/legends-deluxe-out-march-5-pre-order-and-listen-to-our-new-song-berserker-today/",
+      "priority": "normal",
+      "isRelease": true,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd5hy",
+      "buckets": [
+        "interesting-elsewhere",
+        "album-releases"
       ]
     },
     {
@@ -9637,6 +9863,26 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/86bc6twc1",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurd5hz",
+      "name": "Mardelas @ Aoyama RizM — Tokyo, Japan — Mar 20 2027",
+      "date": "2027-03-20",
+      "venue": "Aoyama RizM",
+      "city": "Tokyo",
+      "country": "Japan",
+      "bands": [
+        "Mardelas"
+      ],
+      "description": "Raccoon Festival vol.3, the third night of the Mardelas headline series at Aoyama RizM. Doors 5:30 PM, start 6 PM. Source: https://mardelas.com/newscat/live/",
+      "ticketUrl": "https://mardelas.com/newscat/live/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd5hz",
       "buckets": [
         "interesting-elsewhere"
       ]
@@ -15954,6 +16200,26 @@
       ]
     },
     {
+      "id": "1k61qurd5j0",
+      "name": "Agent Orange + Tokyo Riot + After9 @ Whisky a Go Go — West Hollywood, CA — May 28 2027",
+      "date": "2027-05-28",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Agent Orange",
+        "Tokyo Riot",
+        "After9"
+      ],
+      "description": "Surf punk pioneers Agent Orange return to the Whisky with Tokyo Riot, After9, Akira XX and Morgan Emslie. Doors 6 PM. Tickets: https://www.whiskyagogo.com/calendar/",
+      "ticketUrl": "https://www.whiskyagogo.com/calendar/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd5j0",
+      "buckets": []
+    },
+    {
       "id": "1k61qurbup0",
       "name": "Judas Priest @ Reno Events Center — Reno, NV — May 28 2027",
       "date": "2027-05-28",
@@ -17460,6 +17726,26 @@
       ]
     },
     {
+      "id": "1k61qurd5j1",
+      "name": "Gilby Clarke @ Whisky a Go Go — West Hollywood, CA — Jul 2 2027",
+      "date": "2027-07-02",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Gilby Clarke"
+      ],
+      "description": "Former Guns N' Roses guitarist Gilby Clarke plays the Whisky on the Friday of the July 4 weekend. Doors 6 PM. Tickets: https://www.whiskyagogo.com/calendar/",
+      "ticketUrl": "https://www.whiskyagogo.com/calendar/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd5j1",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "86bd97ywm",
       "name": "Creed + Shinedown + Return to Dust @ iTHINK Financial Amphitheatre — West Palm Beach, FL — Jul 3 2027",
       "date": "2027-07-03",
@@ -18536,6 +18822,28 @@
       ]
     },
     {
+      "id": "1k61qurd5dc",
+      "name": "Cannibal Corpse + Deicide + Kataklysm @ O2 Academy Brixton — London, UK — Oct 8 2027",
+      "date": "2027-10-08",
+      "venue": "O2 Academy Brixton",
+      "city": "London",
+      "state": "UK",
+      "bands": [
+        "Cannibal Corpse",
+        "Deicide",
+        "Kataklysm"
+      ],
+      "description": "Two Florida death metal institutions share a London stage as Cannibal Corpse headline Brixton with Deicide, joined by Canada's Kataklysm. Source: https://www.metalblade.com/us/news/cannibal-corpse-announces-european-headline-tour-for-september-2027/",
+      "ticketUrl": "https://www.metalblade.com/us/news/cannibal-corpse-announces-european-headline-tour-for-september-2027/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd5dc",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "1k61qurd3rz",
       "name": "Moi dix Mois @ Melkweg — Amsterdam, Netherlands — Oct 8 2027",
       "date": "2027-10-08",
@@ -18571,6 +18879,28 @@
       "isRelease": false,
       "isPast": false,
       "clickupUrl": "https://app.clickup.com/t/1k61qurd3t0",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
+      "id": "1k61qurd5dd",
+      "name": "Cannibal Corpse + Deicide + Kataklysm @ O2 Academy — Birmingham, UK — Oct 10 2027",
+      "date": "2027-10-10",
+      "venue": "O2 Academy",
+      "city": "Birmingham",
+      "state": "UK",
+      "bands": [
+        "Cannibal Corpse",
+        "Deicide",
+        "Kataklysm"
+      ],
+      "description": "Cannibal Corpse bring Deicide and Kataklysm to Birmingham, the last UK stop of their fall 2027 European tour. Source: https://www.metalblade.com/us/news/cannibal-corpse-announces-european-headline-tour-for-september-2027/",
+      "ticketUrl": "https://www.metalblade.com/us/news/cannibal-corpse-announces-european-headline-tour-for-september-2027/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd5dd",
       "buckets": [
         "interesting-elsewhere"
       ]
@@ -18634,6 +18964,28 @@
       ]
     },
     {
+      "id": "1k61qurd5de",
+      "name": "Cannibal Corpse + Deicide + Kataklysm @ Große Freiheit 36 — Hamburg, Germany — Oct 19 2027",
+      "date": "2027-10-19",
+      "venue": "Große Freiheit 36",
+      "city": "Hamburg",
+      "country": "Germany",
+      "bands": [
+        "Cannibal Corpse",
+        "Deicide",
+        "Kataklysm"
+      ],
+      "description": "Cannibal Corpse, Deicide and Kataklysm play Hamburg in the final week of their fall 2027 European tour. Source: https://www.metalblade.com/us/news/cannibal-corpse-announces-european-headline-tour-for-september-2027/",
+      "ticketUrl": "https://www.metalblade.com/us/news/cannibal-corpse-announces-european-headline-tour-for-september-2027/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd5de",
+      "buckets": [
+        "interesting-elsewhere"
+      ]
+    },
+    {
       "id": "1k61qurcarv",
       "name": "Gacharic Spin @ EX THEATER ROPPONGI — Tokyo, Japan — Oct 24 2027",
       "date": "2027-10-24",
@@ -18652,6 +19004,42 @@
       "buckets": [
         "japanese-metal"
       ]
+    },
+    {
+      "id": "1k61qurd5j2",
+      "name": "Michale Graves @ Whisky a Go Go — West Hollywood, CA — Oct 29 2027",
+      "date": "2027-10-29",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Michale Graves"
+      ],
+      "description": "First of two Halloween weekend nights at the Whisky for former Misfits vocalist Michale Graves. Doors 6 PM. Tickets: https://www.whiskyagogo.com/calendar/",
+      "ticketUrl": "https://www.whiskyagogo.com/calendar/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd5j2",
+      "buckets": []
+    },
+    {
+      "id": "1k61qurd5j3",
+      "name": "Michale Graves @ Whisky a Go Go — West Hollywood, CA — Oct 30 2027",
+      "date": "2027-10-30",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Michale Graves"
+      ],
+      "description": "Second of two Halloween weekend nights at the Whisky for former Misfits vocalist Michale Graves. Doors 6 PM. Tickets: https://www.whiskyagogo.com/calendar/",
+      "ticketUrl": "https://www.whiskyagogo.com/calendar/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd5j3",
+      "buckets": []
     },
     {
       "id": "1k61qurd3t2",
@@ -18748,6 +19136,26 @@
       "buckets": [
         "interesting-elsewhere"
       ]
+    },
+    {
+      "id": "1k61qurd5j4",
+      "name": "Bulletboys + Audrey Turner + Hellbourne @ Whisky a Go Go — West Hollywood, CA — Dec 26 2027",
+      "date": "2027-12-26",
+      "venue": "Whisky a Go Go",
+      "city": "West Hollywood",
+      "state": "CA",
+      "bands": [
+        "Bulletboys",
+        "Audrey Turner",
+        "Hellbourne"
+      ],
+      "description": "Sunset Strip hard rockers Bulletboys play the Whisky the night after Christmas, with Audrey Turner, Hellbourne and Ed Gage. Doors 6 PM. Tickets: https://www.whiskyagogo.com/calendar/",
+      "ticketUrl": "https://www.whiskyagogo.com/calendar/",
+      "priority": "normal",
+      "isRelease": false,
+      "isPast": false,
+      "clickupUrl": "https://app.clickup.com/t/1k61qurd5j4",
+      "buckets": []
     }
   ]
 }
