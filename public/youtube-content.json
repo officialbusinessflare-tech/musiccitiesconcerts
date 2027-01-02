@@ -1,13 +1,47 @@
 {
-  "fetchedAt": "2027-01-01T07:01:41.336Z",
+  "fetchedAt": "2027-01-02T07:01:43.529Z",
   "channels": {
     "tmc": {
       "handle": "@themusiccitiespodcast",
       "channelId": "UCAvi7dTuTLh9RWp55ikyglg",
       "title": "The Music Cities ",
-      "subscriberCount": 161000,
-      "videoCount": 391,
+      "subscriberCount": 162000,
+      "videoCount": 392,
       "recentLongform": [
+        {
+          "id": "Oh6YSoDFOEI",
+          "title": "BRIDEAR: The Reaction | What Didn't Make the Interview | BRIDEAR インタビュー リアクション",
+          "publishedAt": "2027-01-01T13:11:20Z",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/Oh6YSoDFOEI/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/Oh6YSoDFOEI/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/Oh6YSoDFOEI/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/Oh6YSoDFOEI/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/Oh6YSoDFOEI/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "duration": "PT20M16S",
+          "durationSeconds": 1216
+        },
         {
           "id": "OreasXt6dco",
           "title": "What's Your Scene? | Tokyo Live Houses, Tampa Death Metal, and the Six Conditions",
@@ -245,43 +279,43 @@
           },
           "duration": "PT1M59S",
           "durationSeconds": 119
-        },
+        }
+      ],
+      "recentShorts": [
         {
-          "id": "TAtrkussfYo",
-          "title": "Sally: How Musicians Connect in Tokyo | 東京でのつながり方",
-          "publishedAt": "2026-12-04T00:09:05Z",
+          "id": "Im1RE_eEDn8",
+          "title": "Exposure Structure, Condition 2 of 6 #shorts",
+          "publishedAt": "2027-01-02T00:04:32Z",
           "thumbnails": {
             "default": {
-              "url": "https://i.ytimg.com/vi/TAtrkussfYo/default.jpg",
+              "url": "https://i.ytimg.com/vi/Im1RE_eEDn8/default.jpg",
               "width": 120,
               "height": 90
             },
             "medium": {
-              "url": "https://i.ytimg.com/vi/TAtrkussfYo/mqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/Im1RE_eEDn8/mqdefault.jpg",
               "width": 320,
               "height": 180
             },
             "high": {
-              "url": "https://i.ytimg.com/vi/TAtrkussfYo/hqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/Im1RE_eEDn8/hqdefault.jpg",
               "width": 480,
               "height": 360
             },
             "standard": {
-              "url": "https://i.ytimg.com/vi/TAtrkussfYo/sddefault.jpg",
+              "url": "https://i.ytimg.com/vi/Im1RE_eEDn8/sddefault.jpg",
               "width": 640,
               "height": 480
             },
             "maxres": {
-              "url": "https://i.ytimg.com/vi/TAtrkussfYo/maxresdefault.jpg",
+              "url": "https://i.ytimg.com/vi/Im1RE_eEDn8/maxresdefault.jpg",
               "width": 1280,
               "height": 720
             }
           },
-          "duration": "PT1M22S",
-          "durationSeconds": 82
-        }
-      ],
-      "recentShorts": [
+          "duration": "PT57S",
+          "durationSeconds": 57
+        },
         {
           "id": "eXEROnc7Cu0",
           "title": "I can't understand the lyrics, but it pierces my heart | Himari Tsukishiro of Isiliel",
@@ -791,40 +825,6 @@
           },
           "duration": "PT23S",
           "durationSeconds": 23
-        },
-        {
-          "id": "QCaTDcVzKEw",
-          "title": "BRIDEAR: Where We Want to Play Next | 次に目指す場所",
-          "publishedAt": "2026-12-04T12:07:40Z",
-          "thumbnails": {
-            "default": {
-              "url": "https://i.ytimg.com/vi/QCaTDcVzKEw/default.jpg",
-              "width": 120,
-              "height": 90
-            },
-            "medium": {
-              "url": "https://i.ytimg.com/vi/QCaTDcVzKEw/mqdefault.jpg",
-              "width": 320,
-              "height": 180
-            },
-            "high": {
-              "url": "https://i.ytimg.com/vi/QCaTDcVzKEw/hqdefault.jpg",
-              "width": 480,
-              "height": 360
-            },
-            "standard": {
-              "url": "https://i.ytimg.com/vi/QCaTDcVzKEw/sddefault.jpg",
-              "width": 640,
-              "height": 480
-            },
-            "maxres": {
-              "url": "https://i.ytimg.com/vi/QCaTDcVzKEw/maxresdefault.jpg",
-              "width": 1280,
-              "height": 720
-            }
-          },
-          "duration": "PT50S",
-          "durationSeconds": 50
         }
       ]
     },
